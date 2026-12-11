@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "draft": 161355432158,
+  "live": 160063848670,
+  "control": 161359397086,
+  "pages": {
+    "row": "/",
+    "gallery": "/products/andis-helix-clipper-565297",
+    "collection": "/collections/hair-clippers"
+  },
+  "runsPerVersionDevicePage": 3,
+  "toolbar": "Hidden using pb=0",
+  "matchedMeasurements": 36,
+  "throttling": "PSI mobile Moto G Power / Slow 4G; default desktop. Same settings, variable third-party and server conditions.",
+  "scope": "Only six named draft files uploaded. No live edits, cart writes, purchases, app settings or product data changes.",
+  "sequence": "Homepage and product measured after their changes. Collection measured after collection changes; revised collection script verified in browser before counted updated-collection series. A final query-parameter removal fix was applied after the initial-load measurements; it changes filter-removal logic, not the initial-load path. Image size hints also update when the grid view changes; that interaction-only addition was made after the initial-load measurements.",
+  "preliminary": "Two initial collection readings before the collection fix are retained in preliminary/. Two extra desktop attempts before the updated script was verified are also retained there and excluded.",
+  "files": {
+    "snippets/section.promo-grid.liquid": "f43feacb79b0dc916dea65fbe65fc4d4e5e38c06a842dd97cd4e86a513606d71",
+    "snippets/product.gallery.liquid": "6d030157ea7a4ec8eab0f647a2183a4375045ac9036ef4b319a2090effd6d9f7",
+    "snippets/section.main-collection.liquid": "8f75c8d8ff24513bef9abe0a7c0fece08004ee0e86b208f5620ea69a8ad03ad4",
+    "snippets/list.product-card.liquid": "8692d30470c702e890e3f33aa6a2e9729f34221a4b90eeed324c0ef15248298e",
+    "assets/list.filter-grid.js": "c5d6a4178b350d7edf6994ca5c7f53c06a5987e0ff97996ebc39eb1649ae3a19",
+    "assets/util.ajax-renderer.js": "1b742a8792a24961ae9e9b608183750d60a1f54776e08a6693032bf61ec384be"
+  }
+}

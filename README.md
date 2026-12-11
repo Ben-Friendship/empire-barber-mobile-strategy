@@ -13,3 +13,5 @@ The earlier mobile strategy remains on the homepage. Report images are stored in
 [Read the measured speed results](https://ben-friendship.github.io/empire-barber-mobile-strategy/speed-measurement.html). The report includes the primary toolbar-hidden comparison and all 32 individual measurements.
 
 Speed isolation follow-up: `speed-isolation.html` contains 24 valid homepage measurements across four unpublished variants and two devices. The earlier desktop slowdown was not consistently reproduced. Image delivery is smaller; a first-row promotion picture still loads lazily and waits for a fade. No live theme edits or transactions were made during the experiment.
+
+Draft loading fixes: `draft-speed-results.html` records 36 matched measurements on homepage, product and collection pages. Six draft files changed for first-row loading, gallery thumbnails, collection image sizes, listener cleanup and filter parameter removal. Homepage middle LCP is good; mobile product/collection still exceed 2.5 seconds. Live theme remains unchanged.
