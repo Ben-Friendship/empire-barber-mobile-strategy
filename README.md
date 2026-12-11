@@ -11,3 +11,5 @@ Item 7 covers headings and missing search-description fallbacks across all colle
 The earlier mobile strategy remains on the homepage. Report images are stored in `report-assets/`.
 
 [Read the measured speed results](https://ben-friendship.github.io/empire-barber-mobile-strategy/speed-measurement.html). The report includes the primary toolbar-hidden comparison and all 32 individual measurements.
+
+Speed isolation follow-up: `speed-isolation.html` contains 24 valid homepage measurements across four unpublished variants and two devices. The earlier desktop slowdown was not consistently reproduced. Image delivery is smaller; a first-row promotion picture still loads lazily and waits for a fade. No live theme edits or transactions were made during the experiment.
