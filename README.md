@@ -4,7 +4,7 @@
 
 The report contains 20 items, each with a problem, proposed action and benefit. Five mobile fixes have separate before/draft mockups, draft status and links to the original and unpublished themes. Published as a static GitHub Pages document. This report does not modify the Shopify store.
 
-Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Speed measurement found mobile gains and a desktop regression. The speed item is marked as needing more work before publication.
+Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Earlier speed readings varied; the latest follow-up is linked below. The speed item remains open because mobile collection loading and startup pauses are not fully resolved.
 
 Item 7 covers headings and missing search-description fallbacks across all collection templates. Its links include Clippers, Trimmers, Shavers, Razors, Brushes & Combs, and Barber Supplies.
 
@@ -17,3 +17,5 @@ Speed isolation follow-up: `speed-isolation.html` contains 24 valid homepage mea
 Draft loading fixes: `draft-speed-results.html` records 36 matched measurements on homepage, product and collection pages. Six draft files changed for first-row loading, gallery thumbnails, collection image sizes, listener cleanup and filter parameter removal. Homepage middle LCP is good; mobile product/collection still exceed 2.5 seconds. Live theme remains unchanged.
 
 Critical loading follow-up: `critical-loading-results.html` records 24 retained-version measurements, plus a separate reverted-priority experiment. Product and collection pages avoid a duplicate stylesheet, and gallery priority passes through correctly. Mobile speed is not cleared; no overall mobile gain is claimed. Live settings remain unchanged.
+
+[Latest theme and mobile checks](https://ben-friendship.github.io/empire-barber-mobile-strategy/theme-work-results.html): five more draft files address zoom downloads, repeated slider handlers, unrelated tooltip work and mobile collection image hints. Eleven captured readings cover baseline, intermediate and retained stages, with stage labels. Product main-content loading is within target in three current readings; collection loading and startup blocking remain uneven. Manual phone-size controls passed, but slow-phone interaction throttling was unavailable. No live theme or cart changes.

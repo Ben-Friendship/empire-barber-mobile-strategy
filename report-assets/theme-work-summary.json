@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "draft": 161355432158,
+  "liveUnchanged": 160063848670,
+  "currentMobile": [
+    {
+      "page": "Product",
+      "samples": 3,
+      "lcp": "1.7\u20132.4",
+      "tbt": "80\u2013550",
+      "cls": "0.001"
+    },
+    {
+      "page": "Hair Clippers",
+      "samples": 2,
+      "lcp": "2.4\u20133",
+      "tbt": "250\u2013310",
+      "cls": "0.029"
+    }
+  ],
+  "measurements": [
+    {
+      "file": "collection-after-mobile.json",
+      "page": "Hair Clippers",
+      "device": "mobile",
+      "lcp": 2.6,
+      "tbt": 170.0,
+      "cls": 0.028,
+      "si": 7.5,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/vnycs35usbzz0g6hfecqux?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme1"
+    },
+    {
+      "file": "collection-before-mobile.json",
+      "page": "Hair Clippers",
+      "device": "mobile",
+      "lcp": 2.3,
+      "tbt": 130.0,
+      "cls": 0.029,
+      "si": 7.4,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/puck8ipfc04dd6igwttg6w?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=mainimage1"
+    },
+    {
+      "file": "collection-final-desktop.json",
+      "page": "Hair Clippers",
+      "device": "desktop",
+      "lcp": 0.8,
+      "tbt": 150.0,
+      "cls": 0.037,
+      "si": 3.8,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/binfs6qqvmly01dziwdtro?use_original_url=true&form_factor=desktop",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=finalimages1"
+    },
+    {
+      "file": "collection-final-mobile.json",
+      "page": "Hair Clippers",
+      "device": "mobile",
+      "lcp": 3.0,
+      "tbt": 250.0,
+      "cls": 0.029,
+      "si": 3.8,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/binfs6qqvmly01dziwdtro?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=finalimages1"
+    },
+    {
+      "file": "collection-final-repeat-mobile.json",
+      "page": "Hair Clippers",
+      "device": "mobile",
+      "lcp": 2.4,
+      "tbt": 310.0,
+      "cls": 0.029,
+      "si": 8.1,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/k3q5drpoabp9vjupa4mjia?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=finalimages2"
+    },
+    {
+      "file": "collection-js-only-repeat-mobile.json",
+      "page": "Hair Clippers",
+      "device": "mobile",
+      "lcp": 2.4,
+      "tbt": 260.0,
+      "cls": 0.028,
+      "si": 7.7,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/r0ei61clcm8wturonuhz7s?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme2"
+    },
+    {
+      "file": "product-after-mobile.json",
+      "page": "Product",
+      "device": "mobile",
+      "lcp": 1.7,
+      "tbt": 270.0,
+      "cls": 0.001,
+      "si": 9.2,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/1b806y915pukl5q8lrb9vz?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme1"
+    },
+    {
+      "file": "product-before-mobile.json",
+      "page": "Product",
+      "device": "mobile",
+      "lcp": 2.7,
+      "tbt": 200.0,
+      "cls": 0.001,
+      "si": 10.2,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/1gxja0p79yhq3j8dijjmyw?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0&diagnosis=mainimage1"
+    },
+    {
+      "file": "product-final-desktop.json",
+      "page": "Product",
+      "device": "desktop",
+      "lcp": 0.7,
+      "tbt": 140.0,
+      "cls": 0.012,
+      "si": 4.1,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/y594pnt4f49io87szvdfee?use_original_url=true&form_factor=desktop",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme3"
+    },
+    {
+      "file": "product-final-mobile.json",
+      "page": "Product",
+      "device": "mobile",
+      "lcp": 2.4,
+      "tbt": 550.0,
+      "cls": 0.001,
+      "si": 9.8,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/y594pnt4f49io87szvdfee?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme3"
+    },
+    {
+      "file": "product-js-only-repeat-mobile.json",
+      "page": "Product",
+      "device": "mobile",
+      "lcp": 1.7,
+      "tbt": 80.0,
+      "cls": 0.001,
+      "si": 9.8,
+      "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/4j6go2g8nyht5twm4rn0u1?use_original_url=true&form_factor=mobile",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0&diagnosis=aftertheme2"
+    }
+  ],
+  "limits": [
+    "Small, non-interleaved samples do not establish a causal or store-wide speed improvement.",
+    "PageSpeed simulates initial loading on a Moto G Power / Slow 4G; manual interactions were not CPU/network throttled.",
+    "No live theme, app settings, tracking settings, product data, cart or payments changed.",
+    "Zoom-on functionality was checked using temporary browser DOM changes because this product has zoom disabled."
+  ]
+}
