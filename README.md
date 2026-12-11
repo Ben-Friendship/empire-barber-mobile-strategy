@@ -15,3 +15,5 @@ The earlier mobile strategy remains on the homepage. Report images are stored in
 Speed isolation follow-up: `speed-isolation.html` contains 24 valid homepage measurements across four unpublished variants and two devices. The earlier desktop slowdown was not consistently reproduced. Image delivery is smaller; a first-row promotion picture still loads lazily and waits for a fade. No live theme edits or transactions were made during the experiment.
 
 Draft loading fixes: `draft-speed-results.html` records 36 matched measurements on homepage, product and collection pages. Six draft files changed for first-row loading, gallery thumbnails, collection image sizes, listener cleanup and filter parameter removal. Homepage middle LCP is good; mobile product/collection still exceed 2.5 seconds. Live theme remains unchanged.
+
+Critical loading follow-up: `critical-loading-results.html` records 24 retained-version measurements, plus a separate reverted-priority experiment. Product and collection pages avoid a duplicate stylesheet, and gallery priority passes through correctly. Mobile speed is not cleared; no overall mobile gain is claimed. Live settings remain unchanged.

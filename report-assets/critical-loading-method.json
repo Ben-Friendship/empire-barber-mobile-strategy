@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "live": 160063848670,
+  "draft": 161355432158,
+  "control": 161360314590,
+  "finalReadings": 24,
+  "stageReadings": 12,
+  "toolbar": "Hidden using pb=0",
+  "pages": {
+    "product": "/products/andis-helix-clipper-565297",
+    "collection": "/collections/hair-clippers"
+  },
+  "method": "Three initial-load readings per version, device and page; Lighthouse mobile Moto G Power/Slow 4G and default desktop. Same control readings reused for earlier-stage comparison. Final retained version is the stylesheet/gallery-priority version, validated in revision2. Extra head-preload and two-card-priority experiment did not improve mobile LCP and was reverted; its twelve updated readings are kept separately.",
+  "scope": "Only draft theme files changed. No live theme, tracking settings, apps, products, cart or payments changed.",
+  "files": {
+    "layout/theme.liquid": "f5d507b7a5b4b843aa7a53e4ced5c3b543b4b28bf85c80bc16abe1dea81f8c15",
+    "snippets/element.image.liquid": "dda42d7b2e63e7230e65922161c370743579a2f85be78553e2b2e2cefd2710e3"
+  }
+}
