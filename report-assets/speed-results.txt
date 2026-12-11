@@ -1,0 +1,71 @@
+Empire Barber Supply — measured speed results
+11 December 2026
+
+Decision: mobile improved in the final matched tests, but desktop regressed. Keep the updated theme unpublished. Speed is not ruled out.
+
+PRIMARY COMPARISON — PREVIEW TOOLBAR HIDDEN
+Three Google Lighthouse runs per version and device. Mobile: emulated Moto G Power / Slow 4G; desktop: Lighthouse desktop settings. Each before/after pair used the same settings. Values below are medians, not averages.
+
+Device / version          Score    Main content LCP    Browser busy TBT    Visual loading SI    CLS
+Mobile / Before update   78       2.6 s              530 ms              6.4 s           0.028
+Mobile / Updated draft   91       2.0 s              100 ms              5.8 s           0.028
+Desktop / Before update   91       0.5 s              80 ms              4.2 s           0.036
+Desktop / Updated draft   61       1.6 s              600 ms              5.2 s           0.036
+
+WHAT THE RESULTS MEAN
+The updated draft improved all three measured mobile loading metrics in the final toolbar-hidden comparison. Desktop was slower in all three of those metrics. Layout shift stayed low in both versions. These are small-sample lab results, not a Google ranking result or a guarantee for every device.
+
+The comparison isolates the latest five image/preload changes. The control already includes the earlier eager-first-image and delayed-slider changes, along with the other draft improvements. It is not a comparison of the entire draft against the live theme.
+
+EARLIER PREVIEW-TOOLBAR RUNS
+Five runs per version and device were performed first with the Shopify preview toolbar present. Their results were mixed. Median mobile score was 86 before versus 78 after; median desktop score was 83 versus 84. The toolbar produced its own long tasks, so a separate three-run-per-version/device series was then run with pb=0 on BOTH themes. The two series are kept separate; all 32 individual measurements are retained in measurements.json.
+
+CONFIRMED REMAINING FINDINGS
+In the sampled desktop LCP detail, the updated draft measured the second Andis Helix promotion image. It still used lazy loading and a fade. The control measured the first promotion image. These are different LCP elements, so the numbers do not measure the same individual picture; they still describe the page metric seen by the test.
+Slow desktop tasks included Shopify web-pixel code, Google tag scripts, compiled theme code and app loaders. The five changes were tested as a package; this test does not isolate which change caused the desktop regression.
+
+NEXT ACTION
+Keep the successful mobile behaviour. Separate the image changes from the script-preload change in test candidates. Make all promotion images visible across the first desktop row load promptly. Reduce remaining startup work while preserving tracking, pricing and checkout, then repeat the desktop comparison before publishing.
+
+FUNCTIONAL CHECKS
+At a 390px browser viewport, the mobile menu opened, the brand search found Andis, the brand link worked, the homepage slider advanced and its image loaded. The collection brand filter returned 12 Andis products in approximately 1.1 seconds after the change event in one unthrottled browser session. These checks are not a physical-phone benchmark or a measured real-customer INP result.
+
+CONTROL AND SAFETY
+Updated draft: 161355432158 — unpublished.
+Isolated control: 161357988062 — unpublished; created only to reproduce the before-change code.
+Live theme: 160063848670 — not changed or published.
+No cart writes, purchases, product changes or account-setting changes were made.
+
+SOURCE REPORTS
+toolbar-hidden desktop candidate run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/slvd0mv2qakov4m85jyjob?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile candidate run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/slvd0mv2qakov4m85jyjob?use_original_url=true&form_factor=mobile
+toolbar-hidden desktop candidate run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/n0of8jk9s2vu4stoa38qoa?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile candidate run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/n0of8jk9s2vu4stoa38qoa?use_original_url=true&form_factor=mobile
+toolbar-hidden desktop candidate run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/fe0vqbqtdf9opahbx071de?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile candidate run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/fe0vqbqtdf9opahbx071de?use_original_url=true&form_factor=mobile
+toolbar-present desktop candidate run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/4ql29icphet1h2fylysz0e?use_original_url=true&form_factor=desktop
+toolbar-present mobile candidate run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/4ql29icphet1h2fylysz0e?use_original_url=true&form_factor=mobile
+toolbar-present desktop candidate run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/k54nkg0azenhtua9hhzluj?use_original_url=true&form_factor=desktop
+toolbar-present mobile candidate run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/k54nkg0azenhtua9hhzluj?use_original_url=true&form_factor=mobile
+toolbar-present desktop candidate run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/4lwmy41p46zrjxwegkl416?use_original_url=true&form_factor=desktop
+toolbar-present mobile candidate run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/4lwmy41p46zrjxwegkl416?use_original_url=true&form_factor=mobile
+toolbar-present desktop candidate run 4: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/hhod1wddzn8jlcjqcuammr?use_original_url=true&form_factor=desktop
+toolbar-present mobile candidate run 4: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/hhod1wddzn8jlcjqcuammr?use_original_url=true&form_factor=mobile
+toolbar-present desktop candidate run 5: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/jwvfryw47opdcgqbq5bese?use_original_url=true&form_factor=desktop
+toolbar-present mobile candidate run 5: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/jwvfryw47opdcgqbq5bese?use_original_url=true&form_factor=mobile
+toolbar-hidden desktop control run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/m7ya1lf42bd2vv5vejd0cj?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile control run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/m7ya1lf42bd2vv5vejd0cj?use_original_url=true&form_factor=mobile
+toolbar-hidden desktop control run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/phte8ffgk75b6gfg8aaoxl?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile control run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/phte8ffgk75b6gfg8aaoxl?use_original_url=true&form_factor=mobile
+toolbar-hidden desktop control run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/u6bgz25jeeyvj6cili6me9?use_original_url=true&form_factor=desktop
+toolbar-hidden mobile control run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/u6bgz25jeeyvj6cili6me9?use_original_url=true&form_factor=mobile
+toolbar-present desktop control run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/xk8vll4342sbcushcqidb0?use_original_url=true&form_factor=desktop
+toolbar-present mobile control run 1: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/xk8vll4342sbcushcqidb0?use_original_url=true&form_factor=mobile
+toolbar-present desktop control run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/kj73l0wwdhervgzunsmh97?use_original_url=true&form_factor=desktop
+toolbar-present mobile control run 2: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/kj73l0wwdhervgzunsmh97?use_original_url=true&form_factor=mobile
+toolbar-present desktop control run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/vpiwjrtnlhk0xoid1b3lll?use_original_url=true&form_factor=desktop
+toolbar-present mobile control run 3: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/vpiwjrtnlhk0xoid1b3lll?use_original_url=true&form_factor=mobile
+toolbar-present desktop control run 4: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/thyvjk2j30e3a9vx8lu86w?use_original_url=true&form_factor=desktop
+toolbar-present mobile control run 4: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/thyvjk2j30e3a9vx8lu86w?use_original_url=true&form_factor=mobile
+toolbar-present desktop control run 5: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/lz2c97zi1334d7e2y4w53o?use_original_url=true&form_factor=desktop
+toolbar-present mobile control run 5: https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com/lz2c97zi1334d7e2y4w53o?use_original_url=true&form_factor=mobile

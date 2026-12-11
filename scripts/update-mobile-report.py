@@ -148,7 +148,7 @@ def main():
     assert index==20,index
     start=html.index('<section id="action-speed"');end=html.index('<section id="action-mobile"',start)
     speed=html[start:end]
-    speed=re.sub(r'<p class="draft-note".*?</p>','<p class="draft-note" data-draft-status="added"><strong>✓ Added to draft</strong> · Prompt main-image loading, responsive image downloads, delayed slider startup and selective script preloading are added. The speed benefit still needs measurement; nothing is published to the live theme.</p>',speed,count=1,flags=re.S)
+    speed=re.sub(r'<p class="draft-note".*?</p>','<p class="draft-note" data-draft-status="partial"><strong>◐ Needs more work in draft</strong> · Measured: mobile improved, but desktop regressed in the final matched tests with the preview toolbar hidden. Keep the theme unpublished.</p>',speed,count=1,flags=re.S)
     old='The main homepage picture loads late in the live theme. Product sliders also start immediately below the visible screen, adding avoidable layout work during loading.'
     new='The live homepage still fails Google’s loading assessment: its main content appears in 3.1 seconds on mobile and 3.0 seconds on desktop in the latest real-visitor data. Google’s good target is 2.5 seconds or less.'
     speed=speed.replace(old,new)
