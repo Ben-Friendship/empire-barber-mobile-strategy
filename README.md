@@ -6,4 +6,6 @@ The report contains 20 items, each with a problem, proposed action and benefit. 
 
 Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Speed work remains partly added; no speed gain is claimed.
 
+Item 7 covers headings and missing search-description fallbacks across all collection templates. Its links include Clippers, Trimmers, Shavers, Razors, Brushes & Combs, and Barber Supplies.
+
 The earlier mobile strategy remains on the homepage. Report images are stored in `report-assets/`.
