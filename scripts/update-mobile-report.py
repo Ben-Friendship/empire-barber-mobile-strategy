@@ -20,10 +20,10 @@ FIXES = [
          status='Responsive header sizing is added to the unpublished draft.',
          path='/', page='Homepage header', kind='header'),
     dict(key='mobile-controls', title='Make collection controls easier to tap',
-         problem='Collection layout buttons measured only 34 by 38 pixels. Quick-add controls were also small, and the Filter button lacked a clear accessible label.',
-         action='Enlarge collection layout and quick-add tap areas to 44 by 44 pixels, keeping the icons small. Add a clear label to the Filter button for screen readers.',
+         problem='Collection layout buttons measured only 34 by 38 pixels. Quick-add controls were small, and Filter lacked an accessible label. Sort choices were 26 pixels high and used anchors without destinations.',
+         action='Use 44-pixel mobile tap areas for layout, quick-add and sort controls. Use real buttons for sorting, show the selected state, and keep the Filter label and existing visual style.',
          benefit='Shoppers can tap the intended control more easily, and assistive tools can identify the Filter button.',
-         status='Larger tap areas and the Filter label are added to the unpublished draft.',
+         status='Larger tap areas and the Filter label are added. Sort choices now use keyboard-accessible buttons with 44-pixel mobile tap areas.',
          path='/collections/hair-clippers', page='Hair Clippers collection', kind='controls'),
     dict(key='mobile-cards', title='Keep product cards readable at intermediate widths',
          problem='At some widths between a phone and a tablet, two layers of width rules squeezed the product cards inside their slides. Photos became too small and names wrapped heavily.',
@@ -129,7 +129,10 @@ def section(item):
         screen='<div class="mf-screen'+extra+'">'+mockup(item['kind'],after)+'</div>'
         if item['kind']=='header' and not after:screen='<div class="mf-overflow">'+screen+'</div>'
         pair+='<div><p class="mf-label">'+('DRAFT — ADDED' if after else 'BEFORE FIX')+'</p>'+screen+'<p class="mf-caption">'+escape(captions[int(after)])+'</p></div>'
-    return '<section id="action-'+key+'" class="action-item" data-action-number="0"><h2 id="action-title-'+key+'">0. '+escape(item['title'])+'</h2><p class="draft-note" data-draft-status="added"><strong>✓ Added to draft</strong> · '+escape(item['status'])+'</p><div class="action-description"><div class="action-columns">'+columns+'</div></div><div class="related-links">'+links+'</div><p class="mf-note">Layout illustration of the audited issue and the draft fix; not a screenshot.</p><div class="mf-pair">'+pair+'</div></section>'
+    extra_pair = ''
+    if item['kind'] == 'controls':
+        extra_pair = '<p>Sort choices: screenshots from the draft before and after this review.</p><div class="pair"><div><div class="caption">BEFORE — SORT CONTROLS</div><img class="capture" loading="lazy" src="report-assets/sort-controls-before.png" alt="Earlier mobile sort options with smaller tap areas"></div><div><div class="caption">DRAFT — SORT CONTROLS</div><img class="capture" loading="lazy" src="report-assets/sort-controls-draft.png" alt="Draft mobile sort options using larger native buttons"></div></div>'
+    return '<section id="action-'+key+'" class="action-item" data-action-number="0"><h2 id="action-title-'+key+'">0. '+escape(item['title'])+'</h2><p class="draft-note" data-draft-status="added"><strong>✓ Added to draft</strong> · '+escape(item['status'])+'</p><div class="action-description"><div class="action-columns">'+columns+'</div></div><div class="related-links">'+links+'</div><p class="mf-note">Layout illustration of the audited issue and the draft fix; not a screenshot.</p><div class="mf-pair">'+pair+'</div>'+extra_pair+'</section>'
 
 def main():
     html=REPORT.read_text()
@@ -148,7 +151,7 @@ def main():
     assert index==20,index
     start=html.index('<section id="action-speed"');end=html.index('<section id="action-mobile"',start)
     speed=html[start:end]
-    speed=re.sub(r'<p class="draft-note".*?</p>','<p class="draft-note" data-draft-status="partial"><strong>◐ Added to draft — mobile speed is not cleared</strong> · Empty colour-picker startup is removed, with layout and real colour choices preserved. Disabling the tested apps did not show a consistent gain, so both remain enabled. Live-origin visitor data passes; simulated collection loading and browser pauses still vary.</p>',speed,count=1,flags=re.S)
+    speed=re.sub(r'<p class="draft-note".*?</p>','<p class="draft-note" data-draft-status="partial"><strong>◐ Added to draft — further speed changes paused</strong> · Loading changes remain in the unpublished draft. Further speed and tracking changes are paused: real-visitor origin data passes, while lab results vary. A physical slower-phone check remains outstanding.</p>',speed,count=1,flags=re.S)
     old='The main homepage picture loads late in the live theme. Product sliders also start immediately below the visible screen, adding avoidable layout work during loading.'
     new='The live homepage still fails Google’s loading assessment: its main content appears in 3.1 seconds on mobile and 3.0 seconds on desktop in the latest real-visitor data. Google’s good target is 2.5 seconds or less.'
     speed=speed.replace(old,new)
