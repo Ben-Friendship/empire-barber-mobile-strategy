@@ -24,7 +24,7 @@ def update_speed_section(document):
     section = (
         '<section id="action-speed" class="action-item" data-action-number="1" data-presentation="charts">'
         '<h2 id="action-title-speed">1. Improve page loading speed</h2>'
-        '<p class="draft-note" data-draft-status="partial"><strong>' + escape(proposal['status']) + '</strong> · ' + escape(proposal['status_detail']) + '</p>'
+        '<p class="draft-note" data-draft-status="added"><strong>' + escape(proposal['status']) + '</strong> · ' + escape(proposal['status_detail']) + '</p>'
         '<p class="draft-loading-result"><strong>Draft loading result:</strong> ' + escape(proposal['draft_rating']) + '</p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows({'rows': [proposal['summary']]}) + '</tbody></table></div>'

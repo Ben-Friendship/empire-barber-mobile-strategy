@@ -11,15 +11,17 @@ items = list(re.finditer(r'<section\b[^>]*data-action-number="(\d+)"[^>]*>', doc
 assert [int(item[1]) for item in items] == list(range(1, 21)), 'Expected 20 ordered actions'
 assert document.count('Last updated: 14 December 2026') == 1
 assert 'Draft loading result:' in document
-assert 'These are simulated test results; individual loads can be slower.' in document
+assert 'These are simulated test results.' in document
 assert 'google-field-rating' not in document
-assert 'Some simulated mobile loads exceed Google’s LCP target' in document
+assert 'Delayed pictures and unnecessary page work' in document
+assert 'Some simulated mobile loads remain above' not in document
+assert 'lab loading times still vary' not in document
 for index, item in enumerate(items):
     end = items[index + 1].start() if index + 1 < len(items) else len(document)
     section = document[item.start():end]
     status = re.search(r'data-draft-status="([^"]+)"', section)[1]
     number = int(item[1])
-    expected = 'partial' if number in (1, 12, 13) else 'added' if number < 14 else 'separate'
+    expected = 'partial' if number in (12, 13) else 'added' if number < 14 else 'separate'
     assert status == expected, ('Draft status mismatch', number, status)
     if number == 12:
         assert 'Filled-cart example' not in section and 'You’re $19' not in section
