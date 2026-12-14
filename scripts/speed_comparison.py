@@ -1,5 +1,6 @@
 """Build the two action-list charts from the recorded measurement summary."""
 import json
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,7 @@ def speed_comparison_charts():
                 'type': 'bar', 'x': 'Page', 'y': 'Seconds', 'series': 'Version',
                 'yLabel': 'Seconds · lower is better', 'showValues': True, 'showLegend': True,
                 'startAtZero': True, 'yDomain': [0, 6],
+                'referenceLines': [{'axis': 'y', 'value': 2.5, 'label': 'Google’s Good target: 2.5 s'}],
                 'valueFormat': {'style': 'decimal', 'maximumFractionDigits': 1},
                 'tooltipFields': [
                     {'field': 'Minimum', 'label': 'Lowest observed (s)'},
@@ -31,15 +33,16 @@ def speed_comparison_charts():
             }
         }
         payload = json.dumps(config, ensure_ascii=False).replace('<', '\\u003c')
-        charts.append('<section data-viz-composition><div data-viz-container></div><script type="application/json" data-viz-chart>' + payload + '</script></section>')
+        charts.append('<section data-speed-comparison><h3 class="speed-chart-title">' + escape(config['title']) + '</h3><svg class="speed-comparison-svg" role="img" aria-label="' + escape(config['title'], quote=True) + '"></svg><div class="speed-chart-legend"></div><script type="application/json" data-speed-chart>' + payload + '</script></section>')
     return (
         '<div id="empire-speed-comparison" class="speed-comparison">' + ''.join(charts) + '</div>'
-        '<script type="module">'
-        'import {mountChart} from "https://persistent.oaistatic.com/plugins/visualize/charts/1.10.3/element.js";'
-        'const root=document.getElementById("empire-speed-comparison");'
-        'for(const section of root.querySelectorAll("[data-viz-composition]")){'
-        'mountChart(section.querySelector("[data-viz-container]"),JSON.parse(section.querySelector("[data-viz-chart]").textContent));}'
-        '</script>'
+        '<style>#empire-speed-comparison{display:grid;gap:24px}#empire-speed-comparison .speed-chart-title{font:inherit;font-weight:500;margin:0 0 8px}'
+        '#empire-speed-comparison .speed-comparison-svg{display:block;width:100%;height:260px;overflow:visible;font:12px var(--font-sans,Arial,sans-serif)}'
+        '#empire-speed-comparison .speed-chart-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:12px}'
+        '#empire-speed-comparison .speed-chart-legend span{display:inline-flex;align-items:center;gap:6px}'
+        '#empire-speed-comparison .speed-chart-legend i{display:inline-block;width:12px;height:8px}'
+        '#empire-speed-comparison .speed-chart-legend .speed-target-swatch{width:24px;height:0;border-top:1.5px dashed currentColor}</style>'
+        '<script>' + (ROOT / 'report-assets/speed-comparison.js').read_text() + '</script>'
     )
 
 
