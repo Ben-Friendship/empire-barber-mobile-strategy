@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-14",
+  "live": 160063848670,
+  "draft": 161355432158,
+  "popupOff": 161431224542,
+  "formsOff": 161431257310,
+  "page": "/collections/hair-clippers",
+  "isolationRunsPerArm": 3,
+  "method": "Lighthouse 13.7 Moto G Power / Slow 4G; nine initial-load readings, grouped in three rounds. Each diagnostic changes just one embed disabled flag. PRO, rewards and tracking remain active. Preview toolbar hidden with pb=0. Concurrent service-side runs and small samples do not support precise causal estimates.",
+  "fieldData": "Origin-level CrUX 28-day mobile data; not a draft-specific or page-specific pass.",
+  "swatchFix": "Only wrap interactive swatch code when color_count > 0. Keep layout.stack unchanged.",
+  "snippetSha256": "fb94f3f7c73e4d79a462a3d2b1eb4f0b2c11e6f97e64bd166c53e42667830232"
+}
