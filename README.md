@@ -25,3 +25,18 @@ Critical loading follow-up: `critical-loading-results.html` records 24 retained-
 [Draft review for approval](https://ben-friendship.github.io/empire-barber-mobile-strategy/draft-review.html): phone-size browser controls, category metadata and shipping wording reviewed. Sort controls are native buttons with larger mobile tap areas; buying-guide metadata matches its content; the unverified shipping-progress message is held off. Real slower-phone and fresh PRO checks remain for final review. The live theme is unchanged.
 
 Client proposal update: Item 1 now lists 11 original speed and response problems with proposed actions and benefits, including all retained draft improvements. The actions are written as proposed live-store work; draft preparation is identified separately. Failed or reverted experiments are not presented as fixes. Mobile preview review is confirmed, and Shopify publication is not approved.
+
+## Keep the main action list current
+
+The main page is `optimization-report.html`. Keep its draft statuses, mockups and charts aligned with the latest saved evidence. Preserve original audited problems and keep test commentary out of Benefit entries. Do not mark rejected or restored trials as added to the draft.
+
+For newer retained collection measurements, update `report-assets/speed-comparison-sources.json` to the complete batch from the retained draft. The chart generator reads its values and ranges from those source records and rejects records from a different theme. Keep baseline and historical reports intact; explain different measurement dates in the linked chart notes.
+
+After an evidence or status update, run:
+
+```sh
+python3 scripts/speed_proposal.py
+python3 scripts/check_main_report.py
+```
+
+Also review visible mockups against the current draft: a disabled feature must not appear as an added draft feature. The main page's update date records the report review, not a new audit of the live store or every connected account.

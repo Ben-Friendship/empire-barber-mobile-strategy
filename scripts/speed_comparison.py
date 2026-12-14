@@ -1,13 +1,37 @@
 """Build the two action-list charts from the recorded measurement summary."""
 import json
+from datetime import date
 from html import escape
 from pathlib import Path
+from statistics import median
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def current_comparison_rows():
+    path = ROOT / 'report-assets/speed-comparison.json'
+    rows = json.loads(path.read_text())
+    sources = json.loads((ROOT / 'report-assets/speed-comparison-sources.json').read_text())
+    for row in rows:
+        key = row['Device'] + '|' + row['Page']
+        if row['Version'] != 'Latest recorded draft' or key not in sources:
+            continue
+        source = sources[key]
+        data = json.loads((ROOT / source['file']).read_text())
+        samples = [sample for sample in data['samples'] if all(sample.get(k) == v for k, v in source['filter'].items())]
+        if len(samples) != row['Runs']:
+            raise ValueError('Expected a complete retained-draft batch for ' + key)
+        if any(parse_qs(urlparse(sample['target']).query).get('preview_theme_id') != [source['theme_id']] for sample in samples):
+            raise ValueError('An unretained trial cannot supply the latest draft bar: ' + key)
+        values = [sample['lcp_seconds'] for sample in samples]
+        row.update(Seconds=median(values), Minimum=min(values), Maximum=max(values), Date=date.fromisoformat(data['date']).strftime('%d %b %Y'), Source=source['report'])
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
+    return rows
+
+
 def speed_comparison_charts():
-    rows = json.loads((ROOT / 'report-assets/speed-comparison.json').read_text())
+    rows = current_comparison_rows()
     charts = []
     for device in ['desktop', 'mobile']:
         selected = [{k: v for k, v in row.items() if k != 'Device'} for row in rows if row['Device'] == device]

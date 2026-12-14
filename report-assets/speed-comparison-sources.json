@@ -1,0 +1,14 @@
+{
+  "desktop|Hair Clippers": {
+    "file": "report-assets/grid-stability-results.json",
+    "report": "grid-stability-results.html",
+    "filter": { "stage": "final", "device": "desktop" },
+    "theme_id": "161355432158"
+  },
+  "mobile|Hair Clippers": {
+    "file": "report-assets/css-scope-results.json",
+    "report": "css-scope-results.html",
+    "filter": { "arm": "before" },
+    "theme_id": "161355432158"
+  }
+}
