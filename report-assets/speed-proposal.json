@@ -95,9 +95,9 @@
     }
   ],
   "summary": {
-    "label": "Some mobile pages exceed Google’s “Good” LCP target of 2.5 seconds",
-    "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Hair Clippers measured 5.8 seconds before this round of fixes; some homepage loads also exceed this target.",
+    "label": "Improve loading on desktop and mobile; some mobile pages exceed Google’s “Good” target",
+    "problem": "Pages do unnecessary loading work on both desktop and mobile. Some mobile pages also exceed Google’s “Good” LCP target of 2.5 seconds or less. LCP measures how quickly the main picture or text appears.",
     "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove duplicate styling and repeated filter and gallery work. Keep the current design.",
-    "benefit": "Help shoppers see products sooner. Matched draft tests showed Hair Clippers improving from 5.8 to 2.6 seconds on mobile (55% sooner), and the desktop homepage from 1.4 to 0.5 seconds (64% sooner). Later mobile collection tests measured 2.9–3.0 seconds, so consistent loading within Google’s “Good” target of 2.5 seconds or less is not yet achieved. Mobile homepage timing was unchanged in the middle reading."
+    "benefit": "Show main content sooner on desktop and mobile. Matched draft tests showed the desktop homepage improving from 1.4 to 0.5 seconds (64% sooner), desktop Hair Clippers from 1.5 to 0.7 seconds (53% sooner), and mobile Hair Clippers from 5.8 to 2.6 seconds (55% sooner). Later mobile collection readings were 2.9–3.0 seconds, still above Google’s “Good” target. Mobile homepage timing was unchanged in the middle reading; product-page results were mixed."
   }
 }
