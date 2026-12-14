@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-14",
+  "decision": "Trial restored; no main-draft or live change in this round.",
+  "samples": [
+    {
+      "arm": "before",
+      "run": 1,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&css-scope=before1",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/x0xh2b3vj2neremh64e0r9?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 2.2,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 370.0,
+      "cls": 0.001
+    },
+    {
+      "arm": "before",
+      "run": 2,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&css-scope=before2",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/g7gfmxx13k530c073v5bhn?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 2.3,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 200.0,
+      "cls": 0.002
+    },
+    {
+      "arm": "before",
+      "run": 3,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&css-scope=before3",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9bgpdh20jktwiu0yuj2bhw?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 2.9,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 170.0,
+      "cls": 0.002
+    },
+    {
+      "arm": "candidate",
+      "run": 1,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&css-scope=candidate1",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/d0ob2485l2rpqvx6g0gyrw?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 3.0,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 490.0,
+      "cls": 0.001
+    },
+    {
+      "arm": "candidate",
+      "run": 2,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&css-scope=candidate2",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/gvq7ougkmoh362uj6t17bt?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 2.3,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 160.0,
+      "cls": 0.001
+    },
+    {
+      "arm": "candidate",
+      "run": 3,
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&css-scope=candidate3",
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/fh25urzqrjz2knba15dn8p?form_factor=mobile&use_original_url=true",
+      "lcp_seconds": 2.4,
+      "fcp_seconds": 1.2,
+      "tbt_ms": 190.0,
+      "cls": 0.001
+    }
+  ],
+  "groups": [
+    {
+      "arm": "before",
+      "label": "Existing draft",
+      "lcp_seconds": {
+        "values": [
+          2.2,
+          2.3,
+          2.9
+        ],
+        "median": 2.3,
+        "min": 2.2,
+        "max": 2.9
+      },
+      "fcp_seconds": {
+        "values": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "median": 1.2,
+        "min": 1.2,
+        "max": 1.2
+      },
+      "tbt_ms": {
+        "values": [
+          370.0,
+          200.0,
+          170.0
+        ],
+        "median": 200.0,
+        "min": 170.0,
+        "max": 370.0
+      },
+      "cls": {
+        "values": [
+          0.001,
+          0.002,
+          0.002
+        ],
+        "median": 0.002,
+        "min": 0.001,
+        "max": 0.002
+      }
+    },
+    {
+      "arm": "candidate",
+      "label": "Smaller stylesheet",
+      "lcp_seconds": {
+        "values": [
+          3.0,
+          2.3,
+          2.4
+        ],
+        "median": 2.4,
+        "min": 2.3,
+        "max": 3.0
+      },
+      "fcp_seconds": {
+        "values": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "median": 1.2,
+        "min": 1.2,
+        "max": 1.2
+      },
+      "tbt_ms": {
+        "values": [
+          490.0,
+          160.0,
+          190.0
+        ],
+        "median": 190.0,
+        "min": 160.0,
+        "max": 490.0
+      },
+      "cls": {
+        "values": [
+          0.001,
+          0.001,
+          0.001
+        ],
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.001
+      }
+    }
+  ],
+  "css": {
+    "before": {
+      "url": "https://shop.empirebarbersupply.com/cdn/shop/t/39/compiled_assets/styles.css?v=140270747747799140191797274078",
+      "encoded": 48691,
+      "decoded": 346033,
+      "rules": 2555
+    },
+    "candidate": {
+      "url": "https://shop.empirebarbersupply.com/cdn/shop/t/45/compiled_assets/styles.css?v=46939524257611679321797275703",
+      "encoded": 44450,
+      "decoded": 313467,
+      "rules": 2273
+    },
+    "encoded_saved_bytes": 4241,
+    "decoded_saved_bytes": 32566
+  },
+  "changed_trial_files": [
+    "snippets/section.main-gift-card.liquid",
+    "snippets/section.media-text.liquid",
+    "snippets/section.countdown.liquid",
+    "snippets/section.hotspots.liquid",
+    "snippets/section.gallery.liquid",
+    "snippets/section.text-and-image.liquid",
+    "snippets/section.slideshow-split.liquid",
+    "snippets/section.image-compare.liquid",
+    "snippets/section.map.liquid",
+    "snippets/section.hero-video.liquid",
+    "snippets/section.giftcard-header.liquid",
+    "snippets/section.password-header.liquid"
+  ],
+  "functional": {
+    "widths": [
+      390,
+      1024,
+      1350
+    ],
+    "elements_per_width": 28,
+    "properties_per_element": 21,
+    "settled_differences": 0,
+    "overflow": false,
+    "scope": "Collection geometry and computed styles only. No broader component-page validation or interactions claimed."
+  },
+  "chart": {
+    "id": "css-scope-lcp",
+    "title": "Mobile Hair Clippers LCP",
+    "description": "Three readings per version. Bars show the middle reading; whiskers show the observed range, not a confidence interval. The smaller stylesheet did not demonstrate a reliable speed gain.",
+    "height": 300,
+    "columns": [
+      "Version",
+      "Seconds",
+      "Minimum",
+      "Maximum"
+    ],
+    "rows": [
+      [
+        "Existing draft",
+        2.3,
+        2.2,
+        2.9
+      ],
+      [
+        "Smaller stylesheet",
+        2.4,
+        2.3,
+        3.0
+      ]
+    ],
+    "spec": {
+      "type": "bar",
+      "x": "Version",
+      "y": "Seconds",
+      "yLabel": "Seconds \u00b7 lower is better",
+      "showValues": true,
+      "showLegend": false,
+      "yDomain": [
+        0,
+        3.5
+      ],
+      "uncertainty": {
+        "lower": "Minimum",
+        "upper": "Maximum",
+        "style": "bars",
+        "label": "Observed range (3 runs)"
+      },
+      "referenceLines": [
+        {
+          "axis": "y",
+          "value": 2.5,
+          "label": "Google\u2019s Good target: 2.5 s"
+        }
+      ]
+    }
+  }
+}

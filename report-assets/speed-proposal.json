@@ -168,6 +168,10 @@
     {
       "label": "Latest product-picture delay trace — two trials removed, 12 mobile reports",
       "href": "picture-delay-results.html"
+    },
+    {
+      "label": "Stylesheet scope check — smaller download, no reliable LCP gain",
+      "href": "css-scope-results.html"
     }
   ],
   "summary": {
