@@ -1,0 +1,78 @@
+{
+  "title": "Reduce unnecessary loading and improve page response",
+  "rows": [
+    {
+      "label": "Homepage promotion pictures",
+      "problem": "The first homepage promotion picture is set to load late and wait for a fade-in, delaying when shoppers can see it.",
+      "action": "Load the visible first-row promotion pictures promptly, give the main picture priority, and remove their fade-in delay. Load lower pictures as needed.",
+      "benefit": "Help the main promotion appear sooner without changing its picture or design."
+    },
+    {
+      "label": "Lower homepage product sliders",
+      "problem": "Product sliders farther down the homepage start before shoppers reach them. Their mobile slides are also added one at a time.",
+      "action": "Start each lower slider as shoppers approach it, and build its mobile slides together in one batch.",
+      "benefit": "Reduce the work competing with the top of the page during startup."
+    },
+    {
+      "label": "Oversized image downloads",
+      "problem": "Some banner and collection pictures download at larger sizes than their display area needs. Some responsive image-size instructions are invalid.",
+      "action": "Use suitable image widths and valid size instructions for each screen. Update picture sizes when shoppers change the collection view.",
+      "benefit": "Download less image data while keeping pictures sharp at the intended size."
+    },
+    {
+      "label": "Product gallery and thumbnails",
+      "problem": "Several large gallery pictures load together, while small thumbnails download oversized image files.",
+      "action": "Prioritize the main and selected-variant pictures, load later gallery pictures as needed, and request smaller files for thumbnails.",
+      "benefit": "Reduce competing downloads so the picture a shopper needs can appear sooner."
+    },
+    {
+      "label": "JavaScript fetched too early",
+      "problem": "The theme asks the browser to fetch all its JavaScript modules early, including features the shopper has not used.",
+      "action": "Fetch only essential header code ahead of time. Let other page components load their code when needed.",
+      "benefit": "Reduce unnecessary early downloads and competition for loading resources."
+    },
+    {
+      "label": "Duplicate styling downloads",
+      "problem": "Product and collection pages load two largely overlapping sets of styling rules.",
+      "action": "Use the styles Shopify already provides on these pages, remove the redundant stylesheet, and retain the small compatibility rules needed for the current appearance.",
+      "benefit": "Reduce styling downloads and browser processing while preserving the design."
+    },
+    {
+      "label": "Unused photo-zoom code",
+      "problem": "Photo-zoom libraries download during startup even when zoom is switched off or has not been used.",
+      "action": "Fetch the zoom libraries only when a shopper uses an enabled zoom feature.",
+      "benefit": "Keep unused zoom code out of the initial page load."
+    },
+    {
+      "label": "Repeated slider and gallery work",
+      "problem": "Rebuilding sliders can leave old control handlers, size watchers and temporary height rules behind.",
+      "action": "Remove the old handlers, watchers and temporary rules when a slider or gallery is rebuilt or removed.",
+      "benefit": "Avoid repeated work and keep picture controls responding once to each action."
+    },
+    {
+      "label": "Unrelated panels restarting product code",
+      "problem": "An incorrect event check can restart product modules when an unrelated panel opens.",
+      "action": "Run this product setup only for the Quick Shop panel, and remove its old listeners when the gallery is removed.",
+      "benefit": "Avoid unnecessary product setup while shoppers use other parts of the site."
+    },
+    {
+      "label": "Repeated collection-filter work",
+      "problem": "Refreshing filters can attach the same control handlers more than once. Removing filters can also leave incorrect address parameters behind.",
+      "action": "Clear old handlers before rebuilding the controls. Remove discarded filter parameters correctly while preserving the selected filters and sort order.",
+      "benefit": "Keep filtering predictable and avoid processing the same action repeatedly."
+    },
+    {
+      "label": "Empty colour pickers",
+      "problem": "Collection cards start empty colour-picker components even when the products have no colour choices.",
+      "action": "Start interactive colour pickers only for products that have colour choices, while retaining the existing card layout.",
+      "benefit": "Reduce unnecessary startup work without removing real colour options."
+    }
+  ],
+  "evidence": [
+    {"label": "Image, slider and filter work", "href": "draft-speed-results.html"},
+    {"label": "Image and script isolation", "href": "speed-isolation.html"},
+    {"label": "Styling and image priority", "href": "critical-loading-results.html"},
+    {"label": "Gallery and component cleanup", "href": "theme-work-results.html"},
+    {"label": "App tests and empty colour pickers", "href": "app-isolation-results.html"}
+  ]
+}

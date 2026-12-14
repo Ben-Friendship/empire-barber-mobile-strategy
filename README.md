@@ -4,7 +4,7 @@
 
 The report contains 20 items, each with a problem, proposed action and benefit. Five mobile fixes have separate before/draft mockups, draft status and links to the original and unpublished themes. Published as a static GitHub Pages document. This report does not modify the Shopify store.
 
-Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Earlier speed readings varied; the latest follow-up is linked below. The speed item remains open because mobile collection loading and startup pauses are not fully resolved.
+Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Earlier speed readings varied; the latest follow-up is linked below. The speed item describes the original loading and response issues and proposed fixes, rather than only the latest unresolved test findings.
 
 Item 7 covers headings and missing search-description fallbacks across all collection templates. Its links include Clippers, Trimmers, Shavers, Razors, Brushes & Combs, and Barber Supplies.
 
@@ -23,3 +23,5 @@ Critical loading follow-up: `critical-loading-results.html` records 24 retained-
 [14 December app isolation and cleanup](https://ben-friendship.github.io/empire-barber-mobile-strategy/app-isolation-results.html): nine app-comparison readings and three retained-draft readings. Neither EcomSend nor Shopify Forms removal showed a consistent gain, so both stay enabled in the main draft. One snippet change avoids 34 empty colour-picker components without changing card geometry or real swatches. No overall laboratory speed gain was measured. Live-origin mobile CrUX data passes; this is not a draft-specific or page-specific pass.
 
 [Draft review for approval](https://ben-friendship.github.io/empire-barber-mobile-strategy/draft-review.html): phone-size browser controls, category metadata and shipping wording reviewed. Sort controls are native buttons with larger mobile tap areas; buying-guide metadata matches its content; the unverified shipping-progress message is held off. Real slower-phone and fresh PRO checks remain for final review. The live theme is unchanged.
+
+Client proposal update: Item 1 now lists 11 original speed and response problems with proposed actions and benefits, including all retained draft improvements. The actions are written as proposed live-store work; draft preparation is identified separately. Failed or reverted experiments are not presented as fixes. Mobile preview review is confirmed, and Shopify publication is not approved.

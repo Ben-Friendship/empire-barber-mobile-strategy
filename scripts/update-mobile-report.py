@@ -2,6 +2,7 @@
 import re
 from html import escape
 from pathlib import Path
+from speed_proposal import update_speed_section
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'optimization-report.html'
@@ -149,14 +150,7 @@ def main():
         return match[1]+str(index)+match[2]+str(index)+'. '+match[3]
     html=re.sub(r'(<section\b[^>]*\bdata-action-number=")\d+("[^>]*>\s*<h2\b[^>]*>)\d+\. ([^<]+)',number,html)
     assert index==20,index
-    start=html.index('<section id="action-speed"');end=html.index('<section id="action-mobile"',start)
-    speed=html[start:end]
-    speed=re.sub(r'<p class="draft-note".*?</p>','<p class="draft-note" data-draft-status="partial"><strong>◐ Added to draft — further speed changes paused</strong> · Loading changes remain in the unpublished draft. Further speed and tracking changes are paused: real-visitor origin data passes, while lab results vary. A physical slower-phone check remains outstanding.</p>',speed,count=1,flags=re.S)
-    old='The main homepage picture loads late in the live theme. Product sliders also start immediately below the visible screen, adding avoidable layout work during loading.'
-    new='The live homepage still fails Google’s loading assessment: its main content appears in 3.1 seconds on mobile and 3.0 seconds on desktop in the latest real-visitor data. Google’s good target is 2.5 seconds or less.'
-    speed=speed.replace(old,new)
-    speed=speed.replace('Make the first homepage picture appear sooner. Set up product sliders farther down the page only when shoppers scroll close to them, so the phone does less work at the start. Keep the same design.','Load the first homepage picture promptly and start lower product sliders as shoppers approach them. Reduce oversized image downloads and safely defer scripts that delay loading. Keep the same design.')
-    html=html[:start]+speed+html[end:]
+    html=update_speed_section(html)
     REPORT.write_text(html)
     print('Updated 20-item report with five mobile mockup pairs.')
 
