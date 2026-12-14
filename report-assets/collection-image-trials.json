@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-14",
+  "theme": 161355432158,
+  "method": "Google Lighthouse 13.7.0; simulated Moto G Power / Slow 4G; pb=0; successive batches of three; live theme unchanged",
+  "retained_changes": [],
+  "readings": [
+    {
+      "version": "Existing draft",
+      "run": 1,
+      "lcp": 2.3,
+      "tbt": 50.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/jofcxr9boszqwlc1paq2wx?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Existing draft",
+      "run": 2,
+      "lcp": 2.6,
+      "tbt": 100.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/anw9mcea70s2iny7dqnklg?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Existing draft",
+      "run": 3,
+      "lcp": 3.0,
+      "tbt": 510.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/girrto1ndqrys7nho3l28o?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Early image hints",
+      "run": 1,
+      "lcp": 2.8,
+      "tbt": 450.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/a90kornn8dpxp4ybase12h?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Early image hints",
+      "run": 2,
+      "lcp": 2.9,
+      "tbt": 310.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/vwgfybgms8863ps9cj433u?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Early image hints",
+      "run": 3,
+      "lcp": 2.7,
+      "tbt": 470.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/uznrcce64zi0bumvojgogp?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Smaller image hints",
+      "run": 1,
+      "lcp": 2.9,
+      "tbt": 570.0,
+      "cls": 0.028,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3hyj0lbodspcs2b3jjwpb7?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Smaller image hints",
+      "run": 2,
+      "lcp": 2.8,
+      "tbt": 330.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/n0bzt3hg9vr2b3nud7gabp?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Smaller image hints",
+      "run": 3,
+      "lcp": 3.0,
+      "tbt": 370.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/by6jvugh7ni4djb3d614d5?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Restored draft",
+      "run": 1,
+      "lcp": 2.3,
+      "tbt": 610.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ixr95gt3fjdall0ucfzgk4?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Restored draft",
+      "run": 2,
+      "lcp": 2.9,
+      "tbt": 240.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cwyj3ht6tel152lrutxr2r?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "version": "Restored draft",
+      "run": 3,
+      "lcp": 2.3,
+      "tbt": 160.0,
+      "cls": 0.028,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pa7orkwokoawy1jfon5nmq?form_factor=mobile&use_original_url=true"
+    }
+  ],
+  "summary": [
+    {
+      "Version": "Existing draft",
+      "Seconds": 2.6,
+      "Minimum": 2.3,
+      "Maximum": 3.0
+    },
+    {
+      "Version": "Early image hints",
+      "Seconds": 2.8,
+      "Minimum": 2.7,
+      "Maximum": 2.9
+    },
+    {
+      "Version": "Smaller image hints",
+      "Seconds": 2.9,
+      "Minimum": 2.8,
+      "Maximum": 3.0
+    },
+    {
+      "Version": "Restored draft",
+      "Seconds": 2.3,
+      "Minimum": 2.3,
+      "Maximum": 2.9
+    }
+  ],
+  "sample_image": {
+    "old_width": 360,
+    "new_width": 280,
+    "old_bytes": 15080,
+    "new_bytes": 10519,
+    "note": "Isolated browser image selection at 390 CSS pixels / DPR 2, using distinct query parameters to avoid cached larger sources. Not a whole-page download or LCP saving."
+  }
+}
