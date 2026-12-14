@@ -3,6 +3,7 @@ import json
 import re
 from html import escape
 from pathlib import Path
+from speed_comparison import speed_comparison_charts, speed_comparison_note
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -21,11 +22,12 @@ def proposal_rows(proposal):
 def update_speed_section(document):
     proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
     section = (
-        '<section id="action-speed" class="action-item" data-action-number="1" data-presentation="text-only">'
+        '<section id="action-speed" class="action-item" data-action-number="1" data-presentation="charts">'
         '<h2 id="action-title-speed">1. Improve page loading speed</h2>'
         '<p class="draft-note" data-draft-status="added"><strong>Prepared in draft — not published</strong></p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows({'rows': [proposal['summary']]}) + '</tbody></table></div>'
+        + speed_comparison_charts() + speed_comparison_note() +
         '<p class="related-links"><a href="speed-action-details.html">View the detailed speed fixes and measurements</a></p>'
         '<p class="related-links"><a href="draft-review.html">Draft review</a> · <a href="https://shop.empirebarbersupply.com/?preview_theme_id=161355432158">Preview the unpublished theme</a></p>'
         '</section>'
@@ -45,6 +47,7 @@ def update_speed_section(document):
 #action-speed .speed-proposal-table p{margin:5px 0 0}
 #action-speed .speed-scope-note,#action-speed .speed-evidence{font-size:14px;margin-top:18px;line-height:1.55}
 #action-speed .speed-evidence summary{cursor:pointer}
+#action-speed .speed-comparison{display:grid;gap:24px;margin-top:24px}
 @media(max-width:600px){
   #action-speed .speed-proposal-table table,#action-speed .speed-proposal-table tbody,#action-speed .speed-proposal-table tr,#action-speed .speed-proposal-table td{display:block;width:auto}
   #action-speed .speed-proposal-table thead{display:none}
