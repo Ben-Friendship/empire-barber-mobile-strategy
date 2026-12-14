@@ -10,6 +10,9 @@ document = (ROOT / 'optimization-report.html').read_text()
 items = list(re.finditer(r'<section\b[^>]*data-action-number="(\d+)"[^>]*>', document))
 assert [int(item[1]) for item in items] == list(range(1, 21)), 'Expected 20 ordered actions'
 assert document.count('Last updated: 14 December 2026') == 1
+assert 'Google’s real-visitor rating: Good — Core Web Vitals passed on mobile and desktop.' in document
+assert 'The draft changes are unpublished and did not cause this pass.' in document
+assert 'Some simulated mobile loads exceed Google’s LCP target' in document
 for index, item in enumerate(items):
     end = items[index + 1].start() if index + 1 < len(items) else len(document)
     section = document[item.start():end]

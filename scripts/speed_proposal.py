@@ -21,10 +21,17 @@ def proposal_rows(proposal):
 
 def update_speed_section(document):
     proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
+    google = proposal['google_assessment']
+    assert google['mobile'] == google['desktop'] == 'Passed'
     section = (
         '<section id="action-speed" class="action-item" data-action-number="1" data-presentation="charts">'
         '<h2 id="action-title-speed">1. Improve page loading speed</h2>'
         '<p class="draft-note" data-draft-status="partial"><strong>' + escape(proposal['status']) + '</strong> · ' + escape(proposal['status_detail']) + '</p>'
+        '<p class="google-field-rating"><strong>Google’s real-visitor rating: Good — Core Web Vitals passed on mobile and desktop.</strong> '
+        'Latest saved storefront-wide, 28-day results: ' + escape(google['saved_date']) + '. '
+        'This is the existing live-store rating. The draft changes are unpublished and did not cause this pass. '
+        '<a href="' + escape(google['mobile_report'], quote=True) + '">Google mobile report</a> · '
+        '<a href="' + escape(google['desktop_report'], quote=True) + '">Google desktop report</a>.</p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows({'rows': [proposal['summary']]}) + '</tbody></table></div>'
         + speed_comparison_charts() +

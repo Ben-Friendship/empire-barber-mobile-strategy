@@ -175,11 +175,19 @@
     }
   ],
   "summary": {
-    "label": "Some mobile pages exceed Google’s “Good” loading target",
-    "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced. Some desktop loads also showed the product grid shifting during loading.",
+    "label": "Some simulated mobile loads exceed Google’s LCP target",
+    "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some simulated mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced. Some desktop loads also showed the product grid shifting during loading.",
     "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls and copied menu links only when needed. Apply page spacing before the first screen appears and keep the desktop filter and product columns reserved throughout setup. Keep the current design.",
     "benefit": "Faster main-content loading on phones and computers, with less page movement. Shoppers can see products sooner and browse without pictures and controls shifting while the page loads."
   },
-  "status": "◐ Added to draft — mobile loading still varies",
-  "status_detail": "Image, filter, menu and layout fixes are in the unpublished draft. Some mobile loads remain above Google’s 2.5-second Good target."
+  "status": "◐ Added to draft — lab loading times still vary",
+  "status_detail": "Image, filter, menu and layout fixes are in the unpublished draft. Some simulated mobile loads remain above Google’s 2.5-second Good target.",
+  "google_assessment": {
+    "saved_date": "14 December 2026",
+    "mobile": "Passed",
+    "desktop": "Passed",
+    "scope": "Storefront-wide real-visitor data over the previous 28 days",
+    "mobile_report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9bgpdh20jktwiu0yuj2bhw?form_factor=mobile&use_original_url=true",
+    "desktop_report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/drikrycic8ix421v8rg9xe?form_factor=desktop&use_original_url=true"
+  }
 }
