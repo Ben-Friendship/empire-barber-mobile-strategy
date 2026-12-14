@@ -7,8 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def update_speed_section(document):
-    proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
+def proposal_rows(proposal):
     rows = []
     for row in proposal['rows']:
         rows.append(
@@ -16,16 +15,20 @@ def update_speed_section(document):
             '<td data-label="Proposed action">' + escape(row['action']) + '</td>'
             '<td data-label="Benefit">' + escape(row['benefit']) + '</td></tr>'
         )
-    links = ' · '.join('<a href="' + escape(link['href'], quote=True) + '">' + escape(link['label']) + '</a>' for link in proposal['evidence'])
+    return ''.join(rows)
+
+
+def update_speed_section(document):
+    proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
     section = (
         '<section id="action-speed" class="action-item" data-action-number="1" data-presentation="text-only">'
-        '<h2 id="action-title-speed">1. ' + escape(proposal['title']) + '</h2>'
-        '<p class="draft-note" data-draft-status="added"><strong>Prepared in draft — not published</strong> · Original loading and response problems, with the proposed fixes for the live store.</p>'
+        '<h2 id="action-title-speed">1. Improve page loading speed</h2>'
+        '<p class="draft-note" data-draft-status="added"><strong>Prepared in draft — not published</strong></p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
-        + ''.join(rows) + '</tbody></table></div>'
-        '<p class="speed-scope-note">Benefits describe the intended outcome after publication, supported by measurements from the unpublished draft. Timing comparisons are the middle of three readings per version from 11 December 2026; later collection readings are from 14 December. Combined gains cannot be credited to one change alone or guaranteed for every visit. The 2.5-second target measures when main content appears, not when the whole page finishes loading. Keep the current design and required apps and tracking. These tests do not establish a change in Google rankings or sales.</p>'
+        + proposal_rows({'rows': [proposal['summary']]}) + '</tbody></table></div>'
+        '<p class="related-links"><a href="speed-action-details.html">View the detailed speed fixes and measurements</a></p>'
         '<p class="related-links"><a href="draft-review.html">Draft review</a> · <a href="https://shop.empirebarbersupply.com/?preview_theme_id=161355432158">Preview the unpublished theme</a></p>'
-        '<details class="speed-evidence"><summary>Supporting tests and evidence</summary><p>' + links + '</p></details></section>'
+        '</section>'
     )
     start = document.index('<section id="action-speed"')
     end = document.index('<section id="action-mobile"', start)
@@ -53,6 +56,26 @@ def update_speed_section(document):
     return document.replace('</head>', styles + '</head>', 1)
 
 
+def write_detail_page(document):
+    proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
+    head = document[:document.index('</head>') + len('</head>')]
+    head = re.sub(r'<title>.*?</title>', '<title>Empire Barber Supply - Detailed Speed Fixes</title>', head)
+    links = ' · '.join('<a href="' + escape(link['href'], quote=True) + '">' + escape(link['label']) + '</a>' for link in proposal['evidence'])
+    content = (
+        '<body><main><section id="action-speed" class="action-item">'
+        '<p><a href="optimization-report.html#action-speed">← Complete action list</a></p>'
+        '<h1>Detailed speed fixes</h1>'
+        '<p class="draft-note"><strong>Prepared in draft — not published</strong></p>'
+        '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
+        + proposal_rows(proposal) + '</tbody></table></div>'
+        '<p class="speed-scope-note">Timing comparisons are the middle of three readings per version from 11 December 2026; later collection readings are from 14 December. Combined gains cannot be credited to one change alone or guaranteed for every visit. LCP measures when main content appears, not when the whole page finishes loading. These draft tests do not establish a change in Google rankings or sales.</p>'
+        '<h2>Supporting tests and evidence</h2><p>' + links + '</p></section></main></body></html>'
+    )
+    (ROOT / 'speed-action-details.html').write_text(head + content)
+
+
 if __name__ == '__main__':
     path = ROOT / 'optimization-report.html'
-    path.write_text(update_speed_section(path.read_text()))
+    document = update_speed_section(path.read_text())
+    path.write_text(document)
+    write_detail_page(document)

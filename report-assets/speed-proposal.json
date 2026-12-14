@@ -89,5 +89,11 @@
       "label": "App tests and empty colour pickers",
       "href": "app-isolation-results.html"
     }
-  ]
+  ],
+  "summary": {
+    "label": "Slow loading on some mobile pages",
+    "problem": "Main content can take longer than the 2.5-second target to appear (LCP). Hair Clippers measured 5.8 seconds before this round of fixes; some homepage loads also exceed the target.",
+    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove duplicate styling and repeated filter and gallery work. Keep the current design.",
+    "benefit": "Help shoppers see products sooner. Matched draft tests showed Hair Clippers improving from 5.8 to 2.6 seconds on mobile (55% sooner), and the desktop homepage from 1.4 to 0.5 seconds (64% sooner). Later mobile collection tests measured 2.9–3.0 seconds, so consistent loading below 2.5 seconds is not yet achieved. Mobile homepage timing was unchanged in the middle reading."
+  }
 }
