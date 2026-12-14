@@ -1,0 +1,38 @@
+[
+  {
+    "priority": "High",
+    "problem": "Mobile main content does not consistently meet the 2.5-second LCP target.",
+    "evidence": "Fresh middle readings: homepage 2.9 s (2.7–3.0), Hair Clippers 2.8 s (2.3–2.9), Helix product 2.7 s (2.1–4.1). All three mobile middle readings exceed the target.",
+    "next_action": "Investigate startup critical-path work with a controlled change and repeated tests. Keep the existing design. Do not promise that 2.6 seconds is a fixed best time or that the draft consistently passes."
+  },
+  {
+    "priority": "High",
+    "problem": "Substantial startup blocking remains in some runs, even when desktop LCP is fast.",
+    "evidence": "Desktop Hair Clippers Total Blocking Time: 60, 880 and 1,430 ms; middle 880 ms. Homepage and product also have blocking outliers. Audits identify work in theme/document scripts, Shopify pixel manager, Google tags and app code.",
+    "next_action": "Attribute long tasks and test theme startup work separately from app/pixel integrations. Check whether repeated Google script loads are intentional before changing them. Do not remove required tracking or assume each long task delayed LCP."
+  },
+  {
+    "priority": "Medium — isolated outlier",
+    "problem": "The desktop collection moved noticeably during one of three loads.",
+    "evidence": "Hair Clippers desktop CLS was 0.186 in one run, versus 0.035 and 0.037 in the others. The audit attributes 0.185 of the outlier to item-grid__main.",
+    "next_action": "Reproduce the grid movement with a filmstrip/trace and inspect space reservation and filter/style initialization. Reserve the needed space only after the actual trigger is identified. This is one observed outlier, not a proven constant failure."
+  },
+  {
+    "priority": "Medium",
+    "problem": "Blocking theme stylesheets remain on the initial loading path.",
+    "evidence": "The mobile homepage audit lists approximately 49.8 KiB of compiled styles plus 40.1 KiB of theme.css and estimates 410 ms potential savings. Collection/product still load compiled styling.",
+    "next_action": "Check coverage and split critical visible-page styling from noncritical styling where safe. Homepage theme.css contains legacy rules retained for design compatibility; it cannot simply be deleted as a duplicate. The audit estimate is not a measured improvement."
+  },
+  {
+    "priority": "Low to medium",
+    "problem": "Some homepage slider pictures still download larger files than needed.",
+    "evidence": "One fresh mobile homepage audit estimates 142 KiB of image savings, including lower slider pictures, plus compression opportunities in the logo. The main promo is already eager/high priority without a fade delay.",
+    "next_action": "Refine image sizes for homepage slider cards and optimize the logo while preserving sharpness. Measure download savings and LCP separately. Previous smaller-image collection trials did not demonstrate an overall LCP gain."
+  },
+  {
+    "priority": "Optional response improvement",
+    "problem": "Sort reloads the document, and checkbox changes wait behind the same 800 ms debounce used by price controls.",
+    "evidence": "list.filter-grid.js:124 assigns window.location.search for sort. list.filter-grid.filter-form.js:8 debounces all form input by 800 ms. Sort and availability changes worked. A fresh repeat produced 24/16/16 ms filter-click paint durations on this browser; the earlier 864 ms outlier did not repeat.",
+    "next_action": "Consider using the existing partial-page renderer for sorting and responding immediately to checkbox changes while retaining suitable price-input debounce. Test selected states, URL history, scrolling, focus and repeated changes before rollout. This is an opportunity, not a confirmed broken control."
+  }
+]

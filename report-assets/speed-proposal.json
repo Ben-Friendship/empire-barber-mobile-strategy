@@ -16,8 +16,8 @@
     {
       "label": "Oversized image downloads",
       "problem": "Some banner and collection pictures download at larger sizes than their display area needs. Some responsive image-size instructions are invalid.",
-      "action": "Use suitable image widths and valid size instructions for each screen. Update picture sizes when shoppers change the collection view.",
-      "benefit": "Help collection pictures appear sooner while using less mobile data. Combined fixes improved Hair Clippers main-content loading from 5.8 to 2.6 seconds on mobile (55% sooner) and 1.5 to 0.7 seconds on desktop (53% sooner) in matched tests. Later mobile readings were 2.9–3.0 seconds, still above target."
+      "action": "Use suitable image widths and valid size instructions for each screen. Match homepage slider image downloads to the displayed card size and update collection picture sizes when shoppers change the view.",
+      "benefit": "Use less data without changing image display size. One desktop homepage picture changed from a 540-pixel, 19,404-byte source to a 360-pixel, 11,539-byte source—about 41% smaller. This is a sample-image saving, not a measured whole-page speed gain from that change alone."
     },
     {
       "label": "Product gallery and thumbnails",
@@ -33,9 +33,9 @@
     },
     {
       "label": "Duplicate styling downloads",
-      "problem": "Product and collection pages load two largely overlapping sets of styling rules.",
-      "action": "Use the styles Shopify already provides on these pages, remove the redundant stylesheet, and retain the small compatibility rules needed for the current appearance.",
-      "benefit": "Download and process fewer styling rules while keeping the same appearance. This reduces unnecessary page work; no separate time saving was established for this change alone."
+      "problem": "The homepage, product and collection pages download older styling that largely overlaps with Shopify’s compiled component styles.",
+      "action": "Use the compiled component styles on these pages and retain the small compatibility rules needed for the current design. Keep the original stylesheet path in the theme editor.",
+      "benefit": "Avoid approximately 40 KiB of older homepage CSS. Sampled computed styles and geometry matched across phone, tablet and desktop widths. In fresh tests, five of six follow-up mobile homepage loads met the 2.5-second target; one took 2.9 seconds. The improvement is not guaranteed for every visit."
     },
     {
       "label": "Unused photo-zoom code",
@@ -72,6 +72,12 @@
       "problem": "Mobile filters download content that is already on the page. Screen-size changes and overlapping setup can repeat that work.",
       "action": "Reuse the existing filter content, coordinate one setup, and remove old listeners and timers. Reset copied price-slider markup so resizing creates one working slider.",
       "benefit": "Avoid extra filter-content downloads on normal collection loads. Keep filter opening, selection and resizing working without duplicate controls. No consistent overall LCP gain has been measured from this cleanup."
+    },
+    {
+      "label": "Filter delay and full-page sorting",
+      "problem": "Checkbox filters wait 800 ms before updating, and sorting reloads the document. Rapid changes can be discarded during an existing update.",
+      "action": "Update checkbox and selection filters immediately while keeping a short delay for price typing. Sort through the existing section renderer, replace old sort parameters, queue the final change and preserve back/forward history. Fall back to a normal page load when a section request fails.",
+      "benefit": "Remove the built-in checkbox wait and keep the header and page open during sorting. In the browser check, the checkbox request began within about 9 ms; the products still need time to download. Rapid changes, history and failed-request fallback were checked."
     }
   ],
   "evidence": [
@@ -110,12 +116,16 @@
     {
       "label": "Further image-loading trials — no reliable gain; both restored",
       "href": "collection-image-trials.html"
+    },
+    {
+      "label": "Latest homepage, image and filter fixes — 14 December",
+      "href": "remaining-speed-fixes.html"
     }
   ],
   "summary": {
     "label": "Some mobile pages exceed Google’s “Good” loading target",
     "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced.",
-    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove duplicate styling and repeated filter and gallery work. Keep the current design.",
-    "benefit": "Faster mobile loading, with further desktop gains as an added benefit. In the matched tests shown below, mobile Hair Clippers’ middle LCP reading fell from 5.8 to 2.6 seconds (55% sooner). The desktop homepage improved from 1.4 to 0.5 seconds (64% sooner), and desktop Hair Clippers from 1.5 to 0.7 seconds (53% sooner). Later mobile product readings had a middle result of 1.7 seconds, compared with the earlier 3.0 seconds. Mobile homepage timing was unchanged in the middle reading. Further mobile collection tests varied from 2.3 to 3.0 seconds; some loads still exceed Google’s Good target. Two new trials showed no reliable gain and were removed."
+    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Keep the current design.",
+    "benefit": "Earlier recorded tests shown below found mobile Hair Clippers loading improved from 5.8 to 2.6 seconds (55% sooner), desktop homepage from 1.4 to 0.5 seconds, and desktop Hair Clippers from 1.5 to 0.7 seconds. These are historical comparisons, not guaranteed current speeds. In the latest homepage follow-up, five of six mobile loads met Google’s 2.5-second target; one took 2.9 seconds. Checkbox updates now start without the previous 800 ms wait, and sorting keeps the page open. Some mobile collection and product loads still exceed target."
   }
 }
