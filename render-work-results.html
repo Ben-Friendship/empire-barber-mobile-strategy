@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Empire Barber Supply - Rendering and Filter Work</title><style>body{font:16px/1.6 Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px}a{color:inherit}h1{font-size:28px;line-height:1.3}h2{font-size:21px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #ddd}.scroll{overflow:auto}li{margin:8px 0}</style></head><body>
+<p><a href="speed-action-details.html">← Detailed speed fixes</a> · <a href="optimization-report.html#action-speed">Complete action list</a></p>
+<h1>Rendering and mobile-filter work</h1><p>14 December 2026 · Unpublished draft only</p>
+<p><strong>Added a mobile-filter fix to the draft: reuse the filters already rendered on the page and avoid repeated setup. The normal collection page now makes zero extra filter-content requests. A consistent LCP improvement is not demonstrated.</strong></p>
+<section id="render-work-results" data-viz-composition>
+  <div data-viz-container></div>
+  <script type="application/json" data-viz-chart>
+  {
+  "id": "render-work-results",
+  "title": "Mobile Hair Clippers \u2014 corrected preview tests",
+  "description": "Median of 3 readings per version using pb=0. Whiskers show observed ranges. The wider loading results do not establish a consistent improvement.",
+  "height": 240,
+  "spec": {
+    "type": "bar",
+    "x": "Version",
+    "y": "Seconds",
+    "yLabel": "LCP seconds \u00b7 lower is better",
+    "showValues": true,
+    "startAtZero": true,
+    "valueFormat": {
+      "style": "decimal",
+      "maximumFractionDigits": 1
+    },
+    "referenceLines": [
+      {
+        "axis": "y",
+        "value": 2.5,
+        "label": "Google\u2019s Good limit: 2.5 s"
+      }
+    ],
+    "uncertainty": {
+      "lower": "Minimum",
+      "upper": "Maximum",
+      "style": "bars",
+      "label": "Observed range"
+    }
+  },
+  "rows": [
+    {
+      "Version": "Control",
+      "Seconds": 2.3,
+      "Minimum": 2.3,
+      "Maximum": 2.9
+    },
+    {
+      "Version": "Final filter fix",
+      "Seconds": 2.4,
+      "Minimum": 2.3,
+      "Maximum": 2.9
+    }
+  ]
+}
+  </script>
+</section>
+<script type="module">
+import {mountChart} from "https://persistent.oaistatic.com/plugins/visualize/charts/1.10.3/element.js";
+const root=document.getElementById("render-work-results");
+mountChart(root.querySelector("[data-viz-container]"),JSON.parse(root.querySelector("[data-viz-chart]").textContent));
+</script>
+
+<h2>Retained in the draft</h2>
+<ul><li>Reuse the existing filter markup instead of downloading a second copy.</li><li>Keep simultaneous setup calls to one build, and stop stale setup after the component is removed.</li><li>Remove the old screen-size listener and scheduled setup when rebuilding the component.</li><li>Prepare the filters before opening the panel. Clear generated price-slider markup before the copied slider starts, preventing duplicate sliders after desktop-to-mobile resizing.</li></ul>
+<p>Checked filter opening and closing, applying and removing availability, unique mobile input identifiers, price-slider initialization, scrolling to later product pictures, and mobile overflow. Only filter read requests were made by the tested controls; no cart writes or purchases were made. Apps, tracking and the live theme remain unchanged.</p>
+<h2>What tracing found</h2>
+<p>The original theme started a separate visibility observer for each delayed component: 81 such components on the sampled collection. A trial shared one observer across those components. The batch-visibility and browser checks passed, but the loading improvement did not repeat with the preview toolbar disabled. That broader change was restored to the original code.</p>
+<p>Recorded frames also showed work from Shopify’s pixel manager, app scripts and theme components. A Lighthouse run identified render-blocking compiled theme styling. These findings do not establish which individual script or stylesheet is the dominant cause of the remaining LCP delay, and they do not justify removing tracking or required apps.</p>
+<h2>Important measurement correction</h2>
+<p>The earlier preview URLs used <code>_pb=0</code>. Tracing found that Shopify’s preview toolbar still downloaded and executed. Shopify documents <code>pb=0</code> as the parameter for hiding that toolbar. The corrected browser check had no preview-toolbar resource requests. The main chart compares versions using the same corrected parameter; results with the old parameter are kept separately below. Changing a preview parameter is a test correction, not a speed improvement delivered to customers.</p>
+<p>Three readings per version, Google Lighthouse 13.7.0, simulated Moto G Power / Slow 4G. Versions ran in successive batches; third-party activity and network conditions varied. Observed ranges overlap, so a change in the middle reading is not proof of an improvement or regression. LCP measures when main content appears; 2.5 seconds or less is Google’s “Good” target. These laboratory results do not replace the live store’s real-visitor data.</p>
+<h2>All measurements</h2><p>“Control” is the draft before this round. “Shared observer” and “Combined” were trials. “Final filter fix” is retained; the shared-observer code is not.</p>
+<div class="scroll"><table><thead><tr><th>Version</th><th>Preview parameter</th><th>LCP (s)</th><th>Blocking (ms)</th><th>Layout shift</th><th>Google report</th></tr></thead><tbody><tr><td>Control</td><td>_pb=0</td><td>3.0</td><td>580</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/m2qovjqxvn5ap4bl0l2h7a?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>_pb=0</td><td>3.3</td><td>1310</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yi5rhmz5ih6yhr8wly2i22?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>_pb=0</td><td>3.2</td><td>1280</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8vt7xitf539fenbxlqoshu?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.4</td><td>720</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/o7uzd1nzqnozmjf8ifzzb8?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.6</td><td>170</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/p4cykgzadhk6zcco04upsx?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.5</td><td>360</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cbmucrhlznjazczlv6i9qh?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.3</td><td>160</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pvsj3id5hx026y6305535i?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.9</td><td>500</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3lha7ci1fymtz1w36vy0qw?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.3</td><td>100</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/aworumi3y23iat59xkvhou?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>2.9</td><td>160</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yx6ifg12flcjn6meed1xo9?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>3.0</td><td>370</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/uvrkvb1kt7y8g6m8hqxrzm?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>2.3</td><td>320</td><td>0.001</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/jvugq7encbgxnwo3y8qijv?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>2.3</td><td>220</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/thzmoketuzwu4m2il7turc?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>3.0</td><td>870</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/i9aizqumhntkz7vk779861?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>2.9</td><td>380</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ixzrmukawbjmf2kt7878s3?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.4</td><td>260</td><td>0.001</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/45hff6i26sa24nzyv7z2ne?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.8</td><td>500</td><td>0.03</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/zb8v7jnwa2s66ibhicbhhp?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.8</td><td>250</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/56qxbpf5aiprsgbphfp4kh?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.9</td><td>480</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8neirvnhek3zfizcy8t7ey?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.4</td><td>360</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/x8nyy6cpmzcnu7mv9dndh7?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.3</td><td>210</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/08zqdm5j4p9i38nzfymkaa?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr></tbody></table></div>
+<p><a href="report-assets/render-work-results.json">Measurement data</a> · <a href="https://shopify.dev/changelog/posts/the-ab-cookie-will-no-longer-be-set">Shopify’s preview-toolbar guidance</a> · <a href="https://web.dev/articles/lcp">Google’s LCP target</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver/observe">Shared observer behaviour</a></p>
+</body></html>

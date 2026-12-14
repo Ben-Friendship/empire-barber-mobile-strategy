@@ -66,6 +66,12 @@
       "problem": "Collection cards start empty colour-picker components even when the products have no colour choices.",
       "action": "Start interactive colour pickers only for products that have colour choices, while retaining the existing card layout.",
       "benefit": "Avoid starting colour pickers with no choices. On the inspected collection, empty interactive components fell from 34 to zero while real colour choices remained. No overall page-speed gain was measured from this cleanup alone."
+    },
+    {
+      "label": "Mobile filter downloads and repeated setup",
+      "problem": "Mobile filters download content that is already on the page. Screen-size changes and overlapping setup can repeat that work.",
+      "action": "Reuse the existing filter content, coordinate one setup, and remove old listeners and timers. Reset copied price-slider markup so resizing creates one working slider.",
+      "benefit": "Avoid extra filter-content downloads on normal collection loads. Keep filter opening, selection and resizing working without duplicate controls. No consistent overall LCP gain has been measured from this cleanup."
     }
   ],
   "evidence": [
@@ -96,6 +102,10 @@
     {
       "label": "Latest mobile collection follow-up — both trials rolled back",
       "href": "collection-lcp-followup.html"
+    },
+    {
+      "label": "Rendering and filter work — retained fix and corrected preview tests",
+      "href": "render-work-results.html"
     }
   ],
   "summary": {

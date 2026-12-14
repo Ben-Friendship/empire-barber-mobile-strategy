@@ -34,7 +34,7 @@ const root=document.getElementById("collection-lcp-followup");
 mountChart(root.querySelector("[data-viz-container]"),JSON.parse(root.querySelector("[data-viz-chart]").textContent));
 </script>
 
-<h2>What was tested</h2>
+<p><strong>Later measurement correction:</strong> The _pb=0 parameter used here did not prevent preview-toolbar scripts from loading. These historical trials include preview overhead. <a href="render-work-results.html">See the corrected tests and retained filter fix</a>.</p><h2>What was tested</h2>
 <p>The control was the proposed draft before this round. The first trial enabled Shopify’s image preload option for the priority collection picture. It did not expose a new image preload in the inspected final HTTP response headers. The second trial added an explicit responsive image hint near the start of the Hair Clippers page. A fresh mobile browser confirmed one download for the correct picture and size, started by that hint.</p>
 <p>Both approaches kept the same pictures and design. With the explicit hint, the inspected cards, prices and image geometry were unchanged. A different sort still matched the first displayed image; page two did not preload an unrelated picture. No purchases or cart changes were made. Apps and tracking were unchanged.</p>
 <h2>What remains</h2>

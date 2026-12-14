@@ -1,0 +1,170 @@
+[
+  {
+    "version": "Control",
+    "parameter": "_pb=0",
+    "lcp": 3.0,
+    "tbt": 580.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/m2qovjqxvn5ap4bl0l2h7a?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Control",
+    "parameter": "_pb=0",
+    "lcp": 3.3,
+    "tbt": 1310.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yi5rhmz5ih6yhr8wly2i22?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Control",
+    "parameter": "_pb=0",
+    "lcp": 3.2,
+    "tbt": 1280.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8vt7xitf539fenbxlqoshu?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "_pb=0",
+    "lcp": 2.4,
+    "tbt": 720.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/o7uzd1nzqnozmjf8ifzzb8?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "_pb=0",
+    "lcp": 2.6,
+    "tbt": 170.0,
+    "cls": 0.028,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/p4cykgzadhk6zcco04upsx?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "_pb=0",
+    "lcp": 2.5,
+    "tbt": 360.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cbmucrhlznjazczlv6i9qh?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Control",
+    "parameter": "pb=0",
+    "lcp": 2.3,
+    "tbt": 160.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pvsj3id5hx026y6305535i?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Control",
+    "parameter": "pb=0",
+    "lcp": 2.9,
+    "tbt": 500.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3lha7ci1fymtz1w36vy0qw?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Control",
+    "parameter": "pb=0",
+    "lcp": 2.3,
+    "tbt": 100.0,
+    "cls": 0.028,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/aworumi3y23iat59xkvhou?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "pb=0",
+    "lcp": 2.9,
+    "tbt": 160.0,
+    "cls": 0.028,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yx6ifg12flcjn6meed1xo9?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "pb=0",
+    "lcp": 3.0,
+    "tbt": 370.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/uvrkvb1kt7y8g6m8hqxrzm?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Shared observer",
+    "parameter": "pb=0",
+    "lcp": 2.3,
+    "tbt": 320.0,
+    "cls": 0.001,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/jvugq7encbgxnwo3y8qijv?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Combined trial",
+    "parameter": "pb=0",
+    "lcp": 2.3,
+    "tbt": 220.0,
+    "cls": 0.028,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/thzmoketuzwu4m2il7turc?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Combined trial",
+    "parameter": "pb=0",
+    "lcp": 3.0,
+    "tbt": 870.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/i9aizqumhntkz7vk779861?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Combined trial",
+    "parameter": "pb=0",
+    "lcp": 2.9,
+    "tbt": 380.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ixzrmukawbjmf2kt7878s3?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Filter trial before resize correction",
+    "parameter": "pb=0",
+    "lcp": 2.4,
+    "tbt": 260.0,
+    "cls": 0.001,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/45hff6i26sa24nzyv7z2ne?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Filter trial before resize correction",
+    "parameter": "pb=0",
+    "lcp": 2.8,
+    "tbt": 500.0,
+    "cls": 0.03,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/zb8v7jnwa2s66ibhicbhhp?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Filter trial before resize correction",
+    "parameter": "pb=0",
+    "lcp": 2.8,
+    "tbt": 250.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/56qxbpf5aiprsgbphfp4kh?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Final filter fix",
+    "parameter": "pb=0",
+    "lcp": 2.9,
+    "tbt": 480.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8neirvnhek3zfizcy8t7ey?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Final filter fix",
+    "parameter": "pb=0",
+    "lcp": 2.4,
+    "tbt": 360.0,
+    "cls": 0.029,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/x8nyy6cpmzcnu7mv9dndh7?form_factor=mobile&use_original_url=true"
+  },
+  {
+    "version": "Final filter fix",
+    "parameter": "pb=0",
+    "lcp": 2.3,
+    "tbt": 210.0,
+    "cls": 0.028,
+    "url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/08zqdm5j4p9i38nzfymkaa?form_factor=mobile&use_original_url=true"
+  }
+]
