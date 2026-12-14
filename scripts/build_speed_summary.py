@@ -7,10 +7,10 @@ from speed_comparison import current_comparison_rows, speed_comparison_charts
 ROOT = Path(__file__).resolve().parents[1]
 proposal = json.loads((ROOT / 'report-assets/speed-proposal.json').read_text())
 groups = [
-    ('Pictures', [0, 2, 3], 'Load visible promotions and main product pictures promptly, remove their fade-in wait, request suitable image sizes and defer later gallery pictures.', 'One homepage picture fell from 19,404 to 11,539 bytes, about 41% smaller. Thumbnail sources fell from 720 to 160 pixels. These are image-level savings.'),
+    ('Pictures', [0, 2, 3], 'Load visible promotions and main product pictures promptly, remove their fade-in wait, request suitable image sizes, omit invisible recommendation pictures and defer later gallery pictures.', 'One homepage picture fell from 19,404 to 11,539 bytes, about 41% smaller. Thumbnail sources fell from 720 to 160 pixels. Invisible recommendation placeholders also stop requesting full-size pictures. These are image-level savings.'),
     ('Sliders and galleries', [1, 7, 8], 'Start lower sliders near the viewport, build mobile slides together, remove old handlers and limit product setup to the relevant panel.', 'Less repeated browser work; controls stay connected to the current gallery. No separate LCP saving was established for each cleanup.'),
     ('Shared styling', [5], 'Use the compiled component styling and retain the compatibility rules needed for the existing design.', 'Avoid roughly 40 KiB of overlapping older homepage CSS. This retained change is separate from the later rejected 9%-smaller stylesheet trial.'),
-    ('Startup code', [4, 6, 10], 'Preload essential header code only, fetch zoom code when used, and skip empty colour-picker setup.', 'Avoid about 26 KB of unused zoom code at startup on the inspected product page. Empty colour-picker components fell from 34 to zero.'),
+    ('Startup code', [4, 6, 10], 'Preload essential header code only, fetch zoom code when used, skip empty colour-picker setup and request eligible product-payment content as shoppers approach its controls.', 'Avoid about 26 KB of unused zoom code at startup on the inspected product page. Empty colour-picker components fell from 34 to zero. Eligible product pages keep the payment libraries out of the first-screen load.'),
     ('Filters and sorting', [9, 11, 12], 'Reuse mobile filter content, clean up old listeners, update checkboxes promptly and sort through section updates while preserving filters and history.', 'Remove the built-in 800 ms checkbox wait and avoid full-page sorting reloads. A request still needs time to return the updated products.'),
     ('Closed controls and menus', [13, 16], 'Load hidden price controls when opened and copy mobile-menu footer links on the first opening.', 'Keep about 10 KB of price-control code and 66 copied menu elements out of startup work. Menu links and price filtering remain available.'),
     ('Page stability', [14, 15], 'Apply spacing before the first paint and keep the desktop filter and product columns reserved throughout setup.', 'Remove a reproduced 48 px desktop / 30 px mobile upward jump and prevent a 258 px sideways move in the controlled sidebar-removal check.'),
@@ -28,7 +28,7 @@ for device in ['desktop', 'mobile']:
         measurements += '<tr>' + ''.join('<td>' + escape(value) + '</td>' for value in values) + '</tr>'
 
 trials = [
-    ('Additional image and loading hints', 'Extra responsive preloads, sizing changes and earlier stylesheet discovery did not demonstrate reliable additional LCP gains. Removed; the earlier retained image fixes stay.'),
+    ('Extra collection image hints', 'Earlier collection-page preloads, sizing changes and stylesheet-discovery trials did not demonstrate reliable gains and were removed. A product-page early image hint is retained with the later changes; no separate saving is assigned to it.'),
     ('Apps, Google tags and wholesale embeds', 'Separate and combined exclusions reduced some startup work, but did not consistently improve main-content loading. Integrations remain enabled; duplicate purchase tracking was not established.'),
     ('Hidden menus and leaner cards', 'Reducing active markup did not produce reliable speed gains. The hidden-menu trial also removed nested links from the active navigation until opening. Both were rejected.'),
     ('Smaller component stylesheets', 'The early hero-only trial saved about 810 bytes. The later 12-section trial saved 4,241 bytes (8.7%), with mobile medians of 2.3 s before and 2.4 s during the trial. Neither was kept as a proven speed fix.'),
@@ -41,6 +41,17 @@ archive_links = ''.join('<li><a href="' + escape(link['href'], quote=True) + '">
 readings = json.loads((ROOT / 'report-assets/retained-speed-readings.json').read_text())['samples']
 report_links = ''.join('<li>' + escape(f"{row['device'].title()} · {row['page']} · run {row['run']}: {row['lcp_seconds']:g} s") + ' — <a href="' + escape(row['report'], quote=True) + '">Google report</a></li>' for row in readings)
 chart_html = speed_comparison_charts()
+product_mobile = next(row for row in rows if row['Device'] == 'mobile' and row['Page'] == 'Product' and row['Version'] == 'Latest recorded draft')
+product_desktop = next(row for row in rows if row['Device'] == 'desktop' and row['Page'] == 'Product' and row['Version'] == 'Latest recorded draft')
+followup = json.loads((ROOT / 'report-assets/product-loading-followup.json').read_text())
+stage_rows = ''.join('<tr><td>' + escape(group['stage']) + '</td><td>' + escape(', '.join(f"{value:g}" for value in group['readings'])) + '</td><td>' + f"{group['median']:g} s" + '</td></tr>' for group in followup['groups'])
+followup_html = f"""<h2 id="product-followup">Latest product-page follow-up</h2>
+<p>The latest retained product-page median is <strong>{product_mobile['Seconds']:g} s on mobile</strong> (range {product_mobile['Minimum']:g}–{product_mobile['Maximum']:g} s) and <strong>{product_desktop['Seconds']:g} s on desktop</strong>. The mobile median is below Google's 2.5-second Good limit; individual readings still vary.</p>
+<p>Hidden recommendation placeholders no longer download full-size product pictures. An early hint prioritizes the selected picture. On eligible signed-out US product pages, the native payment content and its libraries are requested as shoppers approach the controls. Logged-in shoppers, other markets, lower-priced products and excluded layouts keep the previous payment rendering.</p>
+<p>Gallery changes, a colour change before payment content arrived, the matching variant data and recovery from a simulated failed request were checked. The payment area kept its measured phone spacing. No order or payment was made. Payment completion and a fresh PRO-price comparison remain pre-publication work.</p>
+<p><strong>Comparison limit:</strong> the fresh control median in this follow-up was 2.4 s, and intermediate main-draft batches measured 2.6–2.7 s. The latest result meets the lab target, but these overlapping small batches do not prove a guaranteed 0.3-second saving. The earlier independent 2.7 s product result remains historical.</p>
+<details><summary>All product follow-up stages and source readings</summary><p>All three readings are retained for each stage. The wallet-removal and inline-template experiments were not kept. Moving styles earlier was also rejected. The last retained mobile and desktop stages supply the current product bars.</p><div class="scroll"><table><thead><tr><th>Stage</th><th>Readings (seconds)</th><th>Median</th></tr></thead><tbody>{stage_rows}</tbody></table></div><p><a href="report-assets/product-loading-followup.json">Product follow-up evidence</a></p></details>"""
+
 
 document = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Empire Barber Supply — Speed Improvements and Test Results</title>
@@ -60,9 +71,10 @@ body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.6
 <p>LCP measures when the main picture or text appears. Each bar is the median—the middle of three readings. The range includes all three readings; these figures are not averages.</p>
 ''' + chart_html + '''
 <div class="scroll"><table><thead><tr><th>Device</th><th>Page</th><th>Saved baseline</th><th>Latest median</th><th>Latest range</th><th>Latest batch</th></tr></thead><tbody>''' + measurements + '''</tbody></table></div>
-<p><strong>Dates matter.</strong> Baselines are from 11 December. Latest columns use saved 14 December batches from different stages, not one simultaneous retest of the complete final theme. The product page has not been retested since the independent audit. Its newer 2.7 s mobile median supersedes the older 1.7 s reading; the homepage’s newer 1.7 s median supersedes its older 2.3 s reading.</p>
+<p><strong>Dates matter.</strong> Baselines are from 11 December. Latest columns use saved 14 December batches from different stages, not one simultaneous retest of the complete final theme. The product page was retested in the latest follow-up below. Its older 2.7 s independent-audit and 1.7 s earlier-round results are historical; the homepage’s newer 1.7 s median supersedes its older 2.3 s reading.</p>
 <p>The original matched Hair Clippers mobile comparison was 5.8 → 2.6 s, about 55% sooner. The newer 2.3 s reading is from another batch. Do not calculate a new controlled improvement from 5.8 → 2.3 s or add savings from separate experiments.</p>
 <p><strong>Layout movement:</strong> in the final layout-fix comparison, the median CLS score fell from 0.036 to 0.009 on desktop and from 0.029 to 0.001 on mobile. Lower means less movement. The controlled sidebar failure was fixed; the exact cause of every earlier intermittent shift was not established.</p>
+''' + followup_html + '''
 <h2 id="trials">3. Trials that were not kept</h2>
 <table><thead><tr><th>Trial group</th><th>Finding and decision</th></tr></thead><tbody>''' + trial_rows + '''</tbody></table>
 <p>The delayed menu-footer setup was retained as a small cleanup. Its reassessment did not reproduce the original large speed gain, so no guaranteed LCP saving is assigned to it.</p>

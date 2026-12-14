@@ -21,15 +21,15 @@
     },
     {
       "label": "Product gallery and thumbnails",
-      "problem": "Several large gallery pictures load together, while small thumbnails download oversized image files.",
-      "action": "Prioritize the main and selected-variant pictures, load later gallery pictures as needed, and request smaller files for thumbnails.",
-      "benefit": "Show the main product picture sooner and use less data for thumbnails and pictures shoppers have not opened."
+      "problem": "Several large gallery pictures load together, thumbnails download oversized files, and invisible recommendation placeholders request full-size product pictures.",
+      "action": "Prioritize the main and selected-variant pictures, request them early on phones, defer later gallery pictures, use smaller thumbnails and omit pictures from invisible recommendation placeholders.",
+      "benefit": "Use less data and reduce competition with the main product picture while keeping the gallery and recommendations available."
     },
     {
       "label": "JavaScript fetched too early",
-      "problem": "The theme asks the browser to fetch all its JavaScript modules early, including features the shopper has not used.",
-      "action": "Fetch only essential header code ahead of time. Let other page components load their code when needed.",
-      "benefit": "Keep loading capacity available for visible content and the features shoppers are using."
+      "problem": "The browser fetches code before shoppers need it, including product payment libraries whose controls are below the first screen.",
+      "action": "Preload essential header code only and start eligible product-page payment content as shoppers approach its controls. Keep the existing payment rendering for other shoppers and products.",
+      "benefit": "Give visible products more loading capacity while keeping payment choices available when shoppers reach them."
     },
     {
       "label": "Duplicate styling downloads",
@@ -176,11 +176,11 @@
   ],
   "summary": {
     "label": "Delayed pictures and unnecessary page work",
-    "problem": "The homepage’s main picture waits to load and fade in. Oversized image downloads and early or repeated theme code add work before shoppers need it. Some desktop loads showed the product grid shifting during loading.",
-    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls and copied menu links only when needed. Apply page spacing before the first screen appears and keep the desktop filter and product columns reserved throughout setup. Keep the current design.",
+    "problem": "The homepage’s main picture waits to load and fade in. Oversized or hidden image downloads and early page code compete with visible content. Some desktop loads showed the product grid shifting during loading.",
+    "action": "Load visible pictures promptly, skip hidden recommendation-image downloads, and delay lower sliders and unused code. Use correctly sized images and remove duplicate styling. Start eligible product-payment content as shoppers approach it. Remove repeated filter and gallery work, update filters promptly, and sort without full-page reloads. Prepare closed controls and menu links only when needed. Reserve spacing and desktop product columns before the page appears. Keep the current design.",
     "benefit": "Faster main-content loading on phones and computers, with less page movement. Shoppers can see products sooner and browse without pictures and controls shifting while the page loads."
   },
   "status": "✓ Added to draft — not published",
-  "status_detail": "Image, filter, menu and layout fixes are prepared in the draft.",
+  "status_detail": "Image loading, payment widgets, filters, menus and layout fixes are prepared in the draft.",
   "draft_rating": "The charts compare the saved baseline and latest page measurements with Google’s 2.5-second “Good” LCP target. These are simulated test results."
 }

@@ -69,72 +69,6 @@
       "date": "2026-12-14"
     },
     {
-      "page": "Product",
-      "device": "desktop",
-      "run": 1,
-      "lcp_seconds": 0.4,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/qic4cvov40lc2g8vbta8p9?form_factor=desktop&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
-      "page": "Product",
-      "device": "desktop",
-      "run": 2,
-      "lcp_seconds": 0.8,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/3c5z2zztj5d8zp53m92v48?form_factor=desktop&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
-      "page": "Product",
-      "device": "desktop",
-      "run": 3,
-      "lcp_seconds": 0.4,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/o3z4l83kftbu0ilzqqjlfa?form_factor=desktop&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
-      "page": "Product",
-      "device": "mobile",
-      "run": 1,
-      "lcp_seconds": 4.1,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/vzzgx7w8yv3u2uszgnswt4?form_factor=mobile&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
-      "page": "Product",
-      "device": "mobile",
-      "run": 2,
-      "lcp_seconds": 2.7,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/mr8e35h8lxaimpolxpm7cd?form_factor=mobile&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
-      "page": "Product",
-      "device": "mobile",
-      "run": 3,
-      "lcp_seconds": 2.1,
-      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/wn5n86v659b0ey4l9yxale?form_factor=mobile&use_original_url=true",
-      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
-      "source_file": "report-assets/independent-draft-summary.json",
-      "round": "Independent draft audit — latest saved product batch",
-      "date": "2026-12-14"
-    },
-    {
       "page": "Hair Clippers",
       "device": "mobile",
       "run": 1,
@@ -199,6 +133,72 @@
       "source_file": "report-assets/grid-stability-results.json",
       "round": "Retained draft — final layout fixes",
       "date": "2026-12-14"
+    },
+    {
+      "page": "Product",
+      "device": "mobile",
+      "run": 1,
+      "lcp_seconds": 2.8,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/oen6frw3tyoa3ir7012j9n?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
+    },
+    {
+      "page": "Product",
+      "device": "mobile",
+      "run": 2,
+      "lcp_seconds": 1.6,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/7j53ijt6g8sr9tumah80iv?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
+    },
+    {
+      "page": "Product",
+      "device": "mobile",
+      "run": 3,
+      "lcp_seconds": 2.4,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/ga968sdm3fx11kvr7jnlyl?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
+    },
+    {
+      "page": "Product",
+      "device": "desktop",
+      "run": 1,
+      "lcp_seconds": 0.4,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/dcklh3qkhbyc435ovl5tla?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
+    },
+    {
+      "page": "Product",
+      "device": "desktop",
+      "run": 2,
+      "lcp_seconds": 0.4,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/56fun752t0drqedwjbel3e?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
+    },
+    {
+      "page": "Product",
+      "device": "desktop",
+      "run": 3,
+      "lcp_seconds": 0.4,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-products-andis-helix-clipper-565297/a9tgxv4a5td6xzhtfnwmah?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/products/andis-helix-clipper-565297?preview_theme_id=161355432158&pb=0",
+      "date": "2026-12-14",
+      "round": "Product — native payment content requested near the controls",
+      "source_file": "report-assets/product-loading-followup.json"
     }
   ]
 }

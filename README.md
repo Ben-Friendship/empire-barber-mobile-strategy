@@ -43,3 +43,5 @@ python3 scripts/check_main_report.py
 Also review visible mockups against the current draft: a disabled feature must not appear as an added draft feature. The main page's update date records the report review, not a new audit of the live store or every connected account.
 
 The consolidated speed document is [speed-summary.html](speed-summary.html). It covers all 17 detailed speed fixes in seven groups, current page measurements and the removed trials. Item 1 links to it once. Original reports remain in its collapsed archive. Every latest page/device bar now uses `retained-speed-readings.json`, with original report provenance checked before publication.
+
+Product loading follow-up: `report-assets/product-loading-followup.json` preserves every follow-up stage. Current product bars use its retained main-draft runs. Invisible recommendation images are omitted; eligible signed-out US equipment pages request native payment content near the controls. Other shoppers and excluded products retain the previous rendering. Payment completion remains untested.

@@ -72,9 +72,15 @@ def speed_comparison_charts():
 
 
 def speed_comparison_note():
+    latest = [row for row in current_comparison_rows() if row['Version'] == 'Latest recorded draft']
+    readings = '; '.join(
+        f"{row['Device']} {row['Page']}: {row['Seconds']:g} s ({row['Minimum']:g}–{row['Maximum']:g})"
+        for row in latest
+    )
     return (
-        '<p id="speed-comparison-notes" class="speed-scope-note"><strong>Measurement dates and ranges:</strong> “Before” is the saved 11 December 2026 baseline, not a verified measurement from before every project change. Latest bars use the newest saved page batches from 14 December: homepage mobile 1.7 seconds (1.7–2.9), homepage desktop 0.5 (0.5–0.5), product mobile 2.7 (2.1–4.1), product desktop 0.4 (0.4–0.8), Hair Clippers mobile 2.3 (2.2–2.9), and Hair Clippers desktop 0.6 (0.5–0.7). '
-        'Each value is the middle of three readings. Page batches come from different stages, not a new simultaneous test of the complete final theme. The product page has not been retested since the independent audit. Older 2.3-second homepage and 1.7-second product figures belong to earlier rounds and are superseded in the latest bars. '
+        '<p id="speed-comparison-notes" class="speed-scope-note"><strong>Measurement dates and ranges:</strong> “Before” is the saved 11 December 2026 baseline, not a verified measurement from before every project change. Latest saved page batches: '
+        + escape(readings) + '. '
+        'Each value is the middle of three readings. Page batches come from different stages, not one simultaneous test of the complete final theme. Dates and test rounds are recorded with each bar. Older readings remain historical and do not supply the latest bars. '
         'Do not treat differences across these dates as a controlled effect from one change. The original matched Hair Clippers mobile comparison was 5.8 to 2.6 seconds; 5.8 to 2.3 is not a new matched improvement. '
         '<a href="speed-summary.html#measurements">Consolidated measurements and notes</a> · <a href="report-assets/retained-speed-readings.json">Latest saved readings</a> · <a href="report-assets/speed-comparison-previous.json">Historical comparison data</a>.</p>'
     )
