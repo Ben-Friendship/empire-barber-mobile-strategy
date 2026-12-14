@@ -13,7 +13,8 @@ assert document.count('Last updated: 14 December 2026') == 1
 assert 'Draft loading result:' in document
 assert 'These are simulated test results.' in document
 assert 'google-field-rating' not in document
-assert 'Delayed pictures and unnecessary page work' in document
+assert 'Some mobile pages loaded slower than Google’s 2.5-second “Good” target' in document
+assert 'Some mobile pages took longer than 2.5 seconds before these fixes.' in document
 assert 'Some simulated mobile loads remain above' not in document
 assert 'lab loading times still vary' not in document
 speed_section = document[document.index('<section id="action-speed"'):document.index('<section id="action-mobile"')]

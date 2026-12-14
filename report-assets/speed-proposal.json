@@ -183,8 +183,8 @@
     }
   ],
   "summary": {
-    "label": "Delayed pictures and unnecessary page work",
-    "problem": "The homepage’s main picture waits to load and fade in. Oversized or hidden image downloads and early page code compete with visible content. Some desktop loads showed the product grid shifting during loading.",
+    "label": "Some mobile pages loaded slower than Google’s 2.5-second “Good” target",
+    "problem": "LCP measures how quickly the main picture or text appears. Some mobile pages took longer than 2.5 seconds before these fixes. Slow pictures and unnecessary page code delayed shoppers from seeing products. Some desktop loads also showed the product grid shifting during loading.",
     "action": "Load visible pictures promptly, skip hidden recommendation-image downloads, and delay lower sliders and unused code. Use correctly sized images and remove duplicate styling. Start eligible product-payment content as shoppers approach it. Remove repeated filter and gallery work, update filters promptly, and sort without full-page reloads. Prepare closed controls and menu links only when needed. Reserve spacing and desktop product columns before the page appears. Keep the current design.",
     "benefit": "Faster main-content loading on phones and computers, with less page movement. Shoppers can see products sooner and browse without pictures and controls shifting while the page loads."
   },
