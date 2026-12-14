@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-14",
+  "main_draft": 161355432158,
+  "control_theme": 161431224542,
+  "live_theme_unchanged": true,
+  "status": "menu change added to unpublished main draft; not published",
+  "changed_files": [
+    "assets/module.clone-footer.js"
+  ],
+  "summary": [
+    {
+      "arm": "control",
+      "device": "mobile",
+      "runs": 5,
+      "lcp": {
+        "median": 2.8,
+        "minimum": 1.6,
+        "maximum": 3.0,
+        "samples": [
+          2.7,
+          2.9,
+          2.8,
+          3.0,
+          1.6
+        ]
+      },
+      "tbt": {
+        "median": 780.0,
+        "minimum": 110.0,
+        "maximum": 1120.0,
+        "samples": [
+          440.0,
+          990.0,
+          1120.0,
+          780.0,
+          110.0
+        ]
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.028,
+        "maximum": 0.029,
+        "samples": [
+          0.029,
+          0.029,
+          0.029,
+          0.028,
+          0.029
+        ]
+      },
+      "good_lcp_count": 1
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "runs": 5,
+      "lcp": {
+        "median": 2.7,
+        "minimum": 2.3,
+        "maximum": 2.9,
+        "samples": [
+          2.3,
+          2.7,
+          2.8,
+          2.3,
+          2.9
+        ]
+      },
+      "tbt": {
+        "median": 440.0,
+        "minimum": 320.0,
+        "maximum": 570.0,
+        "samples": [
+          440.0,
+          570.0,
+          540.0,
+          320.0,
+          380.0
+        ]
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.001,
+        "maximum": 0.029,
+        "samples": [
+          0.029,
+          0.029,
+          0.029,
+          0.001,
+          0.029
+        ]
+      },
+      "good_lcp_count": 2
+    },
+    {
+      "arm": "control",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.6,
+        "minimum": 0.6,
+        "maximum": 0.6,
+        "samples": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "tbt": {
+        "median": 390.0,
+        "minimum": 260.0,
+        "maximum": 390.0,
+        "samples": [
+          390.0,
+          260.0,
+          390.0
+        ]
+      },
+      "cls": {
+        "median": 0.037,
+        "minimum": 0.037,
+        "maximum": 0.037,
+        "samples": [
+          0.037,
+          0.037,
+          0.037
+        ]
+      },
+      "good_lcp_count": 3
+    },
+    {
+      "arm": "draft",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.7,
+        "minimum": 0.7,
+        "maximum": 0.7,
+        "samples": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      },
+      "tbt": {
+        "median": 370.0,
+        "minimum": 180.0,
+        "maximum": 740.0,
+        "samples": [
+          180.0,
+          370.0,
+          740.0
+        ]
+      },
+      "cls": {
+        "median": 0.221,
+        "minimum": 0.036,
+        "maximum": 0.25,
+        "samples": [
+          0.25,
+          0.036,
+          0.221
+        ]
+      },
+      "good_lcp_count": 3
+    },
+    {
+      "arm": "main-old-script",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.6,
+        "minimum": 0.4,
+        "maximum": 0.7,
+        "samples": [
+          0.6,
+          0.7,
+          0.4
+        ]
+      },
+      "tbt": {
+        "median": 490.0,
+        "minimum": 90.0,
+        "maximum": 540.0,
+        "samples": [
+          540.0,
+          490.0,
+          90.0
+        ]
+      },
+      "cls": {
+        "median": 0.036,
+        "minimum": 0.035,
+        "maximum": 0.273,
+        "samples": [
+          0.036,
+          0.273,
+          0.035
+        ]
+      },
+      "good_lcp_count": 3
+    }
+  ],
+  "readings": [
+    {
+      "arm": "control",
+      "device": "mobile",
+      "run": 1,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/u23vf7ad8r89qcvnr3c2r3?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control1",
+      "lcp": 2.7,
+      "tbt": 440.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "control",
+      "device": "mobile",
+      "run": 2,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3yvh8qqgm4uyeswh22ozdf?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control2",
+      "lcp": 2.9,
+      "tbt": 990.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "control",
+      "device": "mobile",
+      "run": 3,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/34eww3fgl90g94so2ssoaf?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control3",
+      "lcp": 2.8,
+      "tbt": 1120.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "control",
+      "device": "mobile",
+      "run": 4,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/i1v7nmogwjtdhd4xd0e27b?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control4",
+      "lcp": 3.0,
+      "tbt": 780.0,
+      "cls": 0.028
+    },
+    {
+      "arm": "control",
+      "device": "mobile",
+      "run": 5,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/m7l6owgdcjeeadqkpw6vr2?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control5",
+      "lcp": 1.6,
+      "tbt": 110.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "run": 1,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/7ge0zm3gjqy59syw5phvs8?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft1",
+      "lcp": 2.3,
+      "tbt": 440.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "run": 2,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/5yopcdi0250st1rj1lf19t?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft2",
+      "lcp": 2.7,
+      "tbt": 570.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "run": 3,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/dfkmwu3s82giypuuz5s1aj?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft3",
+      "lcp": 2.8,
+      "tbt": 540.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "run": 4,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3qxzuoyr1dywiigzg2zqhf?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft4",
+      "lcp": 2.3,
+      "tbt": 320.0,
+      "cls": 0.001
+    },
+    {
+      "arm": "draft",
+      "device": "mobile",
+      "run": 5,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1r34hqt9zqf7ze7gcik5mi?form_factor=mobile&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft5",
+      "lcp": 2.9,
+      "tbt": 380.0,
+      "cls": 0.029
+    },
+    {
+      "arm": "control",
+      "device": "desktop",
+      "run": 1,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/jrdtk110983vy1vvwh6wc8?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control-desktop",
+      "lcp": 0.6,
+      "tbt": 390.0,
+      "cls": 0.037
+    },
+    {
+      "arm": "control",
+      "device": "desktop",
+      "run": 2,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/vzqsen5vt4tb4ip1i7ea7m?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control-desktop2",
+      "lcp": 0.6,
+      "tbt": 260.0,
+      "cls": 0.037
+    },
+    {
+      "arm": "control",
+      "device": "desktop",
+      "run": 3,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pq3mf3uqvaxfiepnzqs4ig?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&menu-reassess=control-desktop3",
+      "lcp": 0.6,
+      "tbt": 390.0,
+      "cls": 0.037
+    },
+    {
+      "arm": "draft",
+      "device": "desktop",
+      "run": 1,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/fejozevbe7ot6tkt7gg2p7?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft-desktop",
+      "lcp": 0.7,
+      "tbt": 180.0,
+      "cls": 0.25
+    },
+    {
+      "arm": "draft",
+      "device": "desktop",
+      "run": 2,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/s7bjv28ovhq5kywlgrsuhg?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft-desktop2",
+      "lcp": 0.7,
+      "tbt": 370.0,
+      "cls": 0.036
+    },
+    {
+      "arm": "draft",
+      "device": "desktop",
+      "run": 3,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/n2zmdhv36s6ib1k5bu8ac4?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=draft-desktop3",
+      "lcp": 0.7,
+      "tbt": 740.0,
+      "cls": 0.221
+    },
+    {
+      "arm": "main-old-script",
+      "device": "desktop",
+      "run": 1,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ztmc3lhye2t5mqcno9xws7?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=main-old-script1",
+      "lcp": 0.6,
+      "tbt": 540.0,
+      "cls": 0.036
+    },
+    {
+      "arm": "main-old-script",
+      "device": "desktop",
+      "run": 2,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/4ggvdpm4id56p8igfnpr65?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=main-old-script2",
+      "lcp": 0.7,
+      "tbt": 490.0,
+      "cls": 0.273
+    },
+    {
+      "arm": "main-old-script",
+      "device": "desktop",
+      "run": 3,
+      "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wiut93bbpcoeh0x8noweyc?form_factor=desktop&use_original_url=true",
+      "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&menu-reassess=main-old-script3",
+      "lcp": 0.4,
+      "tbt": 90.0,
+      "cls": 0.035
+    }
+  ],
+  "conclusion": "Retain the menu change as a small startup cleanup. The earlier 0.6-second median LCP gain was not reproduced: fresh five-reading mobile medians were 2.8 seconds for the unchanged copy and 2.7 for the updated draft. Some mobile loads remain above target. Large desktop product-grid shifts occurred with both the new and previous scripts; layout stability remains an open issue."
+}

@@ -87,9 +87,15 @@
     },
     {
       "label": "Desktop product-grid movement",
-      "problem": "The floating product layout can move sideways when the filter sidebar becomes empty or hidden. Some baseline desktop tests showed large layout shifts.",
-      "action": "Reserve explicit desktop columns for the sidebar and products, including when the sidebar is empty or hidden. Keep the existing spacing and mobile layout.",
-      "benefit": "Keep product positions steady in the tested sidebar cases. The final three desktop tests had layout-shift scores of 0.037–0.051, within the good range. This does not guarantee every visit will be free of movement."
+      "problem": "Some desktop loads still show products shifting before they settle. The earlier sidebar-column fix did not eliminate every recorded loading-time shift.",
+      "action": "Keep the product-grid space and position stable from the first render through sidebar and filter setup, while preserving the current layout.",
+      "benefit": "Keep products and controls in place while the page loads, making browsing and tapping more predictable."
+    },
+    {
+      "label": "Mobile-menu footer setup",
+      "problem": "Mobile pages build a second copy of the footer links while the menu is still closed.",
+      "action": "Create the copied footer links when the mobile menu first opens, keep the original footer links available, and prevent duplicate copies on repeated opening.",
+      "benefit": "Avoid creating 66 elements during startup while preserving the same menu links and design. Follow-up mobile middle readings were 2.8 versus 2.7 seconds; a large or guaranteed LCP gain was not demonstrated."
     }
   ],
   "evidence": [
@@ -144,12 +150,16 @@
     {
       "label": "Five independent theme experiments — 30 mobile readings",
       "href": "five-theme-experiments.html"
+    },
+    {
+      "label": "Menu change added to draft — 19-report reassessment and remaining grid movement",
+      "href": "menu-startup-reassessment.html"
     }
   ],
   "summary": {
     "label": "Some mobile pages exceed Google’s “Good” loading target",
-    "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced.",
-    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls only when needed and reserve desktop grid columns to prevent sideways movement. Keep the current design.",
+    "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced. Some desktop loads also show the product grid shifting during loading.",
+    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls and copied menu links only when needed. Stabilize the desktop product grid throughout loading. Keep the current design.",
     "benefit": "Earlier recorded tests shown below found mobile Hair Clippers loading improved from 5.8 to 2.6 seconds (55% sooner), desktop homepage from 1.4 to 0.5 seconds, and desktop Hair Clippers from 1.5 to 0.7 seconds. These are historical comparisons, not guaranteed current speeds. In the latest homepage follow-up, five of six mobile loads met Google’s 2.5-second target; one took 2.9 seconds. Checkbox updates now start without the previous 800 ms wait, and sorting keeps the page open. Some mobile collection and product loads still exceed target. The latest collection changes reduced hidden-control loading and kept tested sidebar/product positions stable, but did not lower LCP reliably: the mobile middle reading remained 2.9 seconds."
   }
 }
