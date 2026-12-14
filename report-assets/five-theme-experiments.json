@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-14",
+  "main_draft": 161355432158,
+  "live_theme": 160063848670,
+  "tests": [
+    {
+      "title": "Hidden header and menu content",
+      "short_title": "Header",
+      "change": "Keep closed mobile menus and desktop submenu bodies in inactive templates, then build them when opened.",
+      "finding": "The trial deferred 624 active header elements, but did not reduce the transferred HTML. The middle LCP reading rose from 2.3 to 2.8 seconds. Nested links were absent from the active navigation until interaction, which is an unacceptable navigation and crawlability tradeoff.",
+      "decision": "Reject: no reliable gain and a navigation/SEO tradeoff.",
+      "checks": [
+        "Mobile menu, 69-brand filtering, search and Escape close passed.",
+        "Desktop submenu opening, focus and Escape passed.",
+        "Closed layouts matched at 390, 1024 and 1350 pixels, apart from a small animated announcement offset.",
+        "All four changed remote files were restored and compared with the baseline."
+      ],
+      "number": 1,
+      "candidate_type": "upper_bound",
+      "changed_files": [
+        "snippets/header.mobile-nav.liquid",
+        "snippets/header.desktop-nav.liquid",
+        "assets/header.mobile-nav.js",
+        "assets/header.desktop-nav.nav-dropdown.js"
+      ],
+      "measurements": [
+        {
+          "arm": "baseline",
+          "run": 1,
+          "lcp": 2.3,
+          "tbt": 250.0,
+          "cls": 0.001,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/g5nfgm1ytokoib9mypzs0x?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=header-before1"
+        },
+        {
+          "arm": "baseline",
+          "run": 2,
+          "lcp": 2.3,
+          "tbt": 220.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/hoh78uxpk8d09mipsx3891?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=header-before2"
+        },
+        {
+          "arm": "baseline",
+          "run": 3,
+          "lcp": 2.8,
+          "tbt": 620.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/c6p9ecdvm5uwown7qge3rh?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=header-baseline3"
+        },
+        {
+          "arm": "candidate",
+          "run": 1,
+          "lcp": 2.8,
+          "tbt": 620.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/od8thgmstd5chfbokrwhc9?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=header-candidate1"
+        },
+        {
+          "arm": "candidate",
+          "run": 2,
+          "lcp": 3.0,
+          "tbt": 1530.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/unvhoktdkfqa7dowoc4uf0?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=header-candidate2"
+        },
+        {
+          "arm": "candidate",
+          "run": 3,
+          "lcp": 1.7,
+          "tbt": 70.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6tqudc5wb693o526linx9k?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=header-candidate3"
+        }
+      ],
+      "restoration_verified": true,
+      "limitations": [
+        "An inert template retains the transferred HTML, so this is not an HTML-byte reduction.",
+        "Nested header links are absent from active and accessibility DOM until opening; active header link count250 to11. Do not retain a gain at the expense of crawlability or no-JavaScript navigation.",
+        "Three readings per version, baseline batch preceding candidate batch, service-side and third-party variation.",
+        "Desktop geometry and interaction checks are unthrottled; no desktop Lighthouse or field INP certification.",
+        "No app/tracking/PRO settings, main draft, live theme, cart or checkout changes."
+      ],
+      "summary": {
+        "baseline": {
+          "median": 2.3,
+          "min": 2.3,
+          "max": 2.8,
+          "count": 3,
+          "good_count": 2
+        },
+        "candidate": {
+          "median": 2.8,
+          "min": 1.7,
+          "max": 3.0,
+          "count": 3,
+          "good_count": 1
+        }
+      }
+    },
+    {
+      "title": "Repeated product-card content",
+      "short_title": "Cards",
+      "change": "Remove empty tooltip wrappers and consolidate repeated card module scripts while preserving all cards and on-demand Quick Shop.",
+      "finding": "Quick Shop already fetched product details on demand. The trial removed 134 elements and 9,296 decoded HTML bytes across 30 collection cards and four header suggestions, but the middle LCP reading rose from 2.5 to 2.9 seconds. Fewer elements did not translate into a measured speed gain.",
+      "decision": "Reject as a speed fix.",
+      "checks": [
+        "All 30 collection cards and four header suggestions remained.",
+        "No product-detail requests occurred before interaction.",
+        "Quick Shop opened, fetched details and closed with Escape.",
+        "Settled card geometry, visible text and prices matched at 390, 1024 and 1350 pixels.",
+        "All three changed remote snippets were restored and compared with the baseline."
+      ],
+      "number": 2,
+      "candidate_type": "production_candidate",
+      "changed_files": [
+        "snippets/overlay.quick-shop.liquid",
+        "snippets/overlay.quick-add.liquid",
+        "snippets/overlay.tool-tip.trigger.liquid"
+      ],
+      "measurements": [
+        {
+          "arm": "baseline",
+          "run": 1,
+          "lcp": 2.3,
+          "tbt": 260.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wq0vdr6fasotbp29utzorf?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&experiment=cards-baseline1"
+        },
+        {
+          "arm": "baseline",
+          "run": 2,
+          "lcp": 3.0,
+          "tbt": 320.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/p1a7th2nl9exhc3s1iyyg9?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&experiment=cards-baseline2"
+        },
+        {
+          "arm": "baseline",
+          "run": 3,
+          "lcp": 2.5,
+          "tbt": 100.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/q5lcqs6yyhw1g588hrhaja?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&experiment=cards-baseline3"
+        },
+        {
+          "arm": "candidate",
+          "run": 1,
+          "lcp": 2.9,
+          "tbt": 470.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1sh86yujbemuxysb5zjvgr?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431257310&pb=0&experiment=cards-candidate1"
+        },
+        {
+          "arm": "candidate",
+          "run": 2,
+          "lcp": 2.9,
+          "tbt": 620.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1cmgpypwsjx1tjvajhlc37?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431257310&pb=0&experiment=cards-candidate2"
+        },
+        {
+          "arm": "candidate",
+          "run": 3,
+          "lcp": 2.2,
+          "tbt": 240.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/piq63ma3uqy9f4h88oerql?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431257310&pb=0&experiment=cards-candidate3-replacement"
+        }
+      ],
+      "restoration_verified": true,
+      "limitations": [
+        "Three valid mobile samples per condition with service-side and third-party variation; not field data or a statistical causal estimate.",
+        "The first candidate run 3 was discarded because restoration began before report completion was confirmed; the replacement is the third included sample.",
+        "Quick Shop already fetched product details on demand; no large hidden product form payload was found to remove.",
+        "Consolidating imports into the existing deferred compiled bundle changes scheduling; this test does not isolate blank wrappers from import timing.",
+        "No cart, order, payment or signed-in PRO behaviour was tested. Quick Add registration was checked, but Add to cart was not clicked.",
+        "No desktop Lighthouse speed comparison; geometry and visible text were checked at390,1024,1350 after settling.",
+        "A sampled Quick Shop opening generated two product GETs from existing hover/click handlers. This candidate did not change those handlers."
+      ],
+      "summary": {
+        "baseline": {
+          "median": 2.5,
+          "min": 2.3,
+          "max": 3.0,
+          "count": 3,
+          "good_count": 2
+        },
+        "candidate": {
+          "median": 2.9,
+          "min": 2.2,
+          "max": 2.9,
+          "count": 3,
+          "good_count": 1
+        }
+      }
+    },
+    {
+      "title": "Styling before the first products appear",
+      "short_title": "Styles",
+      "change": "Separate unused hero styles from the collection’s initial compiled stylesheet, keeping styles used by the announcement bar.",
+      "finding": "The stylesheet became 810 transferred bytes smaller, about 1.7%. The middle LCP reading fell from 2.9 to 2.5 seconds, but one trial load still took 3.1 seconds and the ranges overlapped. Large differences in other startup work prevent attributing the timing change to this small CSS saving.",
+      "decision": "Possible small gain; not a proven fix or ready to apply unchanged.",
+      "checks": [
+        "Header, heading, filters and first-card geometry and sampled styles matched at 390, 1024 and 1350 pixels.",
+        "Menu, filters and desktop Quick Shop opened.",
+        "No horizontal overflow was found.",
+        "The changed snippet was restored and compared with the baseline; the new CSS asset was removed."
+      ],
+      "number": 3,
+      "candidate_type": "production_candidate",
+      "changed_files": [
+        "snippets/head.styles.component.slideshow.liquid",
+        "assets/component.hero-slideshow.css"
+      ],
+      "measurements": [
+        {
+          "arm": "baseline",
+          "run": 1,
+          "lcp": 2.8,
+          "tbt": 670.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/uxq9ot24nx7knrbq01v67k?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=styles-before1"
+        },
+        {
+          "arm": "baseline",
+          "run": 2,
+          "lcp": 2.9,
+          "tbt": 570.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3ir5kw7cecrkw5wywihrd0?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=styles-before2"
+        },
+        {
+          "arm": "baseline",
+          "run": 3,
+          "lcp": 3.1,
+          "tbt": 1450.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/g2m46canukigttu27fhftg?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=styles-baseline3"
+        },
+        {
+          "arm": "candidate",
+          "run": 1,
+          "lcp": 2.5,
+          "tbt": 60.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ovbzg8zqopjw6jk1wzuvpt?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=styles-after1"
+        },
+        {
+          "arm": "candidate",
+          "run": 2,
+          "lcp": 3.1,
+          "tbt": 620.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/me7z6o51u66v9w56uc54jl?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=styles-after2"
+        },
+        {
+          "arm": "candidate",
+          "run": 3,
+          "lcp": 2.4,
+          "tbt": 70.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/5up057l3nlmsjzrnx3kat1?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=styles-candidate3"
+        }
+      ],
+      "restoration_verified": true,
+      "limitations": [
+        "Three readings per condition; shared service/third-party variation.",
+        "Desktop geometry and interactions were checked, but no desktop Lighthouse timing batch was run.",
+        "Candidate omits the extracted stylesheet only on the current Hair Clippers collection, which has no .hero elements. A future hero section on that collection would need explicit stylesheet loading.",
+        "Other page types keep a synchronous separate stylesheet; a production implementation needs broader page coverage and render-tree-aware loading.",
+        "Browser interaction checks were unthrottled and do not establish field INP.",
+        "No app, tracking, prices, PRO, cart, checkout or live/main theme modifications."
+      ],
+      "summary": {
+        "baseline": {
+          "median": 2.9,
+          "min": 2.8,
+          "max": 3.1,
+          "count": 3,
+          "good_count": 0
+        },
+        "candidate": {
+          "median": 2.5,
+          "min": 2.4,
+          "max": 3.1,
+          "count": 3,
+          "good_count": 2
+        }
+      }
+    },
+    {
+      "title": "Nonessential theme startup",
+      "short_title": "Startup",
+      "change": "Wait until the mobile menu opens before copying footer links into it. Keep the original footer links present and crawlable.",
+      "finding": "The trial avoided creating 66 copied elements during startup and created them on the first menu opening instead. The middle LCP reading fell from 2.9 to 2.3 seconds. Menus and filters worked, and repeated openings did not create duplicates. One trial load still took 2.9 seconds, so the timing improvement is promising rather than a guaranteed sub-2.5-second result.",
+      "decision": "Best candidate to carry forward for review; not a guaranteed speed fix.",
+      "checks": [
+        "First menu opening created one 66-element copy with the same 14 links.",
+        "Repeated menu openings left one copy; original footer links remained present.",
+        "Header, heading and first-card geometry matched at 390, 1024 and 1350 pixels, with no overflow.",
+        "Filtering and queued sorting updated the collection through GET requests.",
+        "The one changed remote JavaScript asset was restored and compared with the baseline."
+      ],
+      "number": 4,
+      "candidate_type": "production_candidate",
+      "changed_files": [
+        "assets/module.clone-footer.js"
+      ],
+      "measurements": [
+        {
+          "arm": "baseline",
+          "run": 1,
+          "lcp": 3.0,
+          "tbt": 310.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/s8yjva02dqdotr4kx00lmf?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=startup-baseline1"
+        },
+        {
+          "arm": "baseline",
+          "run": 2,
+          "lcp": 2.3,
+          "tbt": 270.0,
+          "cls": 0.001,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/83zjx4pakca2ps7iz2j02b?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=startup-baseline2"
+        },
+        {
+          "arm": "baseline",
+          "run": 3,
+          "lcp": 2.9,
+          "tbt": 370.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ugdpezufips5i4w8b8yk7d?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=startup-baseline3"
+        },
+        {
+          "arm": "candidate",
+          "run": 1,
+          "lcp": 2.2,
+          "tbt": 300.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/xmmfht6jfrwewk8rgmqjne?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=startup-candidate1"
+        },
+        {
+          "arm": "candidate",
+          "run": 2,
+          "lcp": 2.9,
+          "tbt": 280.0,
+          "cls": 0.032,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9cim9e23eqfcpz1vlds4r2?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=startup-candidate2"
+        },
+        {
+          "arm": "candidate",
+          "run": 3,
+          "lcp": 2.3,
+          "tbt": 100.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8d9fmujw1sx0g270xre3p3?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&test=startup-candidate3"
+        }
+      ],
+      "restoration_verified": true,
+      "limitations": [
+        "Three readings per version with partly overlapping service-side batches and variable third-party work; observed ranges are not confidence intervals.",
+        "The experiment does not reduce initial HTML bytes or remove the clone module download. It defers duplicate DOM construction and adds one menu-open listener with disconnect cleanup.",
+        "No header markup, original navigation links, CSS, product count, apps, tracking, prices or PRO configuration changed.",
+        "Collapsed vendor/sort controls were activated through DOM events after automated clicks found those controls hidden; this is a functional GET check, not a certified touch-usability test.",
+        "Interaction/geometry checks were unthrottled. Mobile Lighthouse uses simulated Moto G Power / Slow4G; no desktop Lighthouse or field INP certification.",
+        "Footer was already on:visible. Recently Viewed remains unchanged because naive delay would leave an empty-history heading visible until scroll.",
+        "Live theme160063848670 and main draft161355432158 were never edited; no cart writes, checkout tests or purchases."
+      ],
+      "summary": {
+        "baseline": {
+          "median": 2.9,
+          "min": 2.3,
+          "max": 3.0,
+          "count": 3,
+          "good_count": 1
+        },
+        "candidate": {
+          "median": 2.3,
+          "min": 2.2,
+          "max": 2.9,
+          "count": 3,
+          "good_count": 2
+        }
+      }
+    },
+    {
+      "title": "Fewer products on the first page",
+      "short_title": "Product count",
+      "change": "Show 12 collection products per page instead of 30 on Hair Clippers, keeping the remaining products reachable through pagination.",
+      "finding": "Encoded HTML fell from 71,966 to 65,811 bytes, about 8.6%. Decoded HTML was about 34% smaller and sampled image requests fell from 54 to 28. Despite that reduction, the middle LCP reading rose from 2.8 to 3.0 seconds. Pagination increased from five pages to eleven, adding browsing steps without a demonstrated loading benefit.",
+      "decision": "Keep 30 products per page; reject this change as a speed fix.",
+      "checks": [
+        "The first cards kept the same size, text and prices at 390, 1024 and 1350 pixels.",
+        "Page two matched baseline products 13–24.",
+        "Sorting and availability filtering preserved the 12-card limit and query state.",
+        "The last page contained the remaining two products and the expected canonical link.",
+        "Every LCP breakdown identified the same first product image.",
+        "The changed remote file was restored and compared with the baseline."
+      ],
+      "number": 5,
+      "candidate_type": "production_candidate",
+      "changed_files": [
+        "sections/main-collection.liquid"
+      ],
+      "measurements": [
+        {
+          "arm": "baseline",
+          "run": 1,
+          "lcp": 2.8,
+          "tbt": 660.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/z6l9ehrclznvk6pbghy94c?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=count-before1"
+        },
+        {
+          "arm": "baseline",
+          "run": 2,
+          "lcp": 2.3,
+          "tbt": 350.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/lpx2n5a1wk83boajb6ud3t?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=count-before2"
+        },
+        {
+          "arm": "baseline",
+          "run": 3,
+          "lcp": 2.9,
+          "tbt": 310.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cseb5xk83oz2fkswk9c0bq?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&test=count-baseline3"
+        },
+        {
+          "arm": "candidate",
+          "run": 1,
+          "lcp": 2.2,
+          "tbt": 260.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/7yynfseinakj1zf6zfv1r5?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=count-candidate1"
+        },
+        {
+          "arm": "candidate",
+          "run": 2,
+          "lcp": 3.0,
+          "tbt": 420.0,
+          "cls": 0.029,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/f1la9s3tocbb5odbwz0qm8?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=count-candidate2"
+        },
+        {
+          "arm": "candidate",
+          "run": 3,
+          "lcp": 4.1,
+          "tbt": 60.0,
+          "cls": 0.028,
+          "report_url": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/13ybrr56q4pay9upb6gxxc?form_factor=mobile&use_original_url=true",
+          "target_url": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161358643422&pb=0&test=count-candidate3"
+        }
+      ],
+      "restoration_verified": true,
+      "limitations": [
+        "Three readings per condition; baselines and candidates overlap in time but not a randomized statistical experiment. Network, CPU and third-party variation prevent attributing timing differences wholly to product count.",
+        "The3.0s candidate median is not proof that fewer cards always make loading slower; it shows no reliable gain in this small sample.",
+        "Payload/DOM/image-resource samples are unthrottled browser observations, not guaranteed per-visitor savings or whole-store totals. Encoded and decoded HTML are different measures.",
+        "Menu/filter/layout interaction checks were unthrottled; no desktop Lighthouse measurements or field INP certification.",
+        "Only guest Hair Clippers collection and relevant pagination/filter/sort routes tested. Main-draft pricing, login and payment were not retested.",
+        "No change added to main draft. Diagnostic theme restored only after all6 retained reports completed."
+      ],
+      "summary": {
+        "baseline": {
+          "median": 2.8,
+          "min": 2.3,
+          "max": 2.9,
+          "count": 3,
+          "good_count": 1
+        },
+        "candidate": {
+          "median": 3.0,
+          "min": 2.2,
+          "max": 4.1,
+          "count": 3,
+          "good_count": 1
+        }
+      }
+    }
+  ],
+  "conclusion": "Five agents completed the five experiments. Delaying copied footer-menu setup is the strongest candidate to carry forward: it removed actual startup work and had a lower observed middle LCP reading while preserving navigation. It still had a slow load, so a consistent result below 2.5 seconds has not been established. Header, card and product-count changes are not recommended as speed fixes. The small styling change remains an experiment needing broader compatibility work. No experiment was added to the main draft.",
+  "method": "Five separate agents tested one hypothesis each. “Before” here means the current unpublished draft before that experiment, not the original live site. Each mobile comparison uses its own fresh main-draft baseline and a separate unpublished diagnostic theme, with three valid Lighthouse readings per version. Tests use simulated Moto G Power / Slow 4G, the original preview URL, preview_theme_id and pb=0. Historical action-list chart values are unchanged. Baselines varied between batches, so do not pool them or add the separate savings together. Concurrent service-side runs, network and third-party work can affect results. Observed ranges are not confidence intervals. Desktop layout checks are separate from mobile timing; no desktop Lighthouse improvement or slow-phone field INP is established here.",
+  "restoration": "All diagnostic changes were restored and verified against the clean baseline. Local candidates remain available for review. The main draft and live theme were not edited; apps, tracking and PRO pricing were unchanged. No cart writes, checkout transactions or purchases were made."
+}
