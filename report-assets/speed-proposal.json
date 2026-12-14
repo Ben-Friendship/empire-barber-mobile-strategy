@@ -92,6 +92,10 @@
     {
       "label": "Google’s “Good” LCP target: 2.5 seconds or less",
       "href": "https://web.dev/articles/lcp"
+    },
+    {
+      "label": "Latest mobile collection follow-up — both trials rolled back",
+      "href": "collection-lcp-followup.html"
     }
   ],
   "summary": {

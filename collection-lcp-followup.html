@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Empire Barber Supply - Mobile Collection Follow-up</title>
+<style>body{font:16px/1.6 Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px}a{color:inherit}h1{font-size:28px;line-height:1.3}h2{font-size:21px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #ddd}.scroll{overflow:auto}</style></head><body>
+<p><a href="speed-action-details.html">← Detailed speed fixes</a> · <a href="optimization-report.html#action-speed">Complete action list</a></p>
+<h1>Hair Clippers mobile loading: follow-up</h1>
+<p>14 December 2026 · Nine mobile laboratory readings · Unpublished draft only</p>
+<p><strong>Neither image-loading trial produced a consistent improvement. Both trials were rolled back. The previous draft changes remain in place; the live theme was unchanged.</strong></p>
+<section id="collection-lcp-followup" data-viz-composition>
+  <div data-viz-container></div>
+  <script type="application/json" data-viz-chart>
+  {
+    "id":"collection-lcp-followup",
+    "title":"Hair Clippers mobile: no consistent gain from loading hints",
+    "description":"14 Dec 2026. Median of 3 slow-phone readings per version. Whiskers show observed ranges. Both trials were rolled back.",
+    "height":240,
+    "spec":{
+      "type":"bar","x":"Version","y":"Seconds","yLabel":"LCP seconds · lower is better",
+      "showValues":true,"startAtZero":true,
+      "valueFormat":{"style":"decimal","maximumFractionDigits":1},
+      "referenceLines":[{"axis":"y","value":2.5,"label":"Google’s Good limit: 2.5 s"}],
+      "uncertainty":{"lower":"Minimum","upper":"Maximum","style":"bars","label":"Observed range"}
+    },
+    "rows":[
+      {"Version":"Before trials","Seconds":3,"Minimum":2.7,"Maximum":3.3},
+      {"Version":"Loading hint 1","Seconds":3.1,"Minimum":2.8,"Maximum":3.1},
+      {"Version":"Loading hint 2","Seconds":3.1,"Minimum":2.5,"Maximum":3.2}
+    ]
+  }
+  </script>
+</section>
+<script type="module">
+import {mountChart} from "https://persistent.oaistatic.com/plugins/visualize/charts/1.10.3/element.js";
+const root=document.getElementById("collection-lcp-followup");
+mountChart(root.querySelector("[data-viz-container]"),JSON.parse(root.querySelector("[data-viz-chart]").textContent));
+</script>
+
+<h2>What was tested</h2>
+<p>The control was the proposed draft before this round. The first trial enabled Shopify’s image preload option for the priority collection picture. It did not expose a new image preload in the inspected final HTTP response headers. The second trial added an explicit responsive image hint near the start of the Hair Clippers page. A fresh mobile browser confirmed one download for the correct picture and size, started by that hint.</p>
+<p>Both approaches kept the same pictures and design. With the explicit hint, the inspected cards, prices and image geometry were unchanged. A different sort still matched the first displayed image; page two did not preload an unrelated picture. No purchases or cart changes were made. Apps and tracking were unchanged.</p>
+<h2>What remains</h2>
+<p>Google rates LCP of 2.5 seconds or less as “Good.” The explicit-hint trial reached 2.5 seconds once, but its other readings were 3.1 and 3.2 seconds. That is not a consistent pass or a demonstrated gain.</p>
+<p>The image itself downloaded quickly in the inspected traces. It still waited to be displayed after downloading. The next useful investigation is the styling and script work that holds up that display. The evidence does not establish which individual app or tracking script is responsible. Do not remove them based on these results.</p>
+<h2>Measurements and sources</h2>
+<p>Three readings per version. Google Lighthouse 13.7.0, simulated Moto G Power, Slow 4G. Versions were tested in successive batches; third-party activity and network conditions varied. Ranges are observed readings, not confidence intervals. Small timing differences do not establish a regression. The initial report that followed the storefront redirect was excluded; all nine retained readings used the original preview URL. This is a draft laboratory comparison, not live-store real-visitor data.</p>
+<div class="scroll"><table><thead><tr><th>Version</th><th>LCP (seconds)</th><th>Blocking (ms)</th><th>Layout shift</th><th>Google report</th></tr></thead><tbody><tr><td>Before trials</td><td>3.3</td><td>310</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wi2doc99ao2v7ejvd7rzih?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Before trials</td><td>2.7</td><td>150</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/dja2nz6e5zw2bcs2gfjtln?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Before trials</td><td>3.0</td><td>640</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/n4lfebo13m1lwgo6zxwxia?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 1</td><td>3.1</td><td>1260</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/tzjlqsclpwsxftsp0zvkhn?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 1</td><td>2.8</td><td>370</td><td>0.001</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/qg394gpj44igfz3soug0zx?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 1</td><td>3.1</td><td>980</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/09ndt5thhrktuw1hb0ao8f?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 2</td><td>3.2</td><td>1100</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/xb2ekikiebf0zupxdx9r35?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 2</td><td>3.1</td><td>740</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9recd9ryqmhtx0y60ppt87?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Loading hint 2</td><td>2.5</td><td>170</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/7qfdhgd1fddh0jfgyjqr8w?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr></tbody></table></div>
+<p><a href="report-assets/collection-lcp-followup.json">Measurement data</a> · <a href="https://web.dev/articles/lcp">Google’s LCP guidance</a></p>
+</body></html>
