@@ -182,12 +182,5 @@
   },
   "status": "◐ Added to draft — lab loading times still vary",
   "status_detail": "Image, filter, menu and layout fixes are in the unpublished draft. Some simulated mobile loads remain above Google’s 2.5-second Good target.",
-  "google_assessment": {
-    "saved_date": "14 December 2026",
-    "mobile": "Passed",
-    "desktop": "Passed",
-    "scope": "Storefront-wide real-visitor data over the previous 28 days",
-    "mobile_report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9bgpdh20jktwiu0yuj2bhw?form_factor=mobile&use_original_url=true",
-    "desktop_report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/drikrycic8ix421v8rg9xe?form_factor=desktop&use_original_url=true"
-  }
+  "draft_rating": "The recorded median LCP readings shown below are within Google’s “Good” loading range of 2.5 seconds or less on mobile and desktop. These are simulated test results; individual loads can be slower."
 }
