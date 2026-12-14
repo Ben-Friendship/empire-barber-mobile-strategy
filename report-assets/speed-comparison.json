@@ -17,11 +17,12 @@
     "Version": "Latest recorded draft",
     "Seconds": 0.5,
     "Minimum": 0.5,
-    "Maximum": 0.8,
-    "Date": "11 Dec 2026",
+    "Maximum": 0.5,
+    "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Matched Dec 11 round",
-    "Runs": 3
+    "Round": "Homepage — CSS change",
+    "Runs": 3,
+    "Source": "speed-summary.html#measurements"
   },
   {
     "Device": "desktop",
@@ -39,13 +40,14 @@
     "Device": "desktop",
     "Page": "Product",
     "Version": "Latest recorded draft",
-    "Seconds": 0.7,
-    "Minimum": 0.5,
+    "Seconds": 0.4,
+    "Minimum": 0.4,
     "Maximum": 0.8,
-    "Date": "11 Dec 2026",
+    "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Matched Dec 11 round",
-    "Runs": 3
+    "Round": "Independent draft audit — latest saved product batch",
+    "Runs": 3,
+    "Source": "speed-summary.html#measurements"
   },
   {
     "Device": "desktop",
@@ -68,9 +70,9 @@
     "Maximum": 0.7,
     "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Latest retained draft: both layout fixes",
+    "Round": "Retained draft — final layout fixes",
     "Runs": 3,
-    "Source": "grid-stability-results.html"
+    "Source": "speed-summary.html#measurements"
   },
   {
     "Device": "mobile",
@@ -88,13 +90,14 @@
     "Device": "mobile",
     "Page": "Homepage",
     "Version": "Latest recorded draft",
-    "Seconds": 2.3,
-    "Minimum": 2.0,
-    "Maximum": 3.2,
-    "Date": "11 Dec 2026",
+    "Seconds": 1.7,
+    "Minimum": 1.7,
+    "Maximum": 2.9,
+    "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Matched Dec 11 round",
-    "Runs": 3
+    "Round": "Homepage — final draft",
+    "Runs": 3,
+    "Source": "speed-summary.html#measurements"
   },
   {
     "Device": "mobile",
@@ -112,13 +115,14 @@
     "Device": "mobile",
     "Page": "Product",
     "Version": "Latest recorded draft",
-    "Seconds": 1.7,
-    "Minimum": 1.7,
-    "Maximum": 2.4,
-    "Date": "11 Dec 2026",
+    "Seconds": 2.7,
+    "Minimum": 2.1,
+    "Maximum": 4.1,
+    "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Later retained product-code readings",
-    "Runs": 3
+    "Round": "Independent draft audit — latest saved product batch",
+    "Runs": 3,
+    "Source": "speed-summary.html#measurements"
   },
   {
     "Device": "mobile",
@@ -141,8 +145,8 @@
     "Maximum": 2.9,
     "Date": "14 Dec 2026",
     "Method": "Preview toolbar disabled: pb=0",
-    "Round": "Latest retained draft: unchanged control in CSS scope check",
+    "Round": "Retained draft — stylesheet control",
     "Runs": 3,
-    "Source": "css-scope-results.html"
+    "Source": "speed-summary.html#measurements"
   }
 ]

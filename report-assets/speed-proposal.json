@@ -182,5 +182,5 @@
   },
   "status": "✓ Added to draft — not published",
   "status_detail": "Image, filter, menu and layout fixes are prepared in the draft.",
-  "draft_rating": "The recorded median LCP readings shown below are within Google’s “Good” loading range of 2.5 seconds or less on mobile and desktop. These are simulated test results."
+  "draft_rating": "The charts compare the saved baseline and latest page measurements with Google’s 2.5-second “Good” LCP target. These are simulated test results."
 }

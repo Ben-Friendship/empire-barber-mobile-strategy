@@ -22,10 +22,11 @@ def current_comparison_rows():
         samples = [sample for sample in data['samples'] if all(sample.get(k) == v for k, v in source['filter'].items())]
         if len(samples) != row['Runs']:
             raise ValueError('Expected a complete retained-draft batch for ' + key)
-        if any(parse_qs(urlparse(sample['target']).query).get('preview_theme_id') != [source['theme_id']] for sample in samples):
+        if any((parse_qs(urlparse(sample['target']).query).get('preview_theme_id', [None])[0] if 'target' in sample else sample.get('theme_id')) != source['theme_id'] for sample in samples):
             raise ValueError('An unretained trial cannot supply the latest draft bar: ' + key)
         values = [sample['lcp_seconds'] for sample in samples]
         row.update(Seconds=median(values), Minimum=min(values), Maximum=max(values), Date=date.fromisoformat(data['date']).strftime('%d %b %Y'), Source=source['report'])
+        row['Round'] = source.get('round', row['Round'])
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
     return rows
 
@@ -72,11 +73,8 @@ def speed_comparison_charts():
 
 def speed_comparison_note():
     return (
-        '<p id="speed-comparison-notes" class="speed-scope-note"><strong>Measurement dates and ranges:</strong> “Before” is the saved baseline before the measured fixes, not a verified measurement from before every project change. Baselines are from 11 December 2026. “Latest recorded draft” uses the newest saved readings for each page and device, not one new test of all pages together. '
-        'Hair Clippers mobile now uses the 14 December unchanged-draft control from the stylesheet check: 2.2, 2.3 and 2.9 seconds; middle reading 2.3 seconds. The 2.4-second middle reading belonged to the rejected smaller-stylesheet trial and is excluded. '
-        'Hair Clippers desktop now uses the final 14 December layout-fix readings: 0.7, 0.5 and 0.6 seconds; middle reading 0.6 seconds. '
-        'Homepage bars and desktop Product retain their latest saved 11 December results. Mobile Product retains the later 11 December 1.7-second middle reading; its original matched round measured 2.9 seconds. '
-        'These bars therefore combine different dates and test rounds. Do not treat 5.8 to 2.3 seconds as a matched, controlled improvement or calculate a new guaranteed saving from it. The original matched Hair Clippers mobile comparison was 5.8 to 2.6 seconds. '
-        'Some newer collection loads still exceeded Google’s 2.5-second Good target. A middle reading below the line does not mean every load passes. '
-        '<a href="css-scope-results.html">Latest mobile collection readings</a> · <a href="grid-stability-results.html">Latest desktop collection readings</a> · <a href="draft-speed-results.html">Original matched comparison</a> · <a href="theme-work-results.html">Later product readings</a> · <a href="report-assets/speed-comparison.json">Current chart data</a> · <a href="report-assets/speed-comparison-previous.json">Previous chart data</a>.</p>'
+        '<p id="speed-comparison-notes" class="speed-scope-note"><strong>Measurement dates and ranges:</strong> “Before” is the saved 11 December 2026 baseline, not a verified measurement from before every project change. Latest bars use the newest saved page batches from 14 December: homepage mobile 1.7 seconds (1.7–2.9), homepage desktop 0.5 (0.5–0.5), product mobile 2.7 (2.1–4.1), product desktop 0.4 (0.4–0.8), Hair Clippers mobile 2.3 (2.2–2.9), and Hair Clippers desktop 0.6 (0.5–0.7). '
+        'Each value is the middle of three readings. Page batches come from different stages, not a new simultaneous test of the complete final theme. The product page has not been retested since the independent audit. Older 2.3-second homepage and 1.7-second product figures belong to earlier rounds and are superseded in the latest bars. '
+        'Do not treat differences across these dates as a controlled effect from one change. The original matched Hair Clippers mobile comparison was 5.8 to 2.6 seconds; 5.8 to 2.3 is not a new matched improvement. '
+        '<a href="speed-summary.html#measurements">Consolidated measurements and notes</a> · <a href="report-assets/retained-speed-readings.json">Latest saved readings</a> · <a href="report-assets/speed-comparison-previous.json">Historical comparison data</a>.</p>'
     )

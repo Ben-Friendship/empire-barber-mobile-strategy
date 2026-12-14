@@ -1,14 +1,62 @@
 {
+  "desktop|Homepage": {
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "desktop",
+      "page": "Homepage"
+    },
+    "theme_id": "161355432158",
+    "round": "Homepage — CSS change"
+  },
+  "desktop|Product": {
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "desktop",
+      "page": "Product"
+    },
+    "theme_id": "161355432158",
+    "round": "Independent draft audit — latest saved product batch"
+  },
   "desktop|Hair Clippers": {
-    "file": "report-assets/grid-stability-results.json",
-    "report": "grid-stability-results.html",
-    "filter": { "stage": "final", "device": "desktop" },
-    "theme_id": "161355432158"
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "desktop",
+      "page": "Hair Clippers"
+    },
+    "theme_id": "161355432158",
+    "round": "Retained draft — final layout fixes"
+  },
+  "mobile|Homepage": {
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "mobile",
+      "page": "Homepage"
+    },
+    "theme_id": "161355432158",
+    "round": "Homepage — final draft"
+  },
+  "mobile|Product": {
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "mobile",
+      "page": "Product"
+    },
+    "theme_id": "161355432158",
+    "round": "Independent draft audit — latest saved product batch"
   },
   "mobile|Hair Clippers": {
-    "file": "report-assets/css-scope-results.json",
-    "report": "css-scope-results.html",
-    "filter": { "arm": "before" },
-    "theme_id": "161355432158"
+    "file": "report-assets/retained-speed-readings.json",
+    "report": "speed-summary.html#measurements",
+    "filter": {
+      "device": "mobile",
+      "page": "Hair Clippers"
+    },
+    "theme_id": "161355432158",
+    "round": "Retained draft — stylesheet control"
   }
 }

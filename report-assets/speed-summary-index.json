@@ -1,0 +1,109 @@
+{
+  "updated": "2026-12-14",
+  "compiled_reports": [
+    {
+      "label": "Earlier detailed action breakdown and chart notes",
+      "href": "speed-action-details.html"
+    },
+    {
+      "label": "Image, slider and filter work",
+      "href": "draft-speed-results.html"
+    },
+    {
+      "label": "Image and script isolation",
+      "href": "speed-isolation.html"
+    },
+    {
+      "label": "Styling and image priority",
+      "href": "critical-loading-results.html"
+    },
+    {
+      "label": "Gallery and component cleanup",
+      "href": "theme-work-results.html"
+    },
+    {
+      "label": "App tests and empty colour pickers",
+      "href": "app-isolation-results.html"
+    },
+    {
+      "label": "Latest mobile collection follow-up — both trials rolled back",
+      "href": "collection-lcp-followup.html"
+    },
+    {
+      "label": "Rendering and filter work — retained fix and corrected preview tests",
+      "href": "render-work-results.html"
+    },
+    {
+      "label": "Further image-loading trials — no reliable gain; both restored",
+      "href": "collection-image-trials.html"
+    },
+    {
+      "label": "Latest homepage, image and filter fixes — 14 December",
+      "href": "remaining-speed-fixes.html"
+    },
+    {
+      "label": "Latest Hair Clippers startup and grid results — 14 December",
+      "href": "collection-startup-results.html"
+    },
+    {
+      "label": "App, Google-tag and wholesale-embed isolation — 15 mobile reports",
+      "href": "script-isolation-followup.html"
+    },
+    {
+      "label": "Five independent theme experiments — 30 mobile readings",
+      "href": "five-theme-experiments.html"
+    },
+    {
+      "label": "Menu change added to draft — 19-report reassessment and remaining grid movement",
+      "href": "menu-startup-reassessment.html"
+    },
+    {
+      "label": "Latest layout fixes — 27 regular and 6 diagnostic reports",
+      "href": "grid-stability-results.html"
+    },
+    {
+      "label": "Latest product-picture delay trace — two trials removed, 12 mobile reports",
+      "href": "picture-delay-results.html"
+    },
+    {
+      "label": "Stylesheet scope check — smaller download, no reliable LCP gain",
+      "href": "css-scope-results.html"
+    }
+  ],
+  "covered_fixes": [
+    "Homepage promotion pictures",
+    "Lower homepage product sliders",
+    "Oversized image downloads",
+    "Product gallery and thumbnails",
+    "JavaScript fetched too early",
+    "Duplicate styling downloads",
+    "Unused photo-zoom code",
+    "Repeated slider and gallery work",
+    "Unrelated panels restarting product code",
+    "Repeated collection-filter work",
+    "Empty colour pickers",
+    "Mobile filter downloads and repeated setup",
+    "Filter delay and full-page sorting",
+    "Hidden price controls loading early",
+    "Late page-spacing rules",
+    "Desktop product-grid movement",
+    "Mobile-menu footer setup"
+  ],
+  "source_readings": "report-assets/retained-speed-readings.json",
+  "retained_groups": [
+    "Pictures",
+    "Sliders and galleries",
+    "Shared styling",
+    "Startup code",
+    "Filters and sorting",
+    "Closed controls and menus",
+    "Page stability"
+  ],
+  "removed_trial_groups": [
+    "Additional image and loading hints",
+    "Apps, Google tags and wholesale embeds",
+    "Hidden menus and leaner cards",
+    "Smaller component stylesheets",
+    "Fewer collection products"
+  ]
+}
