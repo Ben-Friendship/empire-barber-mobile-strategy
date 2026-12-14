@@ -13,7 +13,7 @@ def speed_comparison_charts():
         selected = [{k: v for k, v in row.items() if k != 'Device'} for row in rows if row['Device'] == device]
         config = {
             'id': 'empire-speed-' + device,
-            'title': device.capitalize() + ' — earlier 11 December readings (LCP)',
+            'title': device.capitalize() + ' LCP',
             'description': 'Median of 3 readings. Seconds — lower is better. Google’s Good target: 2.5 seconds or less.',
             'height': 260,
             'rows': selected,
