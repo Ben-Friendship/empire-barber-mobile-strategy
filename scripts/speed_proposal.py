@@ -27,7 +27,7 @@ def update_speed_section(document):
         '<p class="draft-note" data-draft-status="added"><strong>Prepared in draft — not published</strong></p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows({'rows': [proposal['summary']]}) + '</tbody></table></div>'
-        + speed_comparison_charts() + speed_comparison_note() +
+        + speed_comparison_charts() +
         '<p class="related-links"><a href="speed-action-details.html">View the detailed speed fixes and measurements</a></p>'
         '<p class="related-links"><a href="draft-review.html">Draft review</a> · <a href="https://shop.empirebarbersupply.com/?preview_theme_id=161355432158">Preview the unpublished theme</a></p>'
         '</section>'
@@ -71,6 +71,7 @@ def write_detail_page(document):
         '<p class="draft-note"><strong>Prepared in draft — not published</strong></p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows(proposal) + '</tbody></table></div>'
+        + speed_comparison_note() +
         '<p class="speed-scope-note">Timing comparisons are the middle of three readings per version from 11 December 2026; later collection readings are from 14 December. Combined gains cannot be credited to one change alone or guaranteed for every visit. LCP measures when main content appears, not when the whole page finishes loading. These draft tests do not establish a change in Google rankings or sales.</p>'
         '<h2>Supporting tests and evidence</h2><p>' + links + '</p></section></main></body></html>'
     )
