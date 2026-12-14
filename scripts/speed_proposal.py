@@ -23,7 +23,7 @@ def update_speed_section(document):
         '<p class="draft-note" data-draft-status="added"><strong>Prepared in draft — not published</strong> · Original loading and response problems, with the proposed fixes for the live store.</p>'
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + ''.join(rows) + '</tbody></table></div>'
-        '<p class="speed-scope-note">Keep the current design and required apps and tracking. Overall speed gains remain unproven; these findings do not establish a Google ranking penalty.</p>'
+        '<p class="speed-scope-note">Benefits describe the intended outcome after publication, supported by measurements from the unpublished draft. Timing comparisons are the middle of three readings per version from 11 December 2026; later collection readings are from 14 December. Combined gains cannot be credited to one change alone or guaranteed for every visit. The 2.5-second target measures when main content appears, not when the whole page finishes loading. Keep the current design and required apps and tracking. These tests do not establish a change in Google rankings or sales.</p>'
         '<p class="related-links"><a href="draft-review.html">Draft review</a> · <a href="https://shop.empirebarbersupply.com/?preview_theme_id=161355432158">Preview the unpublished theme</a></p>'
         '<details class="speed-evidence"><summary>Supporting tests and evidence</summary><p>' + links + '</p></details></section>'
     )

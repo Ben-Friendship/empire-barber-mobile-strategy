@@ -5,74 +5,89 @@
       "label": "Homepage promotion pictures",
       "problem": "The first homepage promotion picture is set to load late and wait for a fade-in, delaying when shoppers can see it.",
       "action": "Load the visible first-row promotion pictures promptly, give the main picture priority, and remove their fade-in delay. Load lower pictures as needed.",
-      "benefit": "Help the main promotion appear sooner without changing its picture or design."
+      "benefit": "Show the main promotion sooner. With the combined draft fixes, desktop homepage main-content loading improved from 1.4 to 0.5 seconds (64% sooner) in matched tests. Mobile stayed at 2.3 seconds in the middle reading."
     },
     {
       "label": "Lower homepage product sliders",
       "problem": "Product sliders farther down the homepage start before shoppers reach them. Their mobile slides are also added one at a time.",
       "action": "Start each lower slider as shoppers approach it, and build its mobile slides together in one batch.",
-      "benefit": "Reduce the work competing with the top of the page during startup."
+      "benefit": "Give the top of the homepage more loading capacity by keeping lower sliders idle until needed. Building mobile slides together avoids repeated layout work; no separate time saving was measured for this change alone."
     },
     {
       "label": "Oversized image downloads",
       "problem": "Some banner and collection pictures download at larger sizes than their display area needs. Some responsive image-size instructions are invalid.",
       "action": "Use suitable image widths and valid size instructions for each screen. Update picture sizes when shoppers change the collection view.",
-      "benefit": "Download less image data while keeping pictures sharp at the intended size."
+      "benefit": "Help collection pictures appear sooner while using less mobile data. Combined fixes improved Hair Clippers main-content loading from 5.8 to 2.6 seconds on mobile (55% sooner) and 1.5 to 0.7 seconds on desktop (53% sooner) in matched tests. Later mobile readings were 2.9–3.0 seconds, still above target."
     },
     {
       "label": "Product gallery and thumbnails",
       "problem": "Several large gallery pictures load together, while small thumbnails download oversized image files.",
       "action": "Prioritize the main and selected-variant pictures, load later gallery pictures as needed, and request smaller files for thumbnails.",
-      "benefit": "Reduce competing downloads so the picture a shopper needs can appear sooner."
+      "benefit": "Use smaller thumbnail downloads: the inspected sources changed from 720 pixels wide to 160 pixels. Keep loading capacity available for the main picture. The matched gallery-only comparison did not show a clear overall page-speed gain."
     },
     {
       "label": "JavaScript fetched too early",
       "problem": "The theme asks the browser to fetch all its JavaScript modules early, including features the shopper has not used.",
       "action": "Fetch only essential header code ahead of time. Let other page components load their code when needed.",
-      "benefit": "Reduce unnecessary early downloads and competition for loading resources."
+      "benefit": "Keep loading capacity available for visible content instead of downloading unused features early. This contributes to the combined loading improvements; its separate effect was not measured."
     },
     {
       "label": "Duplicate styling downloads",
       "problem": "Product and collection pages load two largely overlapping sets of styling rules.",
       "action": "Use the styles Shopify already provides on these pages, remove the redundant stylesheet, and retain the small compatibility rules needed for the current appearance.",
-      "benefit": "Reduce styling downloads and browser processing while preserving the design."
+      "benefit": "Download and process fewer styling rules while keeping the same appearance. This reduces unnecessary page work; no separate time saving was established for this change alone."
     },
     {
       "label": "Unused photo-zoom code",
       "problem": "Photo-zoom libraries download during startup even when zoom is switched off or has not been used.",
       "action": "Fetch the zoom libraries only when a shopper uses an enabled zoom feature.",
-      "benefit": "Keep unused zoom code out of the initial page load."
+      "benefit": "Avoid about 26 KB of compressed zoom code at startup on the inspected product page. Shoppers who use zoom load those files when needed."
     },
     {
       "label": "Repeated slider and gallery work",
       "problem": "Rebuilding sliders can leave old control handlers, size watchers and temporary height rules behind.",
       "action": "Remove the old handlers, watchers and temporary rules when a slider or gallery is rebuilt or removed.",
-      "benefit": "Avoid repeated work and keep picture controls responding once to each action."
+      "benefit": "Keep each picture-control action running once after a rebuild, rather than leaving old controls and watchers active. Avoid repeated work during gallery use."
     },
     {
       "label": "Unrelated panels restarting product code",
       "problem": "An incorrect event check can restart product modules when an unrelated panel opens.",
       "action": "Run this product setup only for the Quick Shop panel, and remove its old listeners when the gallery is removed.",
-      "benefit": "Avoid unnecessary product setup while shoppers use other parts of the site."
+      "benefit": "Open unrelated panels without restarting product features. Avoid extra work that does not help the shopper."
     },
     {
       "label": "Repeated collection-filter work",
       "problem": "Refreshing filters can attach the same control handlers more than once. Removing filters can also leave incorrect address parameters behind.",
       "action": "Clear old handlers before rebuilding the controls. Remove discarded filter parameters correctly while preserving the selected filters and sort order.",
-      "benefit": "Keep filtering predictable and avoid processing the same action repeatedly."
+      "benefit": "Process a sort selection once rather than four times after three grid refreshes in the isolated check. Keep filter removal and sorting predictable."
     },
     {
       "label": "Empty colour pickers",
       "problem": "Collection cards start empty colour-picker components even when the products have no colour choices.",
       "action": "Start interactive colour pickers only for products that have colour choices, while retaining the existing card layout.",
-      "benefit": "Reduce unnecessary startup work without removing real colour options."
+      "benefit": "Avoid starting colour pickers with no choices. On the inspected collection, empty interactive components fell from 34 to zero while real colour choices remained. No overall page-speed gain was measured from this cleanup alone."
     }
   ],
   "evidence": [
-    {"label": "Image, slider and filter work", "href": "draft-speed-results.html"},
-    {"label": "Image and script isolation", "href": "speed-isolation.html"},
-    {"label": "Styling and image priority", "href": "critical-loading-results.html"},
-    {"label": "Gallery and component cleanup", "href": "theme-work-results.html"},
-    {"label": "App tests and empty colour pickers", "href": "app-isolation-results.html"}
+    {
+      "label": "Image, slider and filter work",
+      "href": "draft-speed-results.html"
+    },
+    {
+      "label": "Image and script isolation",
+      "href": "speed-isolation.html"
+    },
+    {
+      "label": "Styling and image priority",
+      "href": "critical-loading-results.html"
+    },
+    {
+      "label": "Gallery and component cleanup",
+      "href": "theme-work-results.html"
+    },
+    {
+      "label": "App tests and empty colour pickers",
+      "href": "app-isolation-results.html"
+    }
   ]
 }
