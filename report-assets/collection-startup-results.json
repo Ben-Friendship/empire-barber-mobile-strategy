@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-14",
+  "draft_theme": 161355432158,
+  "live_theme_unchanged": true,
+  "summary": [
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "mobile",
+      "runs": 3,
+      "lcp": {
+        "median": 2.9,
+        "minimum": 2.9,
+        "maximum": 3.1
+      },
+      "tbt": {
+        "median": 520.0,
+        "minimum": 470.0,
+        "maximum": 900.0
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.029,
+        "maximum": 0.029
+      }
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.7,
+        "minimum": 0.7,
+        "maximum": 0.8
+      },
+      "tbt": {
+        "median": 430.0,
+        "minimum": 180.0,
+        "maximum": 450.0
+      },
+      "cls": {
+        "median": 0.248,
+        "minimum": 0.039,
+        "maximum": 0.272
+      }
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "mobile",
+      "runs": 3,
+      "lcp": {
+        "median": 2.9,
+        "minimum": 2.9,
+        "maximum": 2.9
+      },
+      "tbt": {
+        "median": 350.0,
+        "minimum": 140.0,
+        "maximum": 610.0
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.029,
+        "maximum": 0.029
+      }
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.6,
+        "minimum": 0.6,
+        "maximum": 0.9
+      },
+      "tbt": {
+        "median": 430.0,
+        "minimum": 260.0,
+        "maximum": 1260.0
+      },
+      "cls": {
+        "median": 0.037,
+        "minimum": 0.035,
+        "maximum": 0.041
+      }
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "mobile",
+      "runs": 3,
+      "lcp": {
+        "median": 2.8,
+        "minimum": 2.3,
+        "maximum": 2.9
+      },
+      "tbt": {
+        "median": 620.0,
+        "minimum": 270.0,
+        "maximum": 650.0
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.029,
+        "maximum": 0.029
+      }
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.7,
+        "minimum": 0.6,
+        "maximum": 0.7
+      },
+      "tbt": {
+        "median": 690.0,
+        "minimum": 250.0,
+        "maximum": 790.0
+      },
+      "cls": {
+        "median": 0.221,
+        "minimum": 0.039,
+        "maximum": 0.221
+      }
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "mobile",
+      "runs": 3,
+      "lcp": {
+        "median": 2.9,
+        "minimum": 2.9,
+        "maximum": 3.0
+      },
+      "tbt": {
+        "median": 540.0,
+        "minimum": 460.0,
+        "maximum": 690.0
+      },
+      "cls": {
+        "median": 0.029,
+        "minimum": 0.029,
+        "maximum": 0.029
+      }
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "desktop",
+      "runs": 3,
+      "lcp": {
+        "median": 0.7,
+        "minimum": 0.5,
+        "maximum": 0.8
+      },
+      "tbt": {
+        "median": 470.0,
+        "minimum": 170.0,
+        "maximum": 580.0
+      },
+      "cls": {
+        "median": 0.041,
+        "minimum": 0.037,
+        "maximum": 0.051
+      }
+    }
+  ],
+  "readings": [
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "mobile",
+      "run": 1,
+      "lcp": 2.9,
+      "tbt": 520.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/vz9ohec9gehkeg7ew2kj3k?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "mobile",
+      "run": 2,
+      "lcp": 2.9,
+      "tbt": 470.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/5aik0pggj0bor84fsumz6q?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "mobile",
+      "run": 3,
+      "lcp": 3.1,
+      "tbt": 900.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ttbo135m3wvx827g9q29u5?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "desktop",
+      "run": 1,
+      "lcp": 0.8,
+      "tbt": 430.0,
+      "cls": 0.039,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/s2ixgvhfx1c9xvgy1k8odx?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "desktop",
+      "run": 2,
+      "lcp": 0.7,
+      "tbt": 450.0,
+      "cls": 0.248,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1tbwq7ti71uprg9dn4zvmz?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "before",
+      "label": "Before this round",
+      "device": "desktop",
+      "run": 3,
+      "lcp": 0.7,
+      "tbt": 180.0,
+      "cls": 0.272,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/j50mgmbrz0nwijfxnebkbo?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "mobile",
+      "run": 1,
+      "lcp": 2.9,
+      "tbt": 140.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/u058xe9s90rd918kyug7cp?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "mobile",
+      "run": 2,
+      "lcp": 2.9,
+      "tbt": 350.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ivp2xnw4ep4yxq3pl2msmb?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "mobile",
+      "run": 3,
+      "lcp": 2.9,
+      "tbt": 610.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/v4fmgceo00wi115c5emsgh?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "desktop",
+      "run": 1,
+      "lcp": 0.9,
+      "tbt": 1260.0,
+      "cls": 0.035,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/rjqb0dnfj4wwm7lkea08nv?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "desktop",
+      "run": 2,
+      "lcp": 0.6,
+      "tbt": 430.0,
+      "cls": 0.037,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/7y9h20wxnetmq1i3ii7pki?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "price",
+      "label": "Deferred price controls",
+      "device": "desktop",
+      "run": 3,
+      "lcp": 0.6,
+      "tbt": 260.0,
+      "cls": 0.041,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/19zt4vugiu4vt6d1mymmzi?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "mobile",
+      "run": 1,
+      "lcp": 2.3,
+      "tbt": 270.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6w3o8881ktuzbnitmtuwdn?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "mobile",
+      "run": 2,
+      "lcp": 2.8,
+      "tbt": 620.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ub9ga7vpvswi10z6ndqsvn?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "mobile",
+      "run": 3,
+      "lcp": 2.9,
+      "tbt": 650.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wsouiz3qsy7bl7vlzv0d0y?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "desktop",
+      "run": 1,
+      "lcp": 0.7,
+      "tbt": 790.0,
+      "cls": 0.221,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/9p3nwbym7lc9zhzspygmc6?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "desktop",
+      "run": 2,
+      "lcp": 0.6,
+      "tbt": 250.0,
+      "cls": 0.039,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/89quebkt1ap0ifmqv0m0h6?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "grid-trial",
+      "label": "First grid trial \u2014 superseded",
+      "device": "desktop",
+      "run": 3,
+      "lcp": 0.7,
+      "tbt": 690.0,
+      "cls": 0.221,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/tt71oxdeyd9ephyqf4g6pw?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "mobile",
+      "run": 1,
+      "lcp": 2.9,
+      "tbt": 460.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cnltjaxyk4yk8xofv22gpm?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "mobile",
+      "run": 2,
+      "lcp": 2.9,
+      "tbt": 690.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pj2cx0rootk7pjhee4m01g?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "mobile",
+      "run": 3,
+      "lcp": 3.0,
+      "tbt": 540.0,
+      "cls": 0.029,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/coakxyxbyda8aan28uxie2?form_factor=mobile&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "desktop",
+      "run": 1,
+      "lcp": 0.7,
+      "tbt": 470.0,
+      "cls": 0.037,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/mw4vll4uv1t26kzmow1xaf?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "desktop",
+      "run": 2,
+      "lcp": 0.8,
+      "tbt": 580.0,
+      "cls": 0.051,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cet2oktt90qcs6nonbyb55?form_factor=desktop&use_original_url=true"
+    },
+    {
+      "phase": "retained",
+      "label": "Retained draft",
+      "device": "desktop",
+      "run": 3,
+      "lcp": 0.5,
+      "tbt": 170.0,
+      "cls": 0.041,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6coyjug5zdaekfzezlmm42?form_factor=desktop&use_original_url=true"
+    }
+  ],
+  "conclusion": "No reliable further LCP gain. Retained: deferred price-control assets and fixed desktop sidebar/product columns. Controlled empty/hidden-sidebar checks passed; final desktop CLS was within the Good range in three runs. App, pixel and pricing settings were unchanged."
+}

@@ -78,6 +78,18 @@
       "problem": "Checkbox filters wait 800 ms before updating, and sorting reloads the document. Rapid changes can be discarded during an existing update.",
       "action": "Update checkbox and selection filters immediately while keeping a short delay for price typing. Sort through the existing section renderer, replace old sort parameters, queue the final change and preserve back/forward history. Fall back to a normal page load when a section request fails.",
       "benefit": "Remove the built-in checkbox wait and keep the header and page open during sorting. In the browser check, the checkbox request began within about 9 ms; the products still need time to download. Rapid changes, history and failed-request fallback were checked."
+    },
+    {
+      "label": "Hidden price controls loading early",
+      "problem": "Price-slider code and styling load while the price filter is still closed. Two sliders can start during the initial page load.",
+      "action": "Load the price controls and their styling when the filter becomes visible. Reuse the stylesheet and create one working slider when opened.",
+      "benefit": "Keep about 10 KB of slider JavaScript out of the initial download in the inspected page. The filter still works on mobile and desktop. This change did not show a reliable further LCP improvement."
+    },
+    {
+      "label": "Desktop product-grid movement",
+      "problem": "The floating product layout can move sideways when the filter sidebar becomes empty or hidden. Some baseline desktop tests showed large layout shifts.",
+      "action": "Reserve explicit desktop columns for the sidebar and products, including when the sidebar is empty or hidden. Keep the existing spacing and mobile layout.",
+      "benefit": "Keep product positions steady in the tested sidebar cases. The final three desktop tests had layout-shift scores of 0.037–0.051, within the good range. This does not guarantee every visit will be free of movement."
     }
   ],
   "evidence": [
@@ -120,12 +132,16 @@
     {
       "label": "Latest homepage, image and filter fixes — 14 December",
       "href": "remaining-speed-fixes.html"
+    },
+    {
+      "label": "Latest Hair Clippers startup and grid results — 14 December",
+      "href": "collection-startup-results.html"
     }
   ],
   "summary": {
     "label": "Some mobile pages exceed Google’s “Good” loading target",
     "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced.",
-    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Keep the current design.",
-    "benefit": "Earlier recorded tests shown below found mobile Hair Clippers loading improved from 5.8 to 2.6 seconds (55% sooner), desktop homepage from 1.4 to 0.5 seconds, and desktop Hair Clippers from 1.5 to 0.7 seconds. These are historical comparisons, not guaranteed current speeds. In the latest homepage follow-up, five of six mobile loads met Google’s 2.5-second target; one took 2.9 seconds. Checkbox updates now start without the previous 800 ms wait, and sorting keeps the page open. Some mobile collection and product loads still exceed target."
+    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls only when needed and reserve desktop grid columns to prevent sideways movement. Keep the current design.",
+    "benefit": "Earlier recorded tests shown below found mobile Hair Clippers loading improved from 5.8 to 2.6 seconds (55% sooner), desktop homepage from 1.4 to 0.5 seconds, and desktop Hair Clippers from 1.5 to 0.7 seconds. These are historical comparisons, not guaranteed current speeds. In the latest homepage follow-up, five of six mobile loads met Google’s 2.5-second target; one took 2.9 seconds. Checkbox updates now start without the previous 800 ms wait, and sorting keeps the page open. Some mobile collection and product loads still exceed target. The latest collection changes reduced hidden-control loading and kept tested sidebar/product positions stable, but did not lower LCP reliably: the mobile middle reading remained 2.9 seconds."
   }
 }
