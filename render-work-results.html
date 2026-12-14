@@ -1,63 +1,94 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Empire Barber Supply - Rendering and Filter Work</title><style>body{font:16px/1.6 Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px}a{color:inherit}h1{font-size:28px;line-height:1.3}h2{font-size:21px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #ddd}.scroll{overflow:auto}li{margin:8px 0}</style></head><body>
-<p><a href="speed-action-details.html">← Detailed speed fixes</a> · <a href="optimization-report.html#action-speed">Complete action list</a></p>
-<h1>Rendering and mobile-filter work</h1><p>14 December 2026 · Unpublished draft only</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Empire Barber Supply - Rendering and Filter Work — test archive</title><style>body{font:16px/1.6 Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px}a{color:inherit}h1{font-size:28px;line-height:1.3}h2{font-size:21px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #ddd}.scroll{overflow:auto}li{margin:8px 0}</style><style id="synchronized-results-styles">
+.report-current{font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:inherit;margin:18px 0 26px}
+.report-current h1{font-size:26px;line-height:1.2;letter-spacing:normal;max-width:none;margin:12px 0;font-weight:600}
+.report-current h2{font-size:20px;line-height:1.3;letter-spacing:normal;margin:12px 0;font-weight:600}
+.report-current p{margin:10px 0}.report-current .report-current-table{overflow-x:auto}
+.report-current table{width:100%;border-collapse:collapse;font:14px/1.5 system-ui,sans-serif;table-layout:auto}
+.report-current th,.report-current td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border:0;border-bottom:1px solid var(--border,#d9d9de);white-space:nowrap}
+.report-current th{font-weight:600}.report-current .speed-comparison{margin:24px 0}
+.report-current a{text-underline-offset:3px}.report-archive{margin:28px 0;border-top:1px solid var(--border,#d9d9de);padding-top:16px}
+.report-archive>summary{font:600 17px/1.5 system-ui,sans-serif;cursor:pointer}.historical-context{font:15px/1.6 system-ui,sans-serif;margin:14px 0}
+</style></head><body><main><!-- synchronized-results:start --><aside class="report-current" data-result-set="016448999503" aria-label="Latest saved draft results"><h2>Latest saved draft results</h2><p>Current result summary · 14 December 2026 · Prepared in the unpublished draft.</p><div class="report-current-table"><table><thead><tr><th>Device</th><th>Page</th><th>LCP</th><th>Range</th></tr></thead><tbody><tr data-current-reading="desktop|Homepage"><td>Desktop</td><td>Homepage</td><td>0.5 s</td><td>0.5–0.5 s</td></tr><tr data-current-reading="desktop|Product"><td>Desktop</td><td>Product</td><td>0.4 s</td><td>0.4–0.4 s</td></tr><tr data-current-reading="desktop|Hair Clippers"><td>Desktop</td><td>Hair Clippers</td><td>0.6 s</td><td>0.5–0.7 s</td></tr><tr data-current-reading="mobile|Homepage"><td>Mobile</td><td>Homepage</td><td>1.7 s</td><td>1.7–2.9 s</td></tr><tr data-current-reading="mobile|Product"><td>Mobile</td><td>Product</td><td>2.4 s</td><td>1.6–2.8 s</td></tr><tr data-current-reading="mobile|Hair Clippers"><td>Mobile</td><td>Hair Clippers</td><td>2.3 s</td><td>2.2–2.9 s</td></tr></tbody></table></div><p>Each median is the middle of three simulated readings. Page batches come from different stages. Google’s Good LCP target is 2.5 seconds or less; individual loads can be slower.</p><div id="empire-speed-comparison" class="speed-comparison"><section data-speed-comparison><h3 class="speed-chart-title">Desktop LCP</h3><svg class="speed-comparison-svg" role="img" aria-label="Desktop LCP"></svg><div class="speed-chart-legend"></div><script type="application/json" data-speed-chart>{"id": "empire-speed-desktop", "title": "Desktop LCP", "description": "Middle of 3 readings per bar. Saved baseline and latest recorded draft readings come from different rounds. Dates and observed ranges are in each bar’s details and linked notes.", "height": 260, "resultSet": "016448999503", "rows": [{"Page": "Homepage", "Version": "Before measured fixes", "Seconds": 1.4, "Minimum": 1.4, "Maximum": 1.4, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Homepage", "Version": "Latest recorded draft", "Seconds": 0.5, "Minimum": 0.5, "Maximum": 0.5, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Homepage — CSS change", "Runs": 3, "Source": "speed-summary.html#measurements"}, {"Page": "Product", "Version": "Before measured fixes", "Seconds": 0.5, "Minimum": 0.4, "Maximum": 0.8, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Product", "Version": "Latest recorded draft", "Seconds": 0.4, "Minimum": 0.4, "Maximum": 0.4, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Product — native payment content requested near the controls", "Runs": 3, "Source": "speed-summary.html#measurements"}, {"Page": "Hair Clippers", "Version": "Before measured fixes", "Seconds": 1.5, "Minimum": 1.4, "Maximum": 1.5, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Hair Clippers", "Version": "Latest recorded draft", "Seconds": 0.6, "Minimum": 0.5, "Maximum": 0.7, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Retained draft — final layout fixes", "Runs": 3, "Source": "speed-summary.html#measurements"}], "spec": {"type": "bar", "x": "Page", "y": "Seconds", "series": "Version", "yLabel": "Seconds · lower is better", "showValues": true, "showLegend": true, "startAtZero": true, "yDomain": [0, 6], "referenceLines": [{"axis": "y", "value": 2.5, "label": "Google’s Good target: 2.5 s"}], "valueFormat": {"style": "decimal", "maximumFractionDigits": 1}, "tooltipFields": [{"field": "Minimum", "label": "Lowest observed (s)"}, {"field": "Maximum", "label": "Highest observed (s)"}, {"field": "Date", "label": "Measured"}, {"field": "Round", "label": "Test round"}, {"field": "Method", "label": "Preview method"}]}}</script></section><section data-speed-comparison><h3 class="speed-chart-title">Mobile LCP</h3><svg class="speed-comparison-svg" role="img" aria-label="Mobile LCP"></svg><div class="speed-chart-legend"></div><script type="application/json" data-speed-chart>{"id": "empire-speed-mobile", "title": "Mobile LCP", "description": "Middle of 3 readings per bar. Saved baseline and latest recorded draft readings come from different rounds. Dates and observed ranges are in each bar’s details and linked notes.", "height": 260, "resultSet": "016448999503", "rows": [{"Page": "Homepage", "Version": "Before measured fixes", "Seconds": 2.3, "Minimum": 2.3, "Maximum": 2.6, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Homepage", "Version": "Latest recorded draft", "Seconds": 1.7, "Minimum": 1.7, "Maximum": 2.9, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Homepage — final draft", "Runs": 3, "Source": "speed-summary.html#measurements"}, {"Page": "Product", "Version": "Before measured fixes", "Seconds": 3.0, "Minimum": 2.9, "Maximum": 3.2, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Product", "Version": "Latest recorded draft", "Seconds": 2.4, "Minimum": 1.6, "Maximum": 2.8, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Product — native payment content requested near the controls", "Runs": 3, "Source": "speed-summary.html#measurements"}, {"Page": "Hair Clippers", "Version": "Before measured fixes", "Seconds": 5.8, "Minimum": 5.8, "Maximum": 5.9, "Date": "11 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Matched Dec 11 round", "Runs": 3}, {"Page": "Hair Clippers", "Version": "Latest recorded draft", "Seconds": 2.3, "Minimum": 2.2, "Maximum": 2.9, "Date": "14 Dec 2026", "Method": "Preview toolbar disabled: pb=0", "Round": "Retained draft — stylesheet control", "Runs": 3, "Source": "speed-summary.html#measurements"}], "spec": {"type": "bar", "x": "Page", "y": "Seconds", "series": "Version", "yLabel": "Seconds · lower is better", "showValues": true, "showLegend": true, "startAtZero": true, "yDomain": [0, 6], "referenceLines": [{"axis": "y", "value": 2.5, "label": "Google’s Good target: 2.5 s"}], "valueFormat": {"style": "decimal", "maximumFractionDigits": 1}, "tooltipFields": [{"field": "Minimum", "label": "Lowest observed (s)"}, {"field": "Maximum", "label": "Highest observed (s)"}, {"field": "Date", "label": "Measured"}, {"field": "Round", "label": "Test round"}, {"field": "Method", "label": "Preview method"}]}}</script></section></div><style>#empire-speed-comparison{display:grid;gap:24px}#empire-speed-comparison .speed-chart-title{font:inherit;font-weight:500;margin:0 0 8px}#empire-speed-comparison .speed-comparison-svg{display:block;width:100%;height:260px;overflow:visible;font:12px var(--font-sans,Arial,sans-serif)}#empire-speed-comparison .speed-chart-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:12px}#empire-speed-comparison .speed-chart-legend span{display:inline-flex;align-items:center;gap:6px}#empire-speed-comparison .speed-chart-legend i{display:inline-block;width:12px;height:8px}#empire-speed-comparison .speed-chart-legend .speed-target-swatch{width:24px;height:0;border-top:1.5px dashed currentColor}</style><script>(() => {
+  const root = document.getElementById('empire-speed-comparison');
+  const ns = 'http://www.w3.org/2000/svg';
+  const make = (name, attrs = {}, text) => {
+    const node = document.createElementNS(ns, name);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  for (const section of root.querySelectorAll('[data-speed-comparison]')) {
+    const config = JSON.parse(section.querySelector('[data-speed-chart]').textContent);
+    const svg = section.querySelector('svg');
+    const series = [...new Set(config.rows.map(row => row.Version))];
+    const pages = [...new Set(config.rows.map(row => row.Page))];
+    const colors = ['var(--chart-1, var(--primary, currentColor))', 'color-mix(in srgb, currentColor 65%, var(--background, transparent))'];
+    const legend = section.querySelector('.speed-chart-legend');
+    series.forEach((name, index) => {
+      const label = document.createElement('span');
+      const swatch = document.createElement('i');
+      swatch.style.background = colors[index];
+      label.append(swatch, document.createTextNode(name));
+      legend.append(label);
+    });
+    const target = document.createElement('span');
+    target.innerHTML = '<i class="speed-target-swatch"></i>';
+    target.append(document.createTextNode('Google’s Good target: 2.5 s'));
+    legend.append(target);
+    const draw = () => {
+      const width = Math.max(280, section.clientWidth);
+      const height = 260, left = 44, right = 10, top = 22, bottom = 48;
+      const plotWidth = width - left - right, plotHeight = height - top - bottom;
+      const y = seconds => top + plotHeight * (1 - seconds / 6);
+      svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+      svg.replaceChildren(make('title', {}, config.title), make('desc', {},
+        'Seconds, lower is better. Dashed line: Google’s Good LCP target of 2.5 seconds. ' +
+        config.rows.map(r => `${r.Page}, ${r.Version}: ${r.Seconds} seconds`).join('; ')));
+      for (const tick of [0, 1, 2, 2.5, 3, 4, 5, 6]) {
+        const isTarget = tick === 2.5;
+        svg.append(make('line', {x1:left, x2:width-right, y1:y(tick), y2:y(tick),
+          stroke:'currentColor', 'stroke-opacity':isTarget ? .7 : .1,
+          'stroke-width':isTarget ? 1.5 : 1,
+          ...(isTarget ? {'stroke-dasharray':'6 5', 'data-speed-target':'2.5'} : {}),
+          'pointer-events':'none'}));
+        svg.append(make('text', {x:left-8, y:y(tick)+4, 'text-anchor':'end', fill:'currentColor'}, tick));
+      }
+      svg.append(make('text', {x:12,y:top+plotHeight/2,transform:`rotate(-90 12 ${top+plotHeight/2})`,
+        'text-anchor':'middle',fill:'currentColor'}, 'Seconds · lower is better'));
+      pages.forEach((page, pageIndex) => {
+        const slot = plotWidth / pages.length;
+        const center = left + slot * (pageIndex + .5);
+        const barWidth = Math.min(64, slot * .34), gap = 4;
+        series.forEach((version, index) => {
+          const row = config.rows.find(r => r.Page === page && r.Version === version);
+          const x = center - barWidth - gap/2 + index * (barWidth + gap);
+          const label = `${page} · ${version}: ${row.Seconds} s. Observed range ${row.Minimum}–${row.Maximum} s. ${row.Date}. ${row.Round}.`;
+          const bar = make('rect', {x,y:y(row.Seconds),width:barWidth,height:y(0)-y(row.Seconds),
+            rx:5,fill:colors[index],'data-tooltip':label,'aria-label':label});
+          bar.append(make('title', {}, label));
+          svg.append(bar, make('text', {x:x+barWidth/2,y:y(row.Seconds)-7,'text-anchor':'middle',fill:'currentColor'}, row.Seconds));
+        });
+        svg.append(make('text', {x:center,y:height-22,'text-anchor':'middle',fill:'currentColor'}, page));
+      });
+    };
+    new ResizeObserver(draw).observe(section);
+    draw();
+  }
+})();
+</script><p><a href="optimization-report.html?results=016448999503#action-speed">Complete Action List</a> · <a href="speed-summary.html?results=016448999503#measurements">Current speed improvements and test results</a></p></aside><!-- synchronized-results:end --><details id="historical-record" class="report-archive" data-historical-report><summary>Original test report and graphs — historical</summary><p class="historical-context">The following observations, recommendations and graphs describe this earlier test round. They are preserved as evidence, not as the latest draft status. Use the current results above for the updated figures.</p><!-- historical-original:start -->
+<p><a href="speed-action-details.html?results=016448999503">← Detailed speed fixes</a> · <a href="optimization-report.html?results=016448999503#action-speed">Complete action list</a></p>
+<h1>Historical test: Rendering and mobile-filter work</h1><p>14 December 2026 · Unpublished draft only</p>
 <p><strong>Added a mobile-filter fix to the draft: reuse the filters already rendered on the page and avoid repeated setup. The normal collection page now makes zero extra filter-content requests. A consistent LCP improvement is not demonstrated.</strong></p>
 <section id="render-work-results" data-viz-composition>
   <div data-viz-container></div>
-  <script type="application/json" data-viz-chart>
-  {
-  "id": "render-work-results",
-  "title": "Mobile Hair Clippers \u2014 corrected preview tests",
-  "description": "Median of 3 readings per version using pb=0. Whiskers show observed ranges. The wider loading results do not establish a consistent improvement.",
-  "height": 240,
-  "spec": {
-    "type": "bar",
-    "x": "Version",
-    "y": "Seconds",
-    "yLabel": "LCP seconds \u00b7 lower is better",
-    "showValues": true,
-    "startAtZero": true,
-    "valueFormat": {
-      "style": "decimal",
-      "maximumFractionDigits": 1
-    },
-    "referenceLines": [
-      {
-        "axis": "y",
-        "value": 2.5,
-        "label": "Google\u2019s Good limit: 2.5 s"
-      }
-    ],
-    "uncertainty": {
-      "lower": "Minimum",
-      "upper": "Maximum",
-      "style": "bars",
-      "label": "Observed range"
-    }
-  },
-  "rows": [
-    {
-      "Version": "Control",
-      "Seconds": 2.3,
-      "Minimum": 2.3,
-      "Maximum": 2.9
-    },
-    {
-      "Version": "Final filter fix",
-      "Seconds": 2.4,
-      "Minimum": 2.3,
-      "Maximum": 2.9
-    }
-  ]
-}
-  </script>
+  <script type="application/json" data-viz-chart>{"id": "render-work-results", "title": "Historical — Mobile Hair Clippers — corrected preview tests", "description": "Earlier test round; not the latest draft result. Median of 3 readings per version using pb=0. Whiskers show observed ranges. The wider loading results do not establish a consistent improvement.", "height": 240, "spec": {"type": "bar", "x": "Version", "y": "Seconds", "yLabel": "LCP seconds · lower is better", "showValues": true, "startAtZero": true, "valueFormat": {"style": "decimal", "maximumFractionDigits": 1}, "referenceLines": [{"axis": "y", "value": 2.5, "label": "Google’s Good limit: 2.5 s"}], "uncertainty": {"lower": "Minimum", "upper": "Maximum", "style": "bars", "label": "Observed range"}}, "rows": [{"Version": "Control", "Seconds": 2.3, "Minimum": 2.3, "Maximum": 2.9}, {"Version": "Final filter fix", "Seconds": 2.4, "Minimum": 2.3, "Maximum": 2.9}]}</script>
 </section>
-<script type="module">
+<template data-historical-script><script type="module">
 import {mountChart} from "https://persistent.oaistatic.com/plugins/visualize/charts/1.10.3/element.js";
 const root=document.getElementById("render-work-results");
 mountChart(root.querySelector("[data-viz-container]"),JSON.parse(root.querySelector("[data-viz-chart]").textContent));
-</script>
+</script></template>
 
 <h2>Retained in the draft</h2>
 <ul><li>Reuse the existing filter markup instead of downloading a second copy.</li><li>Keep simultaneous setup calls to one build, and stop stale setup after the component is removed.</li><li>Remove the old screen-size listener and scheduled setup when rebuilding the component.</li><li>Prepare the filters before opening the panel. Clear generated price-slider markup before the copied slider starts, preventing duplicate sliders after desktop-to-mobile resizing.</li></ul>
@@ -71,4 +102,20 @@ mountChart(root.querySelector("[data-viz-container]"),JSON.parse(root.querySelec
 <h2>All measurements</h2><p>“Control” is the draft before this round. “Shared observer” and “Combined” were trials. “Final filter fix” is retained; the shared-observer code is not.</p>
 <div class="scroll"><table><thead><tr><th>Version</th><th>Preview parameter</th><th>LCP (s)</th><th>Blocking (ms)</th><th>Layout shift</th><th>Google report</th></tr></thead><tbody><tr><td>Control</td><td>_pb=0</td><td>3.0</td><td>580</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/m2qovjqxvn5ap4bl0l2h7a?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>_pb=0</td><td>3.3</td><td>1310</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yi5rhmz5ih6yhr8wly2i22?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>_pb=0</td><td>3.2</td><td>1280</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8vt7xitf539fenbxlqoshu?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.4</td><td>720</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/o7uzd1nzqnozmjf8ifzzb8?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.6</td><td>170</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/p4cykgzadhk6zcco04upsx?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>_pb=0</td><td>2.5</td><td>360</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/cbmucrhlznjazczlv6i9qh?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.3</td><td>160</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/pvsj3id5hx026y6305535i?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.9</td><td>500</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/3lha7ci1fymtz1w36vy0qw?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Control</td><td>pb=0</td><td>2.3</td><td>100</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/aworumi3y23iat59xkvhou?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>2.9</td><td>160</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/yx6ifg12flcjn6meed1xo9?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>3.0</td><td>370</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/uvrkvb1kt7y8g6m8hqxrzm?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Shared observer</td><td>pb=0</td><td>2.3</td><td>320</td><td>0.001</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/jvugq7encbgxnwo3y8qijv?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>2.3</td><td>220</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/thzmoketuzwu4m2il7turc?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>3.0</td><td>870</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/i9aizqumhntkz7vk779861?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Combined trial</td><td>pb=0</td><td>2.9</td><td>380</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ixzrmukawbjmf2kt7878s3?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.4</td><td>260</td><td>0.001</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/45hff6i26sa24nzyv7z2ne?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.8</td><td>500</td><td>0.03</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/zb8v7jnwa2s66ibhicbhhp?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Filter trial before resize correction</td><td>pb=0</td><td>2.8</td><td>250</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/56qxbpf5aiprsgbphfp4kh?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.9</td><td>480</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/8neirvnhek3zfizcy8t7ey?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.4</td><td>360</td><td>0.029</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/x8nyy6cpmzcnu7mv9dndh7?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr><tr><td>Final filter fix</td><td>pb=0</td><td>2.3</td><td>210</td><td>0.028</td><td><a href="https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/08zqdm5j4p9i38nzfymkaa?form_factor=mobile&amp;use_original_url=true">Google report</a></td></tr></tbody></table></div>
 <p><a href="report-assets/render-work-results.json">Measurement data</a> · <a href="https://shopify.dev/changelog/posts/the-ab-cookie-will-no-longer-be-set">Shopify’s preview-toolbar guidance</a> · <a href="https://web.dev/articles/lcp">Google’s LCP target</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver/observe">Shared observer behaviour</a></p>
-</body></html>
+<!-- historical-original:end --></details></main><script id="historical-report-loader">
+(() => {
+  const archive = document.getElementById('historical-record');
+  if (!archive) return;
+  archive.addEventListener('toggle', () => {
+    if (!archive.open || archive.dataset.initialized) return;
+    archive.dataset.initialized = 'true';
+    archive.querySelectorAll('template[data-historical-script]').forEach(template => {
+      const original = template.content.querySelector('script');
+      const script = document.createElement('script');
+      for (const attr of original.attributes) script.setAttribute(attr.name, attr.value);
+      script.textContent = original.textContent;
+      template.replaceWith(script);
+    });
+  });
+})();
+</script><script type="application/json" id="report-document-status">{"status": "historical-test", "resultSet": "016448999503", "currentReport": "speed-summary.html?results=016448999503#measurements"}</script></body></html>

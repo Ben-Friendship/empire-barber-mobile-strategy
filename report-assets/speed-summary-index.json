@@ -26,7 +26,7 @@
       "href": "app-isolation-results.html"
     },
     {
-      "label": "Latest mobile collection follow-up — both trials rolled back",
+      "label": "Earlier mobile collection follow-up — both trials rolled back",
       "href": "collection-lcp-followup.html"
     },
     {
@@ -38,11 +38,11 @@
       "href": "collection-image-trials.html"
     },
     {
-      "label": "Latest homepage, image and filter fixes — 14 December",
+      "label": "Earlier homepage, image and filter fixes — 14 December",
       "href": "remaining-speed-fixes.html"
     },
     {
-      "label": "Latest Hair Clippers startup and grid results — 14 December",
+      "label": "Earlier Hair Clippers startup and grid results — 14 December",
       "href": "collection-startup-results.html"
     },
     {
@@ -58,16 +58,24 @@
       "href": "menu-startup-reassessment.html"
     },
     {
-      "label": "Latest layout fixes — 27 regular and 6 diagnostic reports",
+      "label": "Earlier layout fixes — 27 regular and 6 diagnostic reports",
       "href": "grid-stability-results.html"
     },
     {
-      "label": "Latest product-picture delay trace — two trials removed, 12 mobile reports",
+      "label": "Earlier product-picture delay trace — two trials removed, 12 mobile reports",
       "href": "picture-delay-results.html"
     },
     {
       "label": "Stylesheet scope check — smaller download, no reliable LCP gain",
       "href": "css-scope-results.html"
+    },
+    {
+      "label": "Initial speed measurements — earlier 32-reading comparison",
+      "href": "speed-measurement.html"
+    },
+    {
+      "label": "Independent draft audit — earlier 18-reading review",
+      "href": "independent-draft-audit.html"
     }
   ],
   "covered_fixes": [

@@ -1,5 +1,6 @@
 """Build the two action-list charts from the recorded measurement summary."""
 import json
+import hashlib
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -25,10 +26,18 @@ def current_comparison_rows():
         if any((parse_qs(urlparse(sample['target']).query).get('preview_theme_id', [None])[0] if 'target' in sample else sample.get('theme_id')) != source['theme_id'] for sample in samples):
             raise ValueError('An unretained trial cannot supply the latest draft bar: ' + key)
         values = [sample['lcp_seconds'] for sample in samples]
-        row.update(Seconds=median(values), Minimum=min(values), Maximum=max(values), Date=date.fromisoformat(data['date']).strftime('%d %b %Y'), Source=source['report'])
+        measured_dates = {sample.get('date', data['date']) for sample in samples}
+        if len(measured_dates) != 1:
+            raise ValueError('A current bar combines different measurement dates: ' + key)
+        row.update(Seconds=median(values), Minimum=min(values), Maximum=max(values), Date=date.fromisoformat(next(iter(measured_dates))).strftime('%d %b %Y'), Source=source['report'])
         row['Round'] = source.get('round', row['Round'])
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
     return rows
+
+
+def comparison_version(rows=None):
+    payload = [rows if rows is not None else current_comparison_rows(), json.loads((ROOT / 'report-assets/retained-speed-readings.json').read_text())]
+    return hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
 
 
 def speed_comparison_charts():
@@ -41,6 +50,7 @@ def speed_comparison_charts():
             'title': device.capitalize() + ' LCP',
             'description': 'Middle of 3 readings per bar. Saved baseline and latest recorded draft readings come from different rounds. Dates and observed ranges are in each bar’s details and linked notes.',
             'height': 260,
+            'resultSet': comparison_version(rows),
             'rows': selected,
             'spec': {
                 'type': 'bar', 'x': 'Page', 'y': 'Seconds', 'series': 'Version',

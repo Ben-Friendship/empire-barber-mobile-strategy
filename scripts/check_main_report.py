@@ -17,7 +17,7 @@ assert 'Delayed pictures and unnecessary page work' in document
 assert 'Some simulated mobile loads remain above' not in document
 assert 'lab loading times still vary' not in document
 speed_section = document[document.index('<section id="action-speed"'):document.index('<section id="action-mobile"')]
-assert '<p class="related-links"><a href="speed-summary.html">Speed improvements and test results — consolidated report</a></p>' in speed_section
+assert re.search(r'<p class="related-links"><a href="speed-summary\.html(?:\?[^\"]*)?">Speed improvements and test results — consolidated report</a></p>', speed_section)
 for index, item in enumerate(items):
     end = items[index + 1].start() if index + 1 < len(items) else len(document)
     section = document[item.start():end]

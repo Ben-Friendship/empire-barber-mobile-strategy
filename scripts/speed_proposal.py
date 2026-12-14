@@ -73,7 +73,7 @@ def write_detail_page(document):
         '<div class="speed-proposal-table"><table><thead><tr><th scope="col">Problem</th><th scope="col">Proposed action</th><th scope="col">Benefit</th></tr></thead><tbody>'
         + proposal_rows(proposal) + '</tbody></table></div>'
         + speed_comparison_note() +
-        '<p class="speed-scope-note">Timing comparisons are the middle of three readings per version from 11 December 2026; later collection readings are from 14 December. Combined gains cannot be credited to one change alone or guaranteed for every visit. LCP measures when main content appears, not when the whole page finishes loading. These draft tests do not establish a change in Google rankings or sales.</p>'
+        '<p class="speed-scope-note">Baselines are from 11 December 2026; latest page batches are from 14 December. Each current value is the middle of three readings. Combined gains cannot be credited to one change alone or guaranteed for every visit. LCP measures when main content appears, not when the whole page finishes loading. These draft tests do not establish a change in Google rankings or sales.</p>'
         '<h2>Supporting tests and evidence</h2><p>' + links + '</p></section></main></body></html>'
     )
     (ROOT / 'speed-action-details.html').write_text(head + content)

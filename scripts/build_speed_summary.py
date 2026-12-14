@@ -43,13 +43,15 @@ report_links = ''.join('<li>' + escape(f"{row['device'].title()} · {row['page']
 chart_html = speed_comparison_charts()
 product_mobile = next(row for row in rows if row['Device'] == 'mobile' and row['Page'] == 'Product' and row['Version'] == 'Latest recorded draft')
 product_desktop = next(row for row in rows if row['Device'] == 'desktop' and row['Page'] == 'Product' and row['Version'] == 'Latest recorded draft')
+product_target_position = 'below' if product_mobile['Seconds'] < 2.5 else 'at' if product_mobile['Seconds'] == 2.5 else 'above'
+product_target_result = 'meets' if product_mobile['Seconds'] <= 2.5 else 'does not meet'
 followup = json.loads((ROOT / 'report-assets/product-loading-followup.json').read_text())
 stage_rows = ''.join('<tr><td>' + escape(group['stage']) + '</td><td>' + escape(', '.join(f"{value:g}" for value in group['readings'])) + '</td><td>' + f"{group['median']:g} s" + '</td></tr>' for group in followup['groups'])
 followup_html = f"""<h2 id="product-followup">Latest product-page follow-up</h2>
-<p>The latest retained product-page median is <strong>{product_mobile['Seconds']:g} s on mobile</strong> (range {product_mobile['Minimum']:g}–{product_mobile['Maximum']:g} s) and <strong>{product_desktop['Seconds']:g} s on desktop</strong>. The mobile median is below Google's 2.5-second Good limit; individual readings still vary.</p>
+<p>The latest retained product-page median is <strong>{product_mobile['Seconds']:g} s on mobile</strong> (range {product_mobile['Minimum']:g}–{product_mobile['Maximum']:g} s) and <strong>{product_desktop['Seconds']:g} s on desktop</strong>. The mobile median is {product_target_position} Google's 2.5-second Good limit; individual readings still vary.</p>
 <p>Hidden recommendation placeholders no longer download full-size product pictures. An early hint prioritizes the selected picture. On eligible signed-out US product pages, the native payment content and its libraries are requested as shoppers approach the controls. Logged-in shoppers, other markets, lower-priced products and excluded layouts keep the previous payment rendering.</p>
 <p>Gallery changes, a colour change before payment content arrived, the matching variant data and recovery from a simulated failed request were checked. The payment area kept its measured phone spacing. No order or payment was made. Payment completion and a fresh PRO-price comparison remain pre-publication work.</p>
-<p><strong>Comparison limit:</strong> the fresh control median in this follow-up was 2.4 s, and intermediate main-draft batches measured 2.6–2.7 s. The latest result meets the lab target, but these overlapping small batches do not prove a guaranteed 0.3-second saving. The earlier independent 2.7 s product result remains historical.</p>
+<p><strong>Comparison limit:</strong> the fresh control median in this follow-up was 2.4 s, and intermediate main-draft batches measured 2.6–2.7 s. The latest result {product_target_result} the lab target, but these overlapping small batches do not prove a guaranteed 0.3-second saving. The earlier independent 2.7 s product result remains historical.</p>
 <details><summary>All product follow-up stages and source readings</summary><p>All three readings are retained for each stage. The wallet-removal and inline-template experiments were not kept. Moving styles earlier was also rejected. The last retained mobile and desktop stages supply the current product bars.</p><div class="scroll"><table><thead><tr><th>Stage</th><th>Readings (seconds)</th><th>Median</th></tr></thead><tbody>{stage_rows}</tbody></table></div><p><a href="report-assets/product-loading-followup.json">Product follow-up evidence</a></p></details>"""
 
 
@@ -62,7 +64,7 @@ body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.6
 @media print{body{background:#fff;color:#000}main{max-width:none;padding:0}nav{display:none}h2{break-after:avoid}tr{break-inside:avoid}a{color:inherit}.scroll{overflow:visible}details{break-inside:avoid}}
 </style></head><body><main>
 <p><a href="optimization-report.html#action-speed">← Complete Action List · Item 1</a></p>
-<h1>Speed improvements and test results</h1><p class="date">Consolidated from the 11–14 December 2026 reports · Prepared in the unpublished draft</p>
+<h1>Speed improvements and test results</h1><p class="date">Consolidated test evidence · Prepared in the unpublished draft</p>
 <p class="result">The draft reduces unnecessary image downloads, styling and startup work, improves filter response and steadies the product layout. Additional experiments without reliable gains were removed. This document replaces the separate reading trail with one current summary.</p>
 <nav aria-label="Report sections"><a href="#prepared">Prepared fixes</a><a href="#measurements">Results and dates</a><a href="#trials">Removed trials</a><a href="#interpretation">Google guidance and scope</a></nav>
 <h2 id="prepared">1. What is prepared in the draft</h2>
@@ -71,7 +73,7 @@ body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.6
 <p>LCP measures when the main picture or text appears. Each bar is the median—the middle of three readings. The range includes all three readings; these figures are not averages.</p>
 ''' + chart_html + '''
 <div class="scroll"><table><thead><tr><th>Device</th><th>Page</th><th>Saved baseline</th><th>Latest median</th><th>Latest range</th><th>Latest batch</th></tr></thead><tbody>''' + measurements + '''</tbody></table></div>
-<p><strong>Dates matter.</strong> Baselines are from 11 December. Latest columns use saved 14 December batches from different stages, not one simultaneous retest of the complete final theme. The product page was retested in the latest follow-up below. Its older 2.7 s independent-audit and 1.7 s earlier-round results are historical; the homepage’s newer 1.7 s median supersedes its older 2.3 s reading.</p>
+<p><strong>Dates matter.</strong> Baselines are from 11 December. Latest columns use the newest saved batch for each page and device; measurement dates appear in the table. These are different stages, not one simultaneous retest of the complete final theme. The product page was retested in the latest follow-up below. Its older 2.7 s independent-audit and 1.7 s earlier-round results are historical; the homepage’s newer 1.7 s median supersedes its older 2.3 s reading.</p>
 <p>The original matched Hair Clippers mobile comparison was 5.8 → 2.6 s, about 55% sooner. The newer 2.3 s reading is from another batch. Do not calculate a new controlled improvement from 5.8 → 2.3 s or add savings from separate experiments.</p>
 <p><strong>Layout movement:</strong> in the final layout-fix comparison, the median CLS score fell from 0.036 to 0.009 on desktop and from 0.029 to 0.001 on mobile. Lower means less movement. The controlled sidebar failure was fixed; the exact cause of every earlier intermittent shift was not established.</p>
 ''' + followup_html + '''

@@ -1,0 +1,208 @@
+{
+  "updated": "2026-12-14",
+  "result_set": "016448999503",
+  "current_source": "report-assets/retained-speed-readings.json",
+  "documents": {
+    "app-isolation-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "b66d33aff4ba2237328cb746c3f4e65c9ffe4daaae35954a57c00f6c1fbeea34",
+        "9f9e82f5061e98801a1b014fde7edc8837bfd265a695d582cb0330ada0236d99"
+      ]
+    },
+    "collection-image-trials.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "93c261995e1747b89891325ab4cc9318caceaa23eaa30b0b8c13298251ce4318"
+      ]
+    },
+    "collection-lcp-followup.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "1f5a735d4a8916a1c64480506ce0abd75201913eb72fa71c02862fcef0d085c4"
+      ]
+    },
+    "collection-startup-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "50e25d6fa1be875701b16fdba1ceca584ce37f1134778eb5a82ce071847cd83e",
+        "f23f1159ea387a4da7fe1499d3f5ae3c1708b2e8299b61e8b925b8edcbf9ee37"
+      ]
+    },
+    "critical-loading-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "ca6a352a2ef4d0b45dd37bb7bd6c67c995548ba4bf72b13c3e096dd490ecd398",
+        "b156fd99adcea37663f7f0866ad988ce9dd4f60b7869080a445ee7b5875163d1"
+      ]
+    },
+    "css-scope-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "94901a6111c370315072320c590e35d063aecce9ad1edfef55629f4c0afaf2cb"
+      ]
+    },
+    "draft-review.html": {
+      "status": "current",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "draft-speed-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "4b77bbeda203c6148fb70910bb138093fe20b46ee988ab6b7e863bc3b3103090",
+        "4edc6d5cd6810f098920bb53799d93d143010593ce3c7c46620407de8dcd3e8f"
+      ]
+    },
+    "five-theme-experiments.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "85786fd01dd0e5185b4a4f26b505c4f510a9c54059af4da3b164c4c6deab6133"
+      ]
+    },
+    "grid-stability-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "755f0c969893a8bdf37680b98c61763b4368dd2a165f78c8ae20b2b45f1bc899",
+        "9cc039033441fc32137cd5ce5f362fac32c78d84faf2c644e7ba3165380613b9"
+      ]
+    },
+    "independent-draft-audit.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "index.html": {
+      "status": "earlier-proposal",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "menu-startup-reassessment.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "c10ce30a373afa6cff4325c75473ed84fded94362e714387e96de1b999c355bb",
+        "ebfa1f3926618ab1aef6312fe15555c9760bc23e8b54089f6ec5cb7e2436af98",
+        "7e2d93137425fae124d8649585f378505bd4f0109b0adeee20c9a386d214ad2f"
+      ]
+    },
+    "optimization-report.html": {
+      "status": "current",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "picture-delay-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "d390e6619b0fb2e34aff03415a1d7aedd97ca537e7ab831e3770ca21bbcf74d0"
+      ]
+    },
+    "remaining-speed-fixes.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "78fb3e2d221483464faeea6043364c97057756f996e40af58161f694c8c7e89f",
+        "46e57ae9a91a98458220a6cf93d58f61d82ba0d498a4fc35882c7e47769040b7"
+      ]
+    },
+    "render-work-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "59029339d82018b37492da160b81c5382cb60411ab44a685ad2e4d1eb8c5b67a"
+      ]
+    },
+    "script-isolation-followup.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "7d3ec6093b9cec7ddd5d3eb5f3cc8c6593f7c693c65611ee35563d0e7d3cdd94",
+        "55f25e5de6184f6e8ffb18c2b2e519b0ae21fdaa11a72c976a598dd679108640"
+      ]
+    },
+    "speed-action-details.html": {
+      "status": "current",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "speed-isolation.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "823d7bb2f9c870527a41b673585253eab4bbeab5c70a9eab551bfce657407a23",
+        "abb2ce066a041b53099493703c75776cba2c17b005c6c91293c05b434004c73d",
+        "7e7108e348145cd081f0ef7a08e051a7b1bcd41b603c7a917536b3b0c85e9cd3"
+      ]
+    },
+    "speed-measurement.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": [
+        "7cc173831a27aa75d1cc3aa5a77ee238a8d9f31d01fe459a2de69e883e6ac5d6",
+        "bb419824f7b8c453b016f30388c538d1ec295b5546efbf982ec8383e27c88a69",
+        "4a9dbd84489c8797580b1304c1367331cfa73c1387f936f994d40ddd42655848"
+      ]
+    },
+    "speed-summary.html": {
+      "status": "current",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "theme-work-results.html": {
+      "status": "historical-test",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    },
+    "top-3-strategies.html": {
+      "status": "earlier-proposal",
+      "result_set": "016448999503",
+      "historical_chart_fingerprints": []
+    }
+  },
+  "data_files": {
+    "report-assets/app-isolation-method.json": "historical-test-data",
+    "report-assets/app-isolation-results.json": "historical-test-data",
+    "report-assets/collection-image-trials.json": "historical-test-data",
+    "report-assets/collection-lcp-followup.json": "historical-test-data",
+    "report-assets/collection-startup-results.json": "historical-test-data",
+    "report-assets/critical-loading-measurements.json": "historical-test-data",
+    "report-assets/critical-loading-method.json": "historical-test-data",
+    "report-assets/critical-loading-priority-experiment.json": "historical-test-data",
+    "report-assets/critical-loading-summary.json": "historical-test-data",
+    "report-assets/css-scope-results.json": "historical-test-data",
+    "report-assets/draft-speed-measurements.json": "historical-test-data",
+    "report-assets/draft-speed-method.json": "historical-test-data",
+    "report-assets/draft-speed-summary.json": "historical-test-data",
+    "report-assets/five-theme-experiments.json": "historical-test-data",
+    "report-assets/grid-stability-results.json": "historical-test-data",
+    "report-assets/independent-draft-findings.json": "historical-test-data",
+    "report-assets/independent-draft-summary.json": "historical-test-data",
+    "report-assets/menu-startup-reassessment.json": "historical-test-data",
+    "report-assets/picture-delay-results.json": "historical-test-data",
+    "report-assets/product-loading-followup.json": "mixed-trial-history",
+    "report-assets/remaining-speed-fixes.json": "historical-test-data",
+    "report-assets/render-work-results.json": "historical-test-data",
+    "report-assets/retained-speed-readings.json": "current",
+    "report-assets/script-isolation-followup.json": "historical-test-data",
+    "report-assets/speed-comparison-previous.json": "historical-test-data",
+    "report-assets/speed-comparison-sources.json": "current",
+    "report-assets/speed-comparison.json": "current",
+    "report-assets/speed-isolation-measurements.json": "historical-test-data",
+    "report-assets/speed-isolation-summary.json": "historical-test-data",
+    "report-assets/speed-measurements.json": "historical-test-data",
+    "report-assets/speed-proposal.json": "current",
+    "report-assets/speed-summary-index.json": "current",
+    "report-assets/speed-summary.json": "historical-test-data",
+    "report-assets/theme-work-summary.json": "historical-test-data"
+  }
+}

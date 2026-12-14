@@ -1,47 +1,39 @@
 # Empire Barber Supply reports
 
-[Open the latest improvement plan and mockups](https://ben-friendship.github.io/empire-barber-mobile-strategy/optimization-report.html)
+    [Complete Action List](https://ben-friendship.github.io/empire-barber-mobile-strategy/optimization-report.html?results=016448999503) · [Consolidated speed report](https://ben-friendship.github.io/empire-barber-mobile-strategy/speed-summary.html?results=016448999503) · [Draft review](https://ben-friendship.github.io/empire-barber-mobile-strategy/draft-review.html?results=016448999503)
 
-The report contains 20 items, each with a problem, proposed action and benefit. Five mobile fixes have separate before/draft mockups, draft status and links to the original and unpublished themes. Published as a static GitHub Pages document. This report does not modify the Shopify store.
+    The Action List contains 20 items with Problem, Proposed action and Benefit columns, draft status, mockups and relevant page links. Shopify publication is not approved. Keep original audited problems and shopper benefits separate from test commentary.
 
-Mobile entries cover carousel arrows, narrow-screen header fit, collection tap areas, product-card sizing and the searchable brand menu. All five are added to the unpublished draft. Earlier speed readings varied; the latest follow-up is linked below. The speed item describes the original loading and response issues and proposed fixes, rather than only the latest unresolved test findings.
+    ## Latest saved draft results
 
-Item 7 covers headings and missing search-description fallbacks across all collection templates. Its links include Clippers, Trimmers, Shavers, Razors, Brushes & Combs, and Barber Supplies.
+    14 December 2026 · Each figure is the median of three simulated readings. Page batches come from different stages; these are not new tests run during this document update.
 
-The earlier mobile strategy remains on the homepage. Report images are stored in `report-assets/`.
+    | Page | Desktop LCP | Desktop range | Mobile LCP | Mobile range |
+    | --- | ---: | ---: | ---: | ---: |
+    | Homepage | 0.5 s | 0.5–0.5 s | 1.7 s | 1.7–2.9 s |
+| Product | 0.4 s | 0.4–0.4 s | 2.4 s | 1.6–2.8 s |
+| Hair Clippers | 0.6 s | 0.5–0.7 s | 2.3 s | 2.2–2.9 s |
 
-[Read the measured speed results](https://ben-friendship.github.io/empire-barber-mobile-strategy/speed-measurement.html). The report includes the primary toolbar-hidden comparison and all 32 individual measurements.
+Google’s Good LCP target is 2.5 seconds or less. Individual loads can exceed the target. These lab readings do not establish Google’s real-visitor assessment or a change in rankings.
 
-Speed isolation follow-up: `speed-isolation.html` contains 24 valid homepage measurements across four unpublished variants and two devices. The earlier desktop slowdown was not consistently reproduced. Image delivery is smaller; a first-row promotion picture still loads lazily and waits for a fade. No live theme edits or transactions were made during the experiment.
+The draft omits hidden recommendation-image downloads and requests native payment content near the controls on eligible signed-out US product pages. Other shoppers and excluded products retain the previous rendering. Payment completion remains untested. See the consolidated report for the full prepared changes and scope.
 
-Draft loading fixes: `draft-speed-results.html` records 36 matched measurements on homepage, product and collection pages. Six draft files changed for first-row loading, gallery thumbnails, collection image sizes, listener cleanup and filter parameter removal. Homepage middle LCP is good; mobile product/collection still exceed 2.5 seconds. Live theme remains unchanged.
+## Current documents and historical evidence
 
-Critical loading follow-up: `critical-loading-results.html` records 24 retained-version measurements, plus a separate reverted-priority experiment. Product and collection pages avoid a duplicate stylesheet, and gallery priority passes through correctly. Mobile speed is not cleared; no overall mobile gain is claimed. Live settings remain unchanged.
+The Action List, consolidated speed report, detailed fixes and draft review use the same current measurement source. Every earlier speed report opens with the synchronized results and graphs. Its original tests, recommendations and graphs are clearly marked historical and preserved in an expandable section. The two early strategy proposals point readers to the current Action List.
 
-[Latest theme and mobile checks](https://ben-friendship.github.io/empire-barber-mobile-strategy/theme-work-results.html): five more draft files address zoom downloads, repeated slider handlers, unrelated tooltip work and mobile collection image hints. Eleven captured readings cover baseline, intermediate and retained stages, with stage labels. Product main-content loading is within target in three current readings; collection loading and startup blocking remain uneven. Manual phone-size controls passed, but slow-phone interaction throttling was unavailable. No live theme or cart changes.
+`report-assets/document-status.json` lists every published document, its status and result-set version. It also distinguishes current data files from historical experiment data. Do not overwrite earlier trial values to make them match current results.
 
-[14 December app isolation and cleanup](https://ben-friendship.github.io/empire-barber-mobile-strategy/app-isolation-results.html): nine app-comparison readings and three retained-draft readings. Neither EcomSend nor Shopify Forms removal showed a consistent gain, so both stay enabled in the main draft. One snippet change avoids 34 empty colour-picker components without changing card geometry or real swatches. No overall laboratory speed gain was measured. Live-origin mobile CrUX data passes; this is not a draft-specific or page-specific pass.
+## Update and verify all documents
 
-[Draft review for approval](https://ben-friendship.github.io/empire-barber-mobile-strategy/draft-review.html): phone-size browser controls, category metadata and shipping wording reviewed. Sort controls are native buttons with larger mobile tap areas; buying-guide metadata matches its content; the unverified shipping-progress message is held off. Real slower-phone and fresh PRO checks remain for final review. The live theme is unchanged.
-
-Client proposal update: Item 1 now lists 11 original speed and response problems with proposed actions and benefits, including all retained draft improvements. The actions are written as proposed live-store work; draft preparation is identified separately. Failed or reverted experiments are not presented as fixes. Mobile preview review is confirmed, and Shopify publication is not approved.
-
-## Keep the main action list current
-
-The main page is `optimization-report.html`. Keep its draft statuses, mockups and charts aligned with the latest saved evidence. Preserve original audited problems and keep test commentary out of Benefit entries. Do not mark rejected or restored trials as added to the draft.
-
-For newer retained collection measurements, update `report-assets/speed-comparison-sources.json` to the complete batch from the retained draft. The chart generator reads its values and ranges from those source records and rejects records from a different theme. Keep baseline and historical reports intact; explain different measurement dates in the linked chart notes.
-
-After an evidence or status update, run:
+Update the complete retained batches in `report-assets/retained-speed-readings.json` and their provenance in `speed-comparison-sources.json`. Update prepared actions in `speed-proposal.json` when the draft changes. Then run:
 
 ```sh
 python3 scripts/build_speed_summary.py
 python3 scripts/speed_proposal.py
+python3 scripts/sync_report_documents.py
 python3 scripts/check_main_report.py
+python3 scripts/check_all_reports.py
 ```
 
-Also review visible mockups against the current draft: a disabled feature must not appear as an added draft feature. The main page's update date records the report review, not a new audit of the live store or every connected account.
-
-The consolidated speed document is [speed-summary.html](speed-summary.html). It covers all 17 detailed speed fixes in seven groups, current page measurements and the removed trials. Item 1 links to it once. Original reports remain in its collapsed archive. Every latest page/device bar now uses `retained-speed-readings.json`, with original report provenance checked before publication.
-
-Product loading follow-up: `report-assets/product-loading-followup.json` preserves every follow-up stage. Current product bars use its retained main-draft runs. Invisible recommendation images are omitted; eligible signed-out US equipment pages request native payment content near the controls. Other shoppers and excluded products retain the previous rendering. Payment completion remains untested.
+The synchronization step refreshes every current graph, summary table, archive notice and this README. Checks reject stale figures, mismatched graph data, missing documents and changed historical chart values. The report review date does not imply a fresh test of every page or connected account.
