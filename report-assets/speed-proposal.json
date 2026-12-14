@@ -164,6 +164,10 @@
     {
       "label": "Latest layout fixes — 27 regular and 6 diagnostic reports",
       "href": "grid-stability-results.html"
+    },
+    {
+      "label": "Latest product-picture delay trace — two trials removed, 12 mobile reports",
+      "href": "picture-delay-results.html"
     }
   ],
   "summary": {
