@@ -1,0 +1,1046 @@
+{
+  "date": "2026-12-14",
+  "scope": "Hair Clippers on unpublished themes; before retains earlier speed fixes.",
+  "samples": [
+    {
+      "stage": "before",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1g7ou1rgtljmm4z5zsnbsy?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before1",
+      "lcp_seconds": 0.7,
+      "cls": 0.037,
+      "tbt_ms": 320.0
+    },
+    {
+      "stage": "before",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6119wh8higlfau4c5qxlxw?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before2",
+      "lcp_seconds": 0.6,
+      "cls": 0.036,
+      "tbt_ms": 220.0
+    },
+    {
+      "stage": "before",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6a9zig54vpyjuctfyyr7bm?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before3",
+      "lcp_seconds": 0.4,
+      "cls": 0.035,
+      "tbt_ms": 220.0
+    },
+    {
+      "stage": "before",
+      "device": "mobile",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/h9r0vj44uamv7c7ywcsjof?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before-mobile1",
+      "lcp_seconds": 2.9,
+      "cls": 0.029,
+      "tbt_ms": 480.0
+    },
+    {
+      "stage": "before",
+      "device": "mobile",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/lm9wp8pxl3kh1ixsdltowp?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before-mobile2",
+      "lcp_seconds": 2.9,
+      "cls": 0.028,
+      "tbt_ms": 610.0
+    },
+    {
+      "stage": "before",
+      "device": "mobile",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/bthb2n5hx2dcnonxjtvv72?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=before-mobile3",
+      "lcp_seconds": 2.8,
+      "cls": 0.029,
+      "tbt_ms": 410.0
+    },
+    {
+      "stage": "candidate",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/u8od32m7wehycskwtbxyeu?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-desktop1",
+      "lcp_seconds": 0.5,
+      "cls": 0.009,
+      "tbt_ms": 150.0
+    },
+    {
+      "stage": "candidate",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/xvx192hdj7w1fmqcr53usu?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-desktop2",
+      "lcp_seconds": 0.6,
+      "cls": 0.012,
+      "tbt_ms": 210.0
+    },
+    {
+      "stage": "candidate",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/gb1eyjfc59gqeg7pwhkmup?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-desktop3",
+      "lcp_seconds": 0.6,
+      "cls": 0.008,
+      "tbt_ms": 60.0
+    },
+    {
+      "stage": "candidate",
+      "device": "mobile",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/a8w1bjppayyx04f2aswxwv?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-mobile1",
+      "lcp_seconds": 2.4,
+      "cls": 0.001,
+      "tbt_ms": 240.0
+    },
+    {
+      "stage": "candidate",
+      "device": "mobile",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/v7lu01woa5arlwpybmglwt?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-mobile2",
+      "lcp_seconds": 2.4,
+      "cls": 0.001,
+      "tbt_ms": 60.0
+    },
+    {
+      "stage": "candidate",
+      "device": "mobile",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/mh80wfasta2wivdpks5bk4?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=candidate-mobile3",
+      "lcp_seconds": 2.8,
+      "cls": 0.001,
+      "tbt_ms": 730.0
+    },
+    {
+      "stage": "columns-candidate",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/0ufrwvzpzt7hca10vtun02?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=columns-candidate1",
+      "lcp_seconds": 0.5,
+      "cls": 0.009,
+      "tbt_ms": 300.0
+    },
+    {
+      "stage": "columns-candidate",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/m4iwoyfrh8k6yhfqlncwqt?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=columns-candidate2",
+      "lcp_seconds": 0.6,
+      "cls": 0.009,
+      "tbt_ms": 30.0
+    },
+    {
+      "stage": "columns-candidate",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/sklcbw487j3my365fs2ue2?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=columns-candidate3",
+      "lcp_seconds": 0.7,
+      "cls": 0.009,
+      "tbt_ms": 280.0
+    },
+    {
+      "stage": "final",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/udlay1x7d8q92q7bbf5mxp?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-desktop1",
+      "lcp_seconds": 0.7,
+      "cls": 0.009,
+      "tbt_ms": 160.0
+    },
+    {
+      "stage": "final",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/730zzfyvmf3wlpnxjdvibg?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-desktop2",
+      "lcp_seconds": 0.5,
+      "cls": 0.007,
+      "tbt_ms": 60.0
+    },
+    {
+      "stage": "final",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/drikrycic8ix421v8rg9xe?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-desktop3",
+      "lcp_seconds": 0.6,
+      "cls": 0.009,
+      "tbt_ms": 360.0
+    },
+    {
+      "stage": "final",
+      "device": "mobile",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/7yb8ypjf9xx0ql5lsqfcvl?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-mobile1",
+      "lcp_seconds": 2.8,
+      "cls": 0.002,
+      "tbt_ms": 170.0
+    },
+    {
+      "stage": "final",
+      "device": "mobile",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/4sc6xw1dynwuo8stuxjy9l?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-mobile2",
+      "lcp_seconds": 2.8,
+      "cls": 0.001,
+      "tbt_ms": 490.0
+    },
+    {
+      "stage": "final",
+      "device": "mobile",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/4jroch1hu8kgzb51rtp4i5?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=final-mobile3",
+      "lcp_seconds": 2.9,
+      "cls": 0.001,
+      "tbt_ms": 460.0
+    },
+    {
+      "stage": "main-probe",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/qnnlzevyv1tiwz7r9ypsjf?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid_diagnostic=1&sample=1",
+      "lcp_seconds": 0.6,
+      "cls": 0.009,
+      "tbt_ms": 170.0
+    },
+    {
+      "stage": "main-probe",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/758nxlnwo1gs3r87awekyt?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid_diagnostic=1&sample=2",
+      "lcp_seconds": 0.6,
+      "cls": 0.007,
+      "tbt_ms": 620.0
+    },
+    {
+      "stage": "main-probe",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/6othjwe2uunzgcclzf8zg0?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid_diagnostic=1&sample=3",
+      "lcp_seconds": 0.5,
+      "cls": 0.013,
+      "tbt_ms": 250.0
+    },
+    {
+      "stage": "probe",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wn760204qdrqensw3esk60?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=probe1",
+      "lcp_seconds": 0.4,
+      "cls": 0.035,
+      "tbt_ms": 40.0
+    },
+    {
+      "stage": "probe",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/wichwahqd0mvn9yv27jpyy?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=probe2",
+      "lcp_seconds": 0.4,
+      "cls": 0.035,
+      "tbt_ms": 30.0
+    },
+    {
+      "stage": "probe",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/ggkdw1sktrxrd4xe2irdcz?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161431224542&pb=0&grid-stability=probe3",
+      "lcp_seconds": 0.7,
+      "cls": 0.035,
+      "tbt_ms": 1.0
+    },
+    {
+      "stage": "retained",
+      "device": "desktop",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/aelbmbwjtb5c8az3hisor2?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-desktop1",
+      "lcp_seconds": 0.8,
+      "cls": 0.015,
+      "tbt_ms": 460.0
+    },
+    {
+      "stage": "retained",
+      "device": "desktop",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/s6sritf77u7zrf7vlbemae?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-desktop2",
+      "lcp_seconds": 0.9,
+      "cls": 0.007,
+      "tbt_ms": 820.0
+    },
+    {
+      "stage": "retained",
+      "device": "desktop",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/u9ui98rm4qkpt47jjr43v0?form_factor=desktop&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-desktop3",
+      "lcp_seconds": 0.7,
+      "cls": 0.208,
+      "tbt_ms": 370.0
+    },
+    {
+      "stage": "retained",
+      "device": "mobile",
+      "run": 1,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/1fvrt8smlnmz6pfhicqipv?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-mobile1",
+      "lcp_seconds": 2.9,
+      "cls": 0.001,
+      "tbt_ms": 330.0
+    },
+    {
+      "stage": "retained",
+      "device": "mobile",
+      "run": 2,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/57ieyegjbo8awvde98mqd6?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-mobile2",
+      "lcp_seconds": 2.3,
+      "cls": 0.002,
+      "tbt_ms": 140.0
+    },
+    {
+      "stage": "retained",
+      "device": "mobile",
+      "run": 3,
+      "report": "https://pagespeed.web.dev/analysis/https-shop-empirebarbersupply-com-collections-hair-clippers/n8p68awsstqjiul2n2t01r?form_factor=mobile&use_original_url=true",
+      "target": "https://shop.empirebarbersupply.com/collections/hair-clippers?preview_theme_id=161355432158&pb=0&grid-stability=retained-mobile3",
+      "lcp_seconds": 3.0,
+      "cls": 0.001,
+      "tbt_ms": 540.0
+    }
+  ],
+  "groups": [
+    {
+      "stage": "before",
+      "label": "Before these two layout fixes",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.6,
+        "min": 0.4,
+        "max": 0.7,
+        "values": [
+          0.7,
+          0.6,
+          0.4
+        ]
+      },
+      "cls": {
+        "median": 0.036,
+        "min": 0.035,
+        "max": 0.037,
+        "values": [
+          0.037,
+          0.036,
+          0.035
+        ]
+      },
+      "tbt_ms": {
+        "median": 220.0,
+        "min": 220.0,
+        "max": 320.0,
+        "values": [
+          320.0,
+          220.0,
+          220.0
+        ]
+      }
+    },
+    {
+      "stage": "before",
+      "label": "Before these two layout fixes",
+      "device": "mobile",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 2.9,
+        "min": 2.8,
+        "max": 2.9,
+        "values": [
+          2.9,
+          2.9,
+          2.8
+        ]
+      },
+      "cls": {
+        "median": 0.029,
+        "min": 0.028,
+        "max": 0.029,
+        "values": [
+          0.029,
+          0.028,
+          0.029
+        ]
+      },
+      "tbt_ms": {
+        "median": 480.0,
+        "min": 410.0,
+        "max": 610.0,
+        "values": [
+          480.0,
+          610.0,
+          410.0
+        ]
+      }
+    },
+    {
+      "stage": "candidate",
+      "label": "Spacing fix \u2014 isolated copy",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.6,
+        "min": 0.5,
+        "max": 0.6,
+        "values": [
+          0.5,
+          0.6,
+          0.6
+        ]
+      },
+      "cls": {
+        "median": 0.009,
+        "min": 0.008,
+        "max": 0.012,
+        "values": [
+          0.009,
+          0.012,
+          0.008
+        ]
+      },
+      "tbt_ms": {
+        "median": 150.0,
+        "min": 60.0,
+        "max": 210.0,
+        "values": [
+          150.0,
+          210.0,
+          60.0
+        ]
+      }
+    },
+    {
+      "stage": "candidate",
+      "label": "Spacing fix \u2014 isolated copy",
+      "device": "mobile",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 2.4,
+        "min": 2.4,
+        "max": 2.8,
+        "values": [
+          2.4,
+          2.4,
+          2.8
+        ]
+      },
+      "cls": {
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.001,
+        "values": [
+          0.001,
+          0.001,
+          0.001
+        ]
+      },
+      "tbt_ms": {
+        "median": 240.0,
+        "min": 60.0,
+        "max": 730.0,
+        "values": [
+          240.0,
+          60.0,
+          730.0
+        ]
+      }
+    },
+    {
+      "stage": "retained",
+      "label": "Spacing fix \u2014 main draft",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.8,
+        "min": 0.7,
+        "max": 0.9,
+        "values": [
+          0.8,
+          0.9,
+          0.7
+        ]
+      },
+      "cls": {
+        "median": 0.015,
+        "min": 0.007,
+        "max": 0.208,
+        "values": [
+          0.015,
+          0.007,
+          0.208
+        ]
+      },
+      "tbt_ms": {
+        "median": 460.0,
+        "min": 370.0,
+        "max": 820.0,
+        "values": [
+          460.0,
+          820.0,
+          370.0
+        ]
+      }
+    },
+    {
+      "stage": "retained",
+      "label": "Spacing fix \u2014 main draft",
+      "device": "mobile",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 2.9,
+        "min": 2.3,
+        "max": 3.0,
+        "values": [
+          2.9,
+          2.3,
+          3.0
+        ]
+      },
+      "cls": {
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.002,
+        "values": [
+          0.001,
+          0.002,
+          0.001
+        ]
+      },
+      "tbt_ms": {
+        "median": 330.0,
+        "min": 140.0,
+        "max": 540.0,
+        "values": [
+          330.0,
+          140.0,
+          540.0
+        ]
+      }
+    },
+    {
+      "stage": "columns-candidate",
+      "label": "Spacing and column fixes \u2014 isolated copy",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.6,
+        "min": 0.5,
+        "max": 0.7,
+        "values": [
+          0.5,
+          0.6,
+          0.7
+        ]
+      },
+      "cls": {
+        "median": 0.009,
+        "min": 0.009,
+        "max": 0.009,
+        "values": [
+          0.009,
+          0.009,
+          0.009
+        ]
+      },
+      "tbt_ms": {
+        "median": 280.0,
+        "min": 30.0,
+        "max": 300.0,
+        "values": [
+          300.0,
+          30.0,
+          280.0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "label": "Both fixes \u2014 final main draft",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.6,
+        "min": 0.5,
+        "max": 0.7,
+        "values": [
+          0.7,
+          0.5,
+          0.6
+        ]
+      },
+      "cls": {
+        "median": 0.009,
+        "min": 0.007,
+        "max": 0.009,
+        "values": [
+          0.009,
+          0.007,
+          0.009
+        ]
+      },
+      "tbt_ms": {
+        "median": 160.0,
+        "min": 60.0,
+        "max": 360.0,
+        "values": [
+          160.0,
+          60.0,
+          360.0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "label": "Both fixes \u2014 final main draft",
+      "device": "mobile",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 2.8,
+        "min": 2.8,
+        "max": 2.9,
+        "values": [
+          2.8,
+          2.8,
+          2.9
+        ]
+      },
+      "cls": {
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.002,
+        "values": [
+          0.002,
+          0.001,
+          0.001
+        ]
+      },
+      "tbt_ms": {
+        "median": 460.0,
+        "min": 170.0,
+        "max": 490.0,
+        "values": [
+          170.0,
+          490.0,
+          460.0
+        ]
+      }
+    },
+    {
+      "stage": "probe",
+      "label": "Instrumented original layout \u2014 diagnostic only",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.4,
+        "min": 0.4,
+        "max": 0.7,
+        "values": [
+          0.4,
+          0.4,
+          0.7
+        ]
+      },
+      "cls": {
+        "median": 0.035,
+        "min": 0.035,
+        "max": 0.035,
+        "values": [
+          0.035,
+          0.035,
+          0.035
+        ]
+      },
+      "tbt_ms": {
+        "median": 30.0,
+        "min": 1.0,
+        "max": 40.0,
+        "values": [
+          40.0,
+          30.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "stage": "main-probe",
+      "label": "Instrumented spacing fix \u2014 diagnostic only",
+      "device": "desktop",
+      "n": 3,
+      "lcp_seconds": {
+        "median": 0.6,
+        "min": 0.5,
+        "max": 0.6,
+        "values": [
+          0.6,
+          0.6,
+          0.5
+        ]
+      },
+      "cls": {
+        "median": 0.009,
+        "min": 0.007,
+        "max": 0.013,
+        "values": [
+          0.009,
+          0.007,
+          0.013
+        ]
+      },
+      "tbt_ms": {
+        "median": 250.0,
+        "min": 170.0,
+        "max": 620.0,
+        "values": [
+          170.0,
+          620.0,
+          250.0
+        ]
+      }
+    }
+  ],
+  "functional": {
+    "removedBefore": {
+      "theme": 161355432158,
+      "before": {
+        "x": 276.3984375,
+        "y": 415.890625,
+        "width": 1033.6015625,
+        "display": "grid"
+      },
+      "removed": {
+        "x": 18,
+        "y": 415.890625,
+        "width": 1033.59375,
+        "display": "block"
+      },
+      "restored": {
+        "x": 276.3984375,
+        "y": 415.890625,
+        "width": 1033.6015625,
+        "display": "grid"
+      }
+    },
+    "columnChecks": [
+      {
+        "theme": 161431224542,
+        "flag": true,
+        "width": 390,
+        "before": {
+          "x": 1,
+          "y": 365.6953125,
+          "width": 372,
+          "display": "block"
+        },
+        "removed": {
+          "x": 1,
+          "y": 365.6953125,
+          "width": 372,
+          "display": "block"
+        },
+        "hidden": {
+          "x": 1,
+          "y": 365.6953125,
+          "width": 372,
+          "display": "block"
+        },
+        "restored": {
+          "x": 1,
+          "y": 365.6953125,
+          "width": 372,
+          "display": "block"
+        },
+        "overflow": false
+      },
+      {
+        "theme": 161431224542,
+        "flag": true,
+        "width": 769,
+        "before": {
+          "x": 160.1953125,
+          "y": 415.890625,
+          "width": 568.8046875,
+          "display": "grid"
+        },
+        "removed": {
+          "x": 160.1953125,
+          "y": 415.890625,
+          "width": 568.8046875,
+          "display": "grid"
+        },
+        "hidden": {
+          "x": 160.1953125,
+          "y": 415.890625,
+          "width": 568.8046875,
+          "display": "grid"
+        },
+        "restored": {
+          "x": 160.1953125,
+          "y": 415.890625,
+          "width": 568.8046875,
+          "display": "grid"
+        },
+        "overflow": false
+      },
+      {
+        "theme": 161431224542,
+        "flag": true,
+        "width": 1024,
+        "before": {
+          "x": 211.1953125,
+          "y": 415.890625,
+          "width": 772.8046875,
+          "display": "grid"
+        },
+        "removed": {
+          "x": 211.1953125,
+          "y": 415.890625,
+          "width": 772.8046875,
+          "display": "grid"
+        },
+        "hidden": {
+          "x": 211.1953125,
+          "y": 415.890625,
+          "width": 772.8046875,
+          "display": "grid"
+        },
+        "restored": {
+          "x": 211.1953125,
+          "y": 415.890625,
+          "width": 772.8046875,
+          "display": "grid"
+        },
+        "overflow": false
+      },
+      {
+        "theme": 161431224542,
+        "flag": true,
+        "width": 1350,
+        "before": {
+          "x": 276.3984375,
+          "y": 415.890625,
+          "width": 1033.6015625,
+          "display": "grid"
+        },
+        "removed": {
+          "x": 276.3984375,
+          "y": 415.890625,
+          "width": 1033.6015625,
+          "display": "grid"
+        },
+        "hidden": {
+          "x": 276.3984375,
+          "y": 415.890625,
+          "width": 1033.6015625,
+          "display": "grid"
+        },
+        "restored": {
+          "x": 276.3984375,
+          "y": 415.890625,
+          "width": 1033.6015625,
+          "display": "grid"
+        },
+        "overflow": false
+      }
+    ]
+  },
+  "final_browser": {
+    "theme": 161355432158,
+    "viewport": 1350,
+    "before": {
+      "x": 276.3984375,
+      "y": 415.890625,
+      "width": 1033.6015625,
+      "display": "grid"
+    },
+    "removed": {
+      "x": 276.3984375,
+      "y": 415.890625,
+      "width": 1033.6015625,
+      "display": "grid"
+    },
+    "restored": {
+      "x": 276.3984375,
+      "y": 415.890625,
+      "width": 1033.6015625,
+      "display": "grid"
+    },
+    "overflow": false,
+    "recorder": false,
+    "spacing": [
+      {
+        "margin": "-48px",
+        "padding": "60px"
+      }
+    ],
+    "cards": 34
+  },
+  "charts": [
+    {
+      "id": "grid-lcp_seconds",
+      "title": "Hair Clippers LCP \u2014 this round",
+      "description": "Hair Clippers; three readings per version and device. Bars show the middle reading; whiskers show the observed range, not a confidence interval.",
+      "height": 300,
+      "columns": [
+        "Version",
+        "Middle reading",
+        "Low",
+        "High"
+      ],
+      "rows": [
+        [
+          "Desktop \u00b7 Before",
+          0.6,
+          0.4,
+          0.7
+        ],
+        [
+          "Desktop \u00b7 Final draft",
+          0.6,
+          0.5,
+          0.7
+        ],
+        [
+          "Mobile \u00b7 Before",
+          2.9,
+          2.8,
+          2.9
+        ],
+        [
+          "Mobile \u00b7 Final draft",
+          2.8,
+          2.8,
+          2.9
+        ]
+      ],
+      "spec": {
+        "type": "bar",
+        "x": "Version",
+        "y": "Middle reading",
+        "yLabel": "Seconds \u00b7 lower is better",
+        "showValues": true,
+        "showLegend": false,
+        "yDomain": [
+          0,
+          3.5
+        ],
+        "valueFormat": {
+          "style": "decimal",
+          "maximumFractionDigits": 3
+        },
+        "uncertainty": {
+          "lower": "Low",
+          "upper": "High",
+          "style": "bars",
+          "label": "Observed range (3 runs)"
+        },
+        "referenceLines": [
+          {
+            "axis": "y",
+            "value": 2.5,
+            "label": "Google\u2019s Good threshold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid-cls",
+      "title": "Hair Clippers layout movement \u2014 this round",
+      "description": "Hair Clippers; three readings per version and device. Bars show the middle reading; whiskers show the observed range, not a confidence interval.",
+      "height": 300,
+      "columns": [
+        "Version",
+        "Middle reading",
+        "Low",
+        "High"
+      ],
+      "rows": [
+        [
+          "Desktop \u00b7 Before",
+          0.036,
+          0.035,
+          0.037
+        ],
+        [
+          "Desktop \u00b7 Final draft",
+          0.009,
+          0.007,
+          0.009
+        ],
+        [
+          "Mobile \u00b7 Before",
+          0.029,
+          0.028,
+          0.029
+        ],
+        [
+          "Mobile \u00b7 Final draft",
+          0.001,
+          0.001,
+          0.002
+        ]
+      ],
+      "spec": {
+        "type": "bar",
+        "x": "Version",
+        "y": "Middle reading",
+        "yLabel": "CLS \u00b7 lower is better",
+        "showValues": true,
+        "showLegend": false,
+        "yDomain": [
+          0,
+          0.12
+        ],
+        "valueFormat": {
+          "style": "decimal",
+          "maximumFractionDigits": 3
+        },
+        "uncertainty": {
+          "lower": "Low",
+          "upper": "High",
+          "style": "bars",
+          "label": "Observed range (3 runs)"
+        },
+        "referenceLines": [
+          {
+            "axis": "y",
+            "value": 0.1,
+            "label": "Google\u2019s Good threshold"
+          }
+        ]
+      }
+    }
+  ]
+}

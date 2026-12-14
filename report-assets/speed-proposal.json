@@ -86,10 +86,16 @@
       "benefit": "Keep about 10 KB of slider JavaScript out of the initial download in the inspected page. The filter still works on mobile and desktop. This change did not show a reliable further LCP improvement."
     },
     {
+      "label": "Late page-spacing rules",
+      "problem": "Two existing spacing rules arrive after the page starts appearing, pulling content upward by 48 pixels on desktop and 30 pixels on mobile.",
+      "action": "Apply the existing spacing rules in the page head before the first screen appears. Remove their late copies and preserve the finished spacing.",
+      "benefit": "Keep the visible page steadier without changing its design. With both layout fixes, the middle layout-shift score fell from 0.036 to 0.009 on desktop and from 0.029 to 0.001 on mobile."
+    },
+    {
       "label": "Desktop product-grid movement",
-      "problem": "Some desktop loads still show products shifting before they settle. The earlier sidebar-column fix did not eliminate every recorded loading-time shift.",
-      "action": "Keep the product-grid space and position stable from the first render through sidebar and filter setup, while preserving the current layout.",
-      "benefit": "Keep products and controls in place while the page loads, making browsing and tapping more predictable."
+      "problem": "The reserved desktop filter column disappears if its sidebar element is temporarily absent, allowing the product area to move sideways during setup.",
+      "action": "Keep the filter and product columns reserved using a layout flag set in the original page HTML, instead of depending on the sidebar element being present.",
+      "benefit": "Prevent the 258-pixel sideways movement reproduced when the sidebar was removed in the controlled desktop check. Keep product positions and widths steady during that setup case."
     },
     {
       "label": "Mobile-menu footer setup",
@@ -154,12 +160,16 @@
     {
       "label": "Menu change added to draft — 19-report reassessment and remaining grid movement",
       "href": "menu-startup-reassessment.html"
+    },
+    {
+      "label": "Latest layout fixes — 27 regular and 6 diagnostic reports",
+      "href": "grid-stability-results.html"
     }
   ],
   "summary": {
     "label": "Some mobile pages exceed Google’s “Good” loading target",
     "problem": "LCP measures how quickly the main picture or text appears. Google considers 2.5 seconds or less “Good.” Some mobile loads exceed this target. The sampled desktop pages already met it before this round of fixes, though unnecessary loading work can still be reduced. Some desktop loads also show the product grid shifting during loading.",
-    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls and copied menu links only when needed. Stabilize the desktop product grid throughout loading. Keep the current design.",
-    "benefit": "Faster main-content loading on mobile and desktop. Earlier draft tests recorded Hair Clippers improving from 5.8 to 2.6 seconds on mobile (55% sooner), the homepage from 1.4 to 0.5 seconds on desktop, and Hair Clippers from 1.5 to 0.7 seconds on desktop."
+    "action": "Load visible pictures promptly, reduce oversized image downloads, and delay lower sliders and unused code until needed. Remove overlapping styling and repeated filter and gallery work. Update filters immediately and sort without reloading the whole page. Start hidden price controls and copied menu links only when needed. Apply page spacing before the first screen appears and keep the desktop filter and product columns reserved throughout setup. Keep the current design.",
+    "benefit": "Faster main-content loading on mobile and desktop. Earlier draft tests recorded Hair Clippers improving from 5.8 to 2.6 seconds on mobile (55% sooner), the homepage from 1.4 to 0.5 seconds on desktop, and Hair Clippers from 1.5 to 0.7 seconds on desktop. Steadier product browsing: the latest layout fixes reduced the middle layout-shift score from 0.036 to 0.009 on desktop and from 0.029 to 0.001 on mobile."
   }
 }
