@@ -136,6 +136,10 @@
     {
       "label": "Latest Hair Clippers startup and grid results — 14 December",
       "href": "collection-startup-results.html"
+    },
+    {
+      "label": "App, Google-tag and wholesale-embed isolation — 15 mobile reports",
+      "href": "script-isolation-followup.html"
     }
   ],
   "summary": {
